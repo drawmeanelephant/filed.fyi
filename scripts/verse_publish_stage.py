@@ -123,16 +123,36 @@ def normalize_verse_text(text: str) -> str:
     """Normalize rendered verse text for ownership comparison.
 
     The comparison deliberately ignores curly-versus-straight punctuation,
-    trailing hard-break spaces, repeated blank lines, and Markdown emphasis
-    markers.  It does not collapse nonblank lines or remove blank-line stanza
-    boundaries: every retained line and every stanza break must still appear
-    in order for a host to count as carrying the full verse.
+    trailing hard-break spaces, repeated blank lines, code-span backticks, and
+    emphasis delimiters that actually pair within a Markdown block.  Unbalanced
+    delimiter characters remain significant because Markdown renders them as
+    visible text; dropping them would mistake a partial host copy for a complete
+    verse.  The comparison does not collapse nonblank lines or remove blank-line
+    stanza boundaries: every retained line and every stanza break must still
+    appear in order for a host to count as carrying the full verse.
     """
     text = text.replace("\r\n", "\n").replace("\r", "\n").translate(_TYPOGRAPHY)
+    input_lines = [raw.rstrip().replace("`", "") for raw in text.split("\n")]
+
     lines: list[str] = []
-    for raw in text.split("\n"):
-        line = raw.rstrip().replace("*", "").replace("`", "")
-        lines.append(line)
+    block: list[str] = []
+
+    def flush_block() -> None:
+        nonlocal block
+        if block:
+            rendered_block = strip_emphasis_delimiters("\n".join(block))
+            lines.extend(rendered_block.split("\n"))
+            block = []
+
+    for line in input_lines:
+        stripped = line.strip()
+        if not stripped or line.lstrip().startswith("#") or _THEMATIC_BREAK_RE.fullmatch(stripped):
+            flush_block()
+            lines.append(line)
+        else:
+            block.append(line)
+    flush_block()
+
     collapsed: list[str] = []
     in_blank_run = False
     for line in lines:
@@ -145,66 +165,284 @@ def normalize_verse_text(text: str) -> str:
     return "\n".join(collapsed).strip("\n")
 
 
-def rendered_text_line(line: str) -> str:
-    """Approximate the visible rendered text of one Markdown verse line."""
-    line = line.strip()
-    line = re.sub(r"\[\[([^\]|#\n]+)(?:#[^\]|\n]+)?\|([^\]\n]+)\]\]", r"\2", line)
-    line = re.sub(r"\[\[([^\]|#\n]+)(?:#[^\]|\n]+)?\]\]", r"\1", line)
-    line = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", line)
-    # Raw inline HTML tags disappear as markup; entity-escaped tag text must
-    # survive until html.unescape makes it visible text.
-    line = re.sub(r"<[^>]+>", "", line)
-    line = re.sub(r"^\s*(?:[-+*]|\d+[.)])\s+", "", line)
-    line = re.sub(r"^\s*>\s?", "", line)
-    line = html.unescape(line).strip()
-    if re.fullmatch(r"[-*_\s]+", line):
-        return ""
-    return line
+_ASCII_PUNCTUATION = set("!\"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~")
+_SAFE_INLINE_HTML_TAGS = {
+    "a",
+    "abbr",
+    "b",
+    "bdi",
+    "bdo",
+    "cite",
+    "code",
+    "data",
+    "del",
+    "dfn",
+    "em",
+    "i",
+    "ins",
+    "kbd",
+    "mark",
+    "q",
+    "rp",
+    "rt",
+    "ruby",
+    "s",
+    "samp",
+    "small",
+    "span",
+    "strong",
+    "sub",
+    "sup",
+    "time",
+    "u",
+    "var",
+}
+_RAW_HTML_TAG_RE = re.compile(r"</?([A-Za-z][A-Za-z0-9:-]*)(?:\s[^>]*)?>")
+_THEMATIC_BREAK_RE = re.compile(
+    r"(?:(?:\*[ \t]*){3,}|(?:-[ \t]*){3,}|(?:_[ \t]*){3,})"
+)
 
 
-def strict_witness_line(raw_line: str) -> str:
-    if any(marker in raw_line for marker in ("<", ">", "\\", "*", "_", "`")):
-        return ""
-    return rendered_text_line(normalize_verse_text(raw_line))
+def _placeholder(index: int) -> str:
+    return f"\ue000{index}\ue001"
+
+
+def _protect_escapes_and_code_spans(line: str, protected: list[str]) -> str:
+    """Protect literal escaped punctuation and code-span text from inline parsing."""
+
+    def protect(text: str) -> str:
+        protected.append(text)
+        return _placeholder(len(protected) - 1)
+
+    escaped: list[str] = []
+    index = 0
+    while index < len(line):
+        if index + 1 < len(line) and line[index] == "\\" and line[index + 1] in _ASCII_PUNCTUATION:
+            escaped.append(protect(line[index + 1]))
+            index += 2
+        else:
+            escaped.append(line[index])
+            index += 1
+    line = "".join(escaped)
+
+    def code_replacement(match: re.Match[str]) -> str:
+        content = match.group(2)
+        if len(content) >= 2 and content.startswith(" ") and content.endswith(" ") and content.strip():
+            content = content[1:-1]
+        return protect(content)
+
+    return re.sub(r"(`+)(.+?)\1", code_replacement, line)
+
+
+def _is_punctuation(character: str) -> bool:
+    return bool(character) and unicodedata.category(character).startswith("P")
+
+
+def _delimiter_flanking(text: str, start: int, end: int) -> tuple[bool, bool]:
+    before = text[start - 1] if start else ""
+    after = text[end] if end < len(text) else ""
+    before_whitespace = not before or before.isspace()
+    after_whitespace = not after or after.isspace()
+    before_punctuation = _is_punctuation(before)
+    after_punctuation = _is_punctuation(after)
+    left_flanking = not after_whitespace and (
+        not after_punctuation or before_whitespace or before_punctuation
+    )
+    right_flanking = not before_whitespace and (
+        not before_punctuation or after_whitespace or after_punctuation
+    )
+    return left_flanking, right_flanking
+
+
+def strip_emphasis_delimiters(text: str) -> str:
+    """Remove emphasis delimiter characters that participate in emphasis.
+
+    This is intentionally limited to delimiter visibility.  The gate does not
+    care whether Boris emitted ``em`` or ``strong``; it cares that markup
+    delimiters disappear while literal intraword identifiers such as
+    ``mod_access`` and punctuation-separated expressions such as ``2 * 3``
+    remain visible text.  Delimiters that are valid emphasis candidates but do
+    not pair are left in the visible text.
+    """
+    runs = []
+    index = 0
+    while index < len(text):
+        marker = text[index]
+        if marker not in "*_":
+            index += 1
+            continue
+        end = index + 1
+        while end < len(text) and text[end] == marker:
+            end += 1
+        left, right = _delimiter_flanking(text, index, end)
+        if marker == "*":
+            can_open, can_close = left, right
+        else:
+            can_open = left and (not right or _is_punctuation(text[index - 1] if index else ""))
+            can_close = right and (not left or _is_punctuation(text[end] if end < len(text) else ""))
+        if can_open or can_close:
+            runs.append(
+                {
+                    "marker": marker,
+                    "start": index,
+                    "end": end,
+                    "length": end - index,
+                    "can_open": can_open,
+                    "can_close": can_close,
+                }
+            )
+        index = end
+
+    openers: dict[str, list[dict[str, int]]] = {"*": [], "_": []}
+    removed: set[int] = set()
+    for run in runs:
+        remaining = run["length"]
+        close_consumed = 0
+        if run["can_close"]:
+            while remaining and openers[run["marker"]]:
+                opener = openers[run["marker"]][-1]
+                use = min(remaining, opener["remaining"])
+                opener_end = opener["end"]
+                opener_consumed = opener["consumed"]
+                removed.update(range(opener_end - opener_consumed - use, opener_end - opener_consumed))
+                opener["remaining"] -= use
+                opener["consumed"] += use
+                close_start = run["start"] + close_consumed
+                removed.update(range(close_start, close_start + use))
+                close_consumed += use
+                remaining -= use
+                if opener["remaining"] == 0:
+                    openers[run["marker"]].pop()
+        if remaining and run["can_open"]:
+            openers[run["marker"]].append(
+                {
+                    "start": run["start"] + close_consumed,
+                    "end": run["end"],
+                    "remaining": remaining,
+                    "consumed": 0,
+                }
+            )
+    return "".join(character for index, character in enumerate(text) if index not in removed)
+
+
+def rendered_witness_lines(raw_lines: list[str]) -> list[tuple[str, str | None]]:
+    """Return rendered-text witnesses for one source stanza, or exceptions.
+
+    Most Markdown inline markup is a reliable witness once links are reduced
+    to their labels, code spans and backslash escapes are made literal, safe
+    inline HTML tags are removed, emphasis delimiters are dropped, and entities
+    are decoded.  Emphasis is parsed across the stanza as Markdown does, so an
+    emphasis span may legitimately open on one rendered verse line and close on
+    the next without either line being treated as markup-damaged.
+
+    The precise exceptions are bounded.  Raw HTML outside the safe inline
+    vocabulary (``br``, ``img``, and similar) can split a line or produce
+    resource-dependent fallback text, so the line is not a reliable single
+    rendered-text witness.  Thematic breaks are rendered structure rather than
+    text.  A line may otherwise have no visible rendered text at all (for
+    example an HTML-comment-only line); such lines are explicitly accounted as
+    ``no-visible-rendered-text`` instead of being silently dropped.
+    """
+    protected: list[str] = []
+    prepared: list[tuple[str, str | None]] = []
+    for raw_line in raw_lines:
+        line = raw_line.strip()
+        structural_reason = None
+        if _THEMATIC_BREAK_RE.fullmatch(line):
+            structural_reason = "thematic-break-is-rendered-structure-not-text"
+        line = re.sub(r"^\s*(?:[-+*]|\d+[.)])\s+", "", line)
+        line = re.sub(r"^\s*>\s?", "", line)
+        line = _protect_escapes_and_code_spans(line, protected)
+
+        if structural_reason is None:
+            for tag in _RAW_HTML_TAG_RE.finditer(line):
+                tag_name = tag.group(1).lower().split(":", 1)[-1]
+                if tag_name not in _SAFE_INLINE_HTML_TAGS:
+                    structural_reason = f"raw-html-{tag_name}-not-a-single-line-text-witness"
+                    break
+        prepared.append((line, structural_reason))
+
+    text = "\n".join(line for line, _ in prepared)
+    text = re.sub(r"\[\[([^\]|#\n]+)(?:#[^\]|\n]+)?\|([^\]\n]+)\]\]", r"\2", text)
+    text = re.sub(r"\[\[([^\]|#\n]+)(?:#[^\]|\n]+)?\]\]", r"\1", text)
+    text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)
+    text = re.sub(r"<((?:https?|mailto):[^>\s]+)>", r"\1", text)
+    text = re.sub(r"<!--.*?-->", "", text)
+    text = re.sub(r"<[^>]+>", "", text)
+    text = strip_emphasis_delimiters(text)
+    text = html.unescape(text)
+    for index, protected_text in enumerate(protected):
+        text = text.replace(_placeholder(index), protected_text)
+    text = text.translate(_TYPOGRAPHY)
+    rendered_lines = text.split("\n")
+
+    witnesses: list[tuple[str, str | None]] = []
+    for index, (_, structural_reason) in enumerate(prepared):
+        line = re.sub(r"\s+", " ", rendered_lines[index]).strip()
+        if structural_reason is not None:
+            witnesses.append(("", structural_reason))
+        elif not line:
+            witnesses.append(("", "no-visible-rendered-text"))
+        else:
+            witnesses.append((line, None))
+    return witnesses
+
+
+def verse_witnesses(raw_body: str) -> tuple[list[list[str]], list[dict[str, object]], int]:
+    """Witness lines, explicit exceptions, and source-line accounting.
+
+    The returned stanza groups are blank-line-separated source blocks.  Every
+    nonblank, non-heading source line is accounted exactly once: either its
+    normalized rendered text appears in the corresponding witness group, or it
+    appears in the exception list with the precise reason it cannot certify a
+    single rendered text line.
+    """
+    groups: list[list[str]] = []
+    exceptions: list[dict[str, object]] = []
+    source_line_count = 0
+    source_blocks: list[list[tuple[int, str]]] = []
+    current_block: list[tuple[int, str]] = []
+
+    def close_block() -> None:
+        nonlocal current_block
+        if current_block:
+            source_blocks.append(current_block)
+            current_block = []
+
+    for line_number, raw_line in enumerate(raw_body.splitlines(), start=1):
+        if not raw_line.strip() or raw_line.lstrip().startswith("#"):
+            close_block()
+            continue
+        source_line_count += 1
+        if _THEMATIC_BREAK_RE.fullmatch(raw_line.strip()):
+            close_block()
+            source_blocks.append([(line_number, raw_line)])
+            continue
+        current_block.append((line_number, raw_line))
+    close_block()
+
+    for block in source_blocks:
+        witnesses = rendered_witness_lines([raw_line for _, raw_line in block])
+        group: list[str] = []
+        for (line_number, raw_line), (rendered, exception) in zip(block, witnesses):
+            if rendered:
+                group.append(rendered)
+            else:
+                exceptions.append(
+                    {
+                        "line": line_number,
+                        "source": raw_line.strip(),
+                        "reason": exception or "no-visible-rendered-text",
+                    }
+                )
+        if group:
+            groups.append(group)
+    return groups, exceptions, source_line_count
 
 
 def verse_stanzas(raw_body: str) -> list[list[str]]:
     """Rendered-text witness lines grouped into blank-line-separated stanzas."""
-    strict_groups: list[list[str]] = []
-    current: list[str] = []
-    strict_witnesses = 0
-    for raw_line in raw_body.splitlines():
-        if not raw_line.strip() or raw_line.lstrip().startswith("#"):
-            if current:
-                strict_groups.append(current)
-                current = []
-            continue
-        rendered = strict_witness_line(raw_line)
-        if rendered:
-            strict_witnesses += 1
-            current.append(rendered)
-    if current:
-        strict_groups.append(current)
-    if strict_witnesses:
-        return strict_groups
-
-    # Some records emphasize every poetic line. In that case the markup-free
-    # normalized rendering is still a useful witness: owner selection has
-    # already required the complete normalized body, and the renderer's own
-    # output shows whether the destination kept those lines.
-    fallback_groups: list[list[str]] = []
-    for line in normalize_verse_text(raw_body).splitlines():
-        if not line.strip() or line.lstrip().startswith("#"):
-            if current:
-                fallback_groups.append(current)
-                current = []
-            continue
-        rendered = rendered_text_line(line)
-        if rendered:
-            current.append(rendered)
-    if current:
-        fallback_groups.append(current)
-    return fallback_groups
+    return verse_witnesses(raw_body)[0]
 
 
 def verse_text_lines(raw_body: str) -> list[str]:
@@ -213,11 +451,12 @@ def verse_text_lines(raw_body: str) -> list[str]:
 
 
 def stanza_count(normalized_body: str) -> int:
-    """Count blank-line-separated verse blocks, ignoring heading lines."""
+    """Count blank-line-separated verse blocks, ignoring headings and thematic breaks."""
     count = 0
     in_text = False
     for line in normalized_body.splitlines():
-        if not line.strip() or line.lstrip().startswith("#"):
+        stripped = line.strip()
+        if not stripped or line.lstrip().startswith("#") or _THEMATIC_BREAK_RE.fullmatch(stripped):
             in_text = False
             continue
         if not in_text:
@@ -880,7 +1119,11 @@ def stage_verse_publication(
     if clean_html_output is not None:
         clean_legacy_output(clean_html_output)
 
-    stanza_groups = {verse.record_id: verse_stanzas(verse.body) for verse in verses}
+    witness_data = {verse.record_id: verse_witnesses(verse.body) for verse in verses}
+    stanza_groups = {
+        verse.record_id: witness_data[verse.record_id][0]
+        for verse in verses
+    }
     map_payload = {
         "format": "filed-verse-publication-map",
         "schema_version": 1,
@@ -906,6 +1149,11 @@ def stage_verse_publication(
                 "stanzas": stanza_groups[verse.record_id],
                 "stanza_count": stanza_count(verse.normalized_body),
                 "witness_stanza_count": len(stanza_groups[verse.record_id]),
+                "source_line_count": witness_data[verse.record_id][2],
+                "witness_line_count": len([
+                    line for stanza in stanza_groups[verse.record_id] for line in stanza
+                ]),
+                "witness_exceptions": witness_data[verse.record_id][1],
             }
             for verse in sorted(verses, key=lambda item: item.record_id)
         ],

@@ -29,7 +29,17 @@ def write(path, text):
     path.write_text(text, encoding="utf-8")
 
 
-def fixture(tmp, *, collapsed=False, empty_search=False, html_redirect=False, missing_relation=False):
+def fixture(
+    tmp,
+    *,
+    collapsed=False,
+    empty_search=False,
+    html_redirect=False,
+    missing_relation=False,
+    outside_fragment=False,
+    split_first_stanza=False,
+    witness_exception=False,
+):
     root = Path(tmp)
     html_dir = root / "html"
     first = "First cold ledger"
@@ -37,13 +47,23 @@ def fixture(tmp, *, collapsed=False, empty_search=False, html_redirect=False, mi
     third = "Third line alone"
     if collapsed:
         verse_html = f"<p>{first}<br />\n{second}<br />\n{third}</p>"
+    elif split_first_stanza:
+        verse_html = f"<p>{first}</p>\n<p>{second}<br />\n{third}</p>"
+    elif outside_fragment:
+        verse_html = ""
     else:
         verse_html = f"<p>{first}<br />\n{second}</p>\n<p>{third}</p>"
+    outside_html = ""
+    if outside_fragment:
+        outside_html = f"""<h3 id="other-section">Other section</h3>
+<p>{first}<br />\n{second}</p>
+<p>{third}</p>"""
     write(
         html_dir / "mascots" / "M-0001.html",
         f"""<html><body><article>
 <h3 id="test-haiku">Test Haiku</h3>
 {verse_html}
+{outside_html}
 </article></body></html>
 """,
     )
@@ -122,6 +142,15 @@ def fixture(tmp, *, collapsed=False, empty_search=False, html_redirect=False, mi
                         "stanzas": [[first, second], [third]],
                         "stanza_count": 2,
                         "witness_stanza_count": 2,
+                        "source_line_count": 4 if witness_exception else 3,
+                        "witness_line_count": 3,
+                        "witness_exceptions": [
+                            {
+                                "line": 4,
+                                "source": "---",
+                                "reason": "thematic-break-is-rendered-structure-not-text",
+                            }
+                        ] if witness_exception else [],
                     }
                 ],
             }
@@ -150,13 +179,49 @@ def run_redirect_mutation(mutate):
         shutil.rmtree(tmp, ignore_errors=True)
 
 
+def run_map_mutation(mutate):
+    tmp = tempfile.mkdtemp(prefix="verse-publication-check-test-")
+    try:
+        html_dir, map_path = fixture(tmp)
+        payload = json.loads(map_path.read_text(encoding="utf-8"))
+        mutate(payload)
+        map_path.write_text(json.dumps(payload), encoding="utf-8")
+        return check_publication(html_dir, map_path)
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
 def main():
     print("== post-render verse publication gate ==")
     check("complete fixture passes", run_case("pass") == [])
+    check("precise witness exceptions satisfy source-line accounting",
+          run_case("pass-with-exception", witness_exception=True) == [])
 
     collapsed_findings = run_case("collapsed", collapsed=True)
     check("collapsed stanza paragraphs detected",
-          any("rendered stanza paragraphs collapsed or missing" in finding for finding in collapsed_findings))
+          any("rendered stanza separation missing or out of order" in finding for finding in collapsed_findings))
+
+    split_findings = run_case("split-first-stanza", split_first_stanza=True)
+    check("a stanza split across paragraphs is not proven distinct",
+          any("rendered stanza separation missing or out of order" in finding for finding in split_findings))
+
+    outside_findings = run_case("outside-fragment", outside_fragment=True)
+    check("lines outside the mapped fragment do not satisfy coverage",
+          any("rendered verse lines missing or out of order" in finding for finding in outside_findings))
+
+    accounting_findings = run_map_mutation(
+        lambda payload: payload["verses"][0].__setitem__("source_line_count", 4)
+    )
+    check("unaccounted source lines are rejected",
+          any("source lines are not fully accounted" in finding for finding in accounting_findings))
+
+    stanza_order_findings = run_map_mutation(
+        lambda payload: payload["verses"][0].__setitem__(
+            "stanzas", [["Second line of snow", "First cold ledger"], ["Third line alone"]]
+        )
+    )
+    check("map line witnesses must remain in stanza order",
+          any("line witnesses are not in stanza order" in finding for finding in stanza_order_findings))
 
     empty_search_findings = run_case("empty-search", empty_search=True)
     check("empty mapped search section detected",

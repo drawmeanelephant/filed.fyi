@@ -8,8 +8,11 @@ explicit pre-render map written by ``scripts/verse_publish_stage.py``:
   * search and sitemap contain no standalone verse documents or URLs;
   * every mapped destination file exists, contains exactly one target fragment,
     and exposes the mapped verse heading in the rendered search index;
-  * normalized verse lines appear in order in the destination HTML (the
-    pre-render owner comparison is responsible for stanza-boundary equality);
+  * normalized verse lines appear in order inside the mapped fragment section,
+    and each witness-bearing stanza is proven to occupy a distinct rendered
+    block in stanza order;
+  * explicit map accounting proves that every source line is either a witness
+    line or carries a precise documented exception;
   * both collection trunks link every verse to its mapped inline destination;
   * relation edges remapped away from omitted verse entities render as links to
     their mapped public owner records;
@@ -28,6 +31,7 @@ import json
 import posixpath
 import re
 import sys
+from html.parser import HTMLParser
 from pathlib import Path
 
 VERSE_COLLECTIONS = ("haikus", "limericks")
@@ -45,22 +49,76 @@ _TYPOGRAPHY = str.maketrans(
 )
 
 
+def normalized_line(line: str) -> str:
+    line = html_lib.unescape(line).translate(_TYPOGRAPHY)
+    return re.sub(r"\s+", " ", line).strip()
+
+
 def normalize_rendered_text(text: str) -> list[str]:
-    text = text.translate(_TYPOGRAPHY)
-    return [line.strip() for line in text.splitlines() if line.strip()]
+    return [normalized for line in text.splitlines() if (normalized := normalized_line(line))]
 
 
-def html_text_lines(html_text: str) -> list[str]:
-    """Best-effort rendered-text lines, preserving paragraph/stanza boundaries."""
+class RenderedBlockParser(HTMLParser):
+    """Collect direct text in leaf paragraph/list-item/pre blocks.
+
+    Boris normally renders stanza lines as ``br``-separated text inside a
+    paragraph.  Loose list items contain such paragraphs, while tight list
+    items can carry the lines directly.  Tracking the nearest structural block
+    preserves both shapes without counting a loose list item and its nested
+    paragraph as the same stanza twice.
+    """
+
+    BLOCK_TAGS = {"p", "li", "pre"}
+
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.blocks: list[list[str]] = []
+        self.stack: list[dict[str, object]] = []
+
+    def handle_starttag(self, tag: str, attrs) -> None:
+        tag = tag.lower()
+        if tag in self.BLOCK_TAGS:
+            self.stack.append({"tag": tag, "parts": []})
+        elif tag == "br" and self.stack:
+            self.stack[-1]["parts"].append("\n")
+
+    def handle_endtag(self, tag: str) -> None:
+        tag = tag.lower()
+        if tag not in self.BLOCK_TAGS or not self.stack:
+            return
+        if self.stack[-1]["tag"] != tag:
+            return
+        node = self.stack.pop()
+        lines = normalize_rendered_text("".join(node["parts"]))
+        if lines:
+            self.blocks.append(lines)
+
+    def handle_data(self, data: str) -> None:
+        if self.stack:
+            self.stack[-1]["parts"].append(data)
+
+
+def html_text_blocks(html_text: str) -> list[list[str]]:
+    parser = RenderedBlockParser()
+    parser.feed(html_text)
+    parser.close()
+    return parser.blocks
+
+
+def loose_html_text_lines(html_text: str) -> list[str]:
+    """Fallback rendered-text linearization for HTML without stanza blocks."""
     text = re.sub(r"<br\s*/?>", "\n", html_text, flags=re.I)
-    text = re.sub(r"</p\s*>", "\n\n", text, flags=re.I)
-    text = re.sub(r"</h[1-6]\s*>", "\n", text, flags=re.I)
+    text = re.sub(r"</(?:p|li|pre|h[1-6])\s*>", "\n\n", text, flags=re.I)
     text = re.sub(r"<[^>]+>", "", text)
     return normalize_rendered_text(html_lib.unescape(text))
 
 
-def normalized_line(line: str) -> str:
-    return html_lib.unescape(line).translate(_TYPOGRAPHY).strip()
+def html_text_lines(html_text: str) -> list[str]:
+    """Best-effort rendered-text lines, preserving paragraph/stanza boundaries."""
+    blocks = html_text_blocks(html_text)
+    if blocks:
+        return [line for block in blocks for line in block]
+    return loose_html_text_lines(html_text)
 
 
 def lines_in_order(needle_lines: list[str], haystack_lines: list[str]) -> bool:
@@ -115,16 +173,35 @@ def fragment_section_html(rendered: str, fragment: str) -> str:
     return rendered[start:]
 
 
-def stanza_paragraph_count(section_html: str, stanzas: list[list[str]]) -> int:
-    """Count rendered paragraphs that carry at least one witness verse line."""
-    witnesses = {normalized_line(line) for stanza in stanzas for line in stanza}
-    if not witnesses:
-        return 0
-    count = 0
-    for paragraph in re.findall(r"<p(?:\s[^>]*)?>(.*?)</p\s*>", section_html, flags=re.I | re.S):
-        if any(normalized_line(line) in witnesses for line in html_text_lines(paragraph)):
-            count += 1
-    return count
+def stanza_separation(
+    stanzas: list[list[str]], blocks: list[list[str]]
+) -> tuple[int, int, bool]:
+    """Prove that witness-bearing stanzas occupy distinct blocks in order.
+
+    A stanza matches a rendered block only when all of its witness lines appear
+    in order within that one block.  The search never reuses a block, so repeated
+    lines or partially redistributed paragraphs cannot inflate a paragraph count
+    into false evidence of stanza separation.
+    """
+    witness_stanzas = 0
+    matched_stanzas = 0
+    position = 0
+    for stanza in stanzas:
+        needle = [normalized_line(line) for line in stanza if normalized_line(line)]
+        if not needle:
+            continue
+        witness_stanzas += 1
+        found = False
+        while position < len(blocks):
+            if lines_in_order(needle, blocks[position]):
+                found = True
+                position += 1
+                break
+            position += 1
+        if not found:
+            return matched_stanzas, witness_stanzas, False
+        matched_stanzas += 1
+    return matched_stanzas, witness_stanzas, True
 
 
 def relative_output_href(source_output: str, target_output: str) -> str:
@@ -272,21 +349,57 @@ def check_publication(html_dir: Path, map_path: Path) -> list[str]:
             findings.append(f"destination fragment occurs {id_count} time(s) for {label}")
 
         verse_lines = entry.get("verse_lines") or []
-        if verse_lines and not lines_in_order(verse_lines, html_text_lines(rendered)):
+        stanzas = entry.get("stanzas") or []
+        witness_exceptions = entry.get("witness_exceptions") or []
+        source_line_count = entry.get("source_line_count")
+        witness_line_count = entry.get("witness_line_count")
+        if not isinstance(witness_exceptions, list):
+            findings.append(f"verse map witness exceptions are not a list for {label}")
+            witness_exceptions = []
+        if not isinstance(source_line_count, int) or not isinstance(witness_line_count, int):
+            findings.append(f"verse map lacks witness line accounting for {label}")
+        else:
+            if witness_line_count != len(verse_lines):
+                findings.append(f"verse map witness line count is inconsistent for {label}")
+            if source_line_count != len(verse_lines) + len(witness_exceptions):
+                findings.append(f"verse map source lines are not fully accounted for {label}")
+        for exception in witness_exceptions:
+            if not isinstance(exception, dict) or not all(
+                exception.get(key) for key in ("line", "source", "reason")
+            ):
+                findings.append(f"malformed verse witness exception for {label}")
+                break
+
+        stanza_lines = [
+            line
+            for stanza in stanzas
+            if isinstance(stanza, list)
+            for line in stanza
+        ]
+        if isinstance(stanzas, list) and stanza_lines != verse_lines:
+            findings.append(f"verse map line witnesses are not in stanza order for {label}")
+
+        section_html = fragment_section_html(rendered, fragment)
+        section_lines = html_text_lines(section_html)
+        if verse_lines and not lines_in_order(verse_lines, section_lines):
             findings.append(f"rendered verse lines missing or out of order for {label}")
 
-        stanzas = entry.get("stanzas") or []
         if isinstance(stanzas, list) and stanzas:
             witness_stanzas = len([stanza for stanza in stanzas if stanza])
             declared_stanzas = entry.get("stanza_count") or witness_stanzas
-            if witness_stanzas > declared_stanzas:
+            declared_witness_stanzas = entry.get("witness_stanza_count")
+            if witness_stanzas > declared_stanzas or (
+                isinstance(declared_witness_stanzas, int)
+                and declared_witness_stanzas != witness_stanzas
+            ):
                 findings.append(f"verse map stanza metadata is inconsistent for {label}")
-            section_html = fragment_section_html(rendered, fragment)
-            rendered_stanza_paragraphs = stanza_paragraph_count(section_html, stanzas)
-            if rendered_stanza_paragraphs < witness_stanzas:
+            matched_stanzas, total_witness_stanzas, separated = stanza_separation(
+                stanzas, html_text_blocks(section_html)
+            )
+            if not separated:
                 findings.append(
-                    f"rendered stanza paragraphs collapsed or missing for {label}: "
-                    f"{rendered_stanza_paragraphs}/{witness_stanzas} witness-bearing stanza(s)"
+                    f"rendered stanza separation missing or out of order for {label}: "
+                    f"{matched_stanzas}/{total_witness_stanzas} witness-bearing stanza(s) proven distinct"
                 )
         elif entry.get("stanza_count") and verse_lines:
             findings.append(f"verse map lacks stanza witness groups for {label}")

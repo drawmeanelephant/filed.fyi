@@ -25,6 +25,8 @@ from verse_publish_stage import (  # noqa: E402
     normalize_verse_text,
     stage_verse_publication,
     stable_fallback_anchor,
+    verse_stanzas,
+    verse_witnesses,
 )
 
 FAILURES = []
@@ -359,10 +361,100 @@ def test_normalization_preserves_stanza_boundaries():
     check("typography and blank-run normalization match", left == right)
     different = normalize_verse_text("One\nTwo\nThree'\n")
     check("missing stanza break does not match", left != different)
+    multiline_markup = normalize_verse_text('She misfiled a harvest as "*tropical  \nContract*"—a filing quite topical')
+    multiline_plain = normalize_verse_text('She misfiled a harvest as "tropical  \nContract"—a filing quite topical')
+    check("multiline emphasis markup normalizes to its visible text", multiline_markup == multiline_plain)
+    unbalanced = normalize_verse_text('"*A file too quiet is a memo*  \nUndelivered,*" he squeaked')
+    missing_literal = normalize_verse_text('"*A file too quiet is a memo*  \nUndelivered," he squeaked')
+    check("unbalanced visible delimiters are ownership-significant", unbalanced != missing_literal)
     check("Boris drops en dashes in slugs",
           boris_slug("SOMA–COMA Cross-Audit Simulation") == "somacoma-cross-audit-simulation")
     check("Boris keeps underscores in slugs",
           boris_slug("Foo & Bar_Baz Quux’s") == "foo-bar_baz-quuxs")
+
+
+def test_markup_witness_lines_keep_their_stanzas():
+    print("== markup-bearing witness lines ==")
+    stanzas = verse_stanzas(
+        "<u>Old **404Sy**</u> got **lost** in a *loop*  \n"
+        "And blamed it on *mushroom soup*.  \n"
+        "A plain line shares the stanza.  \n"
+        "\n"
+        "**404Sy** once **wandered so deep**  \n"
+        "Through **archives** no *crawler would keep*.  \n"
+    )
+    check("emphasis and inline HTML lines remain witnesses", stanzas == [
+        [
+            "Old 404Sy got lost in a loop",
+            "And blamed it on mushroom soup.",
+            "A plain line shares the stanza.",
+        ],
+        ["404Sy once wandered so deep", "Through archives no crawler would keep."],
+    ])
+
+    stanzas = verse_stanzas(
+        "Lanternlight audit  \n"
+        "mod_access is the only  \n"
+        "truth that survives dark  \n"
+    )
+    check("intraword underscores remain literal witness text",
+          stanzas == [["Lanternlight audit", "mod_access is the only", "truth that survives dark"]])
+
+    stanzas = verse_stanzas(
+        "**Core counterpart:** [[mascots/M-0086|Curial Archivist]]\n"
+        "\n"
+        "Blank card receives stamp  \n"
+        "Nothing obstructs the silence  \n"
+    )
+    check("wiki link labels witness the correct separate stanza", stanzas == [
+        ["Core counterpart: Curial Archivist"],
+        ["Blank card receives stamp", "Nothing obstructs the silence"],
+    ])
+
+    stanzas = verse_stanzas("He formatted C:" + "\\\\" + "\n")
+    check("escaped backslashes render as one literal backslash",
+          stanzas == [["He formatted C:\\"]])
+
+    stanzas = verse_stanzas('She misfiled a harvest as "*tropical  \nContract*"—a filing quite topical  \n')
+    check("emphasis may span adjacent rendered verse lines", stanzas == [[
+        'She misfiled a harvest as "tropical',
+        'Contract"-a filing quite topical',
+    ]])
+
+    stanzas = verse_stanzas('2 * 3 * 4 and *valid* and mod_access\n')
+    check("plainly literal delimiter characters remain witness text",
+          stanzas == [["2 * 3 * 4 and valid and mod_access"]])
+
+
+def test_witness_exceptions_are_explicit_and_accounted():
+    print("== explicit witness exceptions ==")
+    groups, exceptions, source_count = verse_witnesses("""First visible line
+
+---
+
+Second visible line
+""")
+    check("thematic break does not become a text witness", groups == [["First visible line"], ["Second visible line"]])
+    check("thematic break exception is precise",
+          exceptions == [{
+              "line": 3,
+              "source": "---",
+              "reason": "thematic-break-is-rendered-structure-not-text",
+          }])
+    check("witnesses plus exceptions account for every source line",
+          sum(len(group) for group in groups) + len(exceptions) == source_count == 3)
+
+    groups, exceptions, source_count = verse_witnesses("Before <img src=\"x.png\" alt=\"fallback\"> after\n")
+    check("embedded raw HTML is a precise line-witness exception",
+          not groups and len(exceptions) == 1
+          and exceptions[0]["reason"] == "raw-html-img-not-a-single-line-text-witness"
+          and source_count == 1)
+
+    groups, exceptions, source_count = verse_witnesses("<!-- completely invisible -->\n")
+    check("markup-only lines are explicit no-visible-text exceptions",
+          not groups and len(exceptions) == 1
+          and exceptions[0]["reason"] == "no-visible-rendered-text"
+          and source_count == 1)
 
 
 def main():
@@ -371,6 +463,10 @@ def main():
     test_lorelog_derived_duplicate_copy_ownership()
     print()
     test_normalization_preserves_stanza_boundaries()
+    print()
+    test_markup_witness_lines_keep_their_stanzas()
+    print()
+    test_witness_exceptions_are_explicit_and_accounted()
     print()
     if FAILURES:
         print("FAILED:")
