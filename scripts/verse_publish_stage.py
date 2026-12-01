@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """verse_publish_stage.py — retire standalone verse routes before Boris renders.
 
-Filed keeps haiku and limerick Markdown records in ``content/`` as canonical
-graph/source records.  Public HTML is compiled from a staged copy.  This script
-rewrites that staged copy before Boris runs:
+Filed keeps aphorism, haiku, and limerick Markdown records in ``content/`` as
+canonical graph/source records.  Public HTML is compiled from a staged copy.
+This script rewrites that staged copy before Boris runs:
 
   * finds complete inline verse copies in mascot, lorelog, reference, and post
     records using a typography/markup-insensitive comparison that still
-    preserves verse lines and stanza boundaries;
+    preserves verse lines, paragraph blocks, and blank-line boundaries;
   * chooses one explicit owner when a verse is copied into more than one host;
   * stages unmatched, ambiguous, partial, or stub-titled verse records onto the
     appropriate collection trunk beneath stable explicit anchors;
@@ -46,7 +46,22 @@ from dataclasses import dataclass
 from pathlib import Path
 
 HOST_COLLECTIONS = {"mascots", "lorelog", "reference", "posts"}
-VERSE_COLLECTIONS = {"haikus", "limericks"}
+VERSE_COLLECTIONS = {"aphorisms", "haikus", "limericks"}
+VERSE_COLLECTION_TITLES = {
+    "aphorisms": "Aphorism",
+    "haikus": "Haiku",
+    "limericks": "Limerick",
+}
+VERSE_CONTAINER_LABELS = {
+    "Aphorisms",
+    "Haiku Log",
+    "Haikus",
+    "Limerick Log",
+    "Limericks",
+    "Related Aphorisms",
+    "Related Haikus",
+    "Related Limericks",
+}
 VERSE_INTERNAL_LABELS = {
     "9",
     "Archival Additions",
@@ -132,7 +147,14 @@ def normalize_verse_text(text: str) -> str:
     appear in order for a host to count as carrying the full verse.
     """
     text = text.replace("\r\n", "\n").replace("\r", "\n").translate(_TYPOGRAPHY)
-    input_lines = [raw.rstrip().replace("`", "") for raw in text.split("\n")]
+    input_lines = []
+    for raw in text.split("\n"):
+        line = raw.rstrip().replace("`", "")
+        heading = HEADING_RE.match(line)
+        if heading:
+            label, _ = heading_parts(heading.group(2).strip())
+            line = heading.group(1) + " " + label
+        input_lines.append(line)
 
     lines: list[str] = []
     block: list[str] = []
@@ -548,6 +570,26 @@ def scan_headings(text: str) -> tuple[tuple[str, str | None], ...]:
     return tuple(heading_parts(match.group(2).strip()) for match in HEADING_RE.finditer(text))
 
 
+def internal_heading_labels(verses: list[VerseRecord]) -> set[str]:
+    labels = set(VERSE_INTERNAL_LABELS)
+    for verse in verses:
+        for match in HEADING_RE.finditer(verse.body):
+            label, _ = heading_parts(match.group(2).strip())
+            if label:
+                labels.add(label)
+    return labels
+
+
+def internal_heading_levels(verses: list[VerseRecord]) -> dict[str, set[int]]:
+    levels: dict[str, set[int]] = defaultdict(set)
+    for verse in verses:
+        for match in HEADING_RE.finditer(verse.body):
+            label, _ = heading_parts(match.group(2).strip())
+            if label:
+                levels[label].add(len(match.group(1)))
+    return levels
+
+
 def load_verse_records(root: Path) -> list[VerseRecord]:
     records: list[VerseRecord] = []
     for collection in sorted(VERSE_COLLECTIONS):
@@ -714,9 +756,9 @@ def preferred_collection(verse: VerseRecord) -> str | None:
         return "lorelog"
     if "-fref-" in evidence:
         return "reference"
-    if "-ffp-" in evidence or re.fullmatch(r"(?:HAI|LIM)-FFP-\d+", stem):
+    if "-ffp-" in evidence or re.fullmatch(r"(?:APH|HAI|LIM)-FFP-\d+", stem):
         return "posts"
-    if re.fullmatch(r"(?:HAI|LIM)-\d+", stem):
+    if re.fullmatch(r"(?:APH|HAI|LIM)-\d+", stem):
         return "mascots"
     return None
 
@@ -735,7 +777,7 @@ def choose_owner(
         return host, label, explicit, position, "declared-relation"
 
     pool = hits
-    numeric = re.fullmatch(r"(?:HAI|LIM)-(\d+)", verse.record_id.split("/", 1)[-1])
+    numeric = re.fullmatch(r"(?:APH|HAI|LIM)-(\d+)", verse.record_id.split("/", 1)[-1])
     if numeric:
         lorelog_id = f"lorelog/LLG-{int(numeric.group(1)):04d}"
         lorelog_number_hits = [hit for hit in hits if hit[0].record_id == lorelog_id]
@@ -783,7 +825,7 @@ def choose_owner(
     return None
 
 
-def relevel_fallback_body(body: str) -> str:
+def relevel_fallback_body(body: str, internal_labels: set[str]) -> str:
     """Re-level headings inside a fallback verse beneath its h3 title."""
     output: list[str] = []
     for line in body.splitlines():
@@ -795,7 +837,7 @@ def relevel_fallback_body(body: str) -> str:
         # Internal collection/scaffolding labels belong to the copied verse
         # container, not the public heading outline; keep their visible text
         # without letting them split the titled verse search section.
-        if label in VERSE_INTERNAL_LABELS:
+        if label in internal_labels:
             id_attribute = f' id="{html.escape(explicit, quote=True)}"' if explicit else ""
             output.append(f'<p class="verse-copy__label"{id_attribute}>{label}</p>')
             continue
@@ -810,10 +852,11 @@ def append_trunk_publication(
     collection: str,
     entries: list[tuple[VerseRecord, Destination]],
     fallbacks: list[tuple[VerseRecord, Destination]],
+    internal_labels: set[str],
 ) -> None:
     trunk = root / f"{collection}.md"
     text = trunk.read_text(encoding="utf-8")
-    title = "Haiku" if collection == "haikus" else "Limerick"
+    title = VERSE_COLLECTION_TITLES[collection]
 
     lines = ["", f"## {title} index", ""]
     lines.append(
@@ -844,7 +887,7 @@ def append_trunk_publication(
             lines.append("")
             lines.append(f"**Canonical record:** `{verse.record_id}`")
             lines.append("")
-            body = relevel_fallback_body(verse.body)
+            body = relevel_fallback_body(verse.body, internal_labels)
             if body:
                 lines.append(body)
                 lines.append("")
@@ -853,8 +896,12 @@ def append_trunk_publication(
     trunk.write_text(text.rstrip("\n") + "\n" + "\n".join(lines).rstrip("\n") + "\n", encoding="utf-8")
 
 
-def soften_nested_generic_verse_headings(root: Path) -> int:
-    """Keep copied generic verse labels from splitting their titled search section."""
+def soften_nested_generic_verse_headings(
+    root: Path,
+    internal_labels: set[str],
+    internal_levels: dict[str, set[int]],
+) -> int:
+    """Keep copied verse labels from splitting their titled search section."""
     softened = 0
     for path in sorted(root.rglob("*.md")):
         if _collection_of(path, root) not in HOST_COLLECTIONS:
@@ -866,7 +913,13 @@ def soften_nested_generic_verse_headings(root: Path) -> int:
             if not match:
                 continue
             label, explicit = heading_parts(match.group(2).strip())
-            if label not in VERSE_INTERNAL_LABELS:
+            if label in VERSE_INTERNAL_LABELS:
+                internal = True
+            elif label in internal_labels and len(match.group(1)) in internal_levels.get(label, set()):
+                internal = True
+            else:
+                internal = False
+            if not internal:
                 continue
             id_attribute = f' id="{html.escape(explicit, quote=True)}"' if explicit else ""
             newline = "\n" if line.endswith("\n") else ""
@@ -973,20 +1026,17 @@ def remove_staged_verse_files(records: list[VerseRecord]) -> None:
 def build_redirects(records: list[VerseRecord], destinations: dict[str, Destination]) -> str:
     lines = [
         "# Legacy standalone verse article routes retired by inline publication.",
-        "# Cloudflare Pages canonicalizes legacy .html and trailing-slash spellings",
-        "# to the extensionless paths below. Source fragments are client-side and",
+        "# Dynamic rules normalize legacy .html and trailing-slash spellings to",
+        "# the extensionless paths below. Source fragments are client-side and",
         "# cannot be evaluated by Pages; each canonical legacy path redirects to",
         "# the mapped inline verse destination.",
     ]
     for record in sorted(records, key=lambda item: item.record_id):
         destination = destinations[record.record_id]
         lines.append(f"/{record.record_id} /{destination.public_fragment} 301")
-    lines.extend(
-        [
-            "/haikus/:verse_id/ /haikus/:verse_id 301",
-            "/limericks/:verse_id/ /limericks/:verse_id 301",
-        ]
-    )
+    for collection in sorted(VERSE_COLLECTIONS):
+        lines.append(f"/{collection}/:verse_id/ /{collection}/:verse_id 301")
+        lines.append(f"/{collection}/:verse_id.html /{collection}/:verse_id 301")
     return "\n".join(lines) + "\n"
 
 
@@ -1012,6 +1062,8 @@ def stage_verse_publication(
         raise ValueError(f"no verse records found beneath {root}")
     hosts = load_host_records(root)
     line_index = build_line_index(hosts)
+    internal_labels = internal_heading_labels(verses)
+    internal_levels = internal_heading_levels(verses)
 
     destinations: dict[str, Destination] = {}
     fallback_records: list[VerseRecord] = []
@@ -1029,7 +1081,8 @@ def stage_verse_publication(
                 occurrence = best_heading_for_occurrence(host, verse)
                 if occurrence is not None:
                     label, explicit, position = occurrence
-                    hits.append((host, label, explicit, position))
+                    if label not in VERSE_CONTAINER_LABELS:
+                        hits.append((host, label, explicit, position))
 
         owner = choose_owner(verse, hits) if hits else None
         if owner is None:
@@ -1096,18 +1149,24 @@ def stage_verse_publication(
             collection,
             by_collection[collection],
             fallback_by_collection[collection],
+            internal_labels,
         )
 
-    generic_headings_softened = soften_nested_generic_verse_headings(root)
+    generic_headings_softened = soften_nested_generic_verse_headings(
+        root,
+        internal_labels,
+        internal_levels,
+    )
     titles = {verse.record_id: verse.title for verse in verses}
     rewritten_links = rewrite_wiki_links(root, destinations, titles)
     relations_remapped, relations_dropped, relation_rewrites = rewrite_verse_relations(root, destinations)
 
     remaining = []
+    verse_target_re = re.compile(r"\[\[(?:" + "|".join(sorted(VERSE_COLLECTIONS)) + r")/")
     for path in sorted(root.rglob("*.md")):
         if _collection_of(path, root) in VERSE_COLLECTIONS and path.parent != root:
             text = path.read_text(encoding="utf-8")
-            if re.search(r"\[\[(?:haikus|limericks)/", text):
+            if verse_target_re.search(text):
                 remaining.append(str(path.relative_to(root)))
     if remaining:
         raise ValueError(
@@ -1187,7 +1246,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--clean-html-output",
         type=Path,
-        help="Remove stale haikus/ and limericks/ directories beneath a previous HTML output tree",
+        help="Remove stale verse collection directories beneath a previous HTML output tree",
     )
     args = parser.parse_args(argv)
 

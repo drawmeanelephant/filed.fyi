@@ -67,6 +67,16 @@ status: published
 
 Count: 1 records.
 """)
+    write(root / "aphorisms.md", """---
+title: "Aphorisms"
+id: aphorisms
+status: published
+---
+
+# Aphorisms
+
+Count: 2 records.
+""")
     write(root / "haikus" / "hai-test.md", """---
 title: "Test Haiku"
 id: haikus/HAI-0001
@@ -100,6 +110,34 @@ The second beat,
 Is also complete,  
 And closes the test refrain.  
 """)
+    write(root / "aphorisms" / "aph-compilation.md", """---
+title: "Compilation Frame"
+id: aphorisms/APH-0001
+parent: aphorisms
+status: archived
+---
+
+# Compilation Frame
+
+## Contextual Records
+
+First compilation paragraph with *emphasis*.
+
+Second compilation paragraph.
+""")
+    write(root / "aphorisms" / "aph-independent.md", """---
+title: "Independent Aphorism"
+id: aphorisms/APH-0002
+parent: aphorisms
+status: archived
+---
+
+# Independent Aphorism
+
+Independent paragraph one.
+
+Independent paragraph two.
+""")
     write(root / "mascots" / "001.test-host.md", """---
 title: "Test Host"
 id: mascots/M-0001
@@ -121,6 +159,20 @@ First cold ledger
 Second line of snow  
 
 Third line alone  
+
+## Aphorisms
+
+### Compilation Frame {#compilation-frame-2}
+
+## Contextual Records {#contextual-records-2}
+
+First compilation paragraph with emphasis.
+
+Second compilation paragraph.
+
+### Contextual Records {#contextual-records-3}
+
+A same-named later verse heading at a different level must remain a heading.
 """)
     write(root / "posts" / "linker.md", """---
 title: "Linker"
@@ -132,7 +184,7 @@ relations: [relates_to=haikus/HAI-0001]
 
 # Linker
 
-See [[haikus/HAI-0001|Test Haiku]] and [[limericks/LIM-0002|Fallback Limerick]].
+See [[haikus/HAI-0001|Test Haiku]], [[limericks/LIM-0002|Fallback Limerick]], [[aphorisms/APH-0001|Compilation Frame]], and [[aphorisms/APH-0002|Independent Aphorism]].
 """)
     return root
 
@@ -154,14 +206,16 @@ def test_inline_owner_and_fallback():
             redirects_output=redirects_path,
             clean_html_output=html_output,
         )
-        check("one inline owner", summary["inline_hosts"] == 1)
-        check("one trunk fallback", summary["fallbacks"] == 1)
-        check("two wiki links rewritten", summary["wiki_links_rewritten"] == 2)
+        check("two inline owners", summary["inline_hosts"] == 2)
+        check("two trunk fallbacks", summary["fallbacks"] == 2)
+        check("four wiki links rewritten", summary["wiki_links_rewritten"] == 4)
         check("verse relation remapped", summary["relations_remapped"] == 1)
         check("impossible self relation dropped", summary["relations_dropped"] == 1)
         check("standalone verse inputs removed",
               not (root / "haikus" / "hai-test.md").exists()
-              and not (root / "limericks" / "lim-fallback.md").exists())
+              and not (root / "limericks" / "lim-fallback.md").exists()
+              and not (root / "aphorisms" / "aph-compilation.md").exists()
+              and not (root / "aphorisms" / "aph-independent.md").exists())
         check("stale legacy output directory removed",
               not (html_output / "haikus").exists())
 
@@ -169,9 +223,17 @@ def test_inline_owner_and_fallback():
         check("inline wiki link rewritten to owner fragment",
               "[Test Haiku](/mascots/M-0001.html#test-haiku-inline)" in linker)
         fallback_anchor = stable_fallback_anchor("limericks/LIM-0002")
+        aphorism_fallback_anchor = stable_fallback_anchor("aphorisms/APH-0002")
         check("fallback wiki link rewritten to trunk fragment",
               f"[Fallback Limerick](/limericks.html#{fallback_anchor})" in linker)
-        check("no verse wiki target remains", "[[haikus/" not in linker and "[[limericks/" not in linker)
+        check("inline aphorism wiki link rewritten to owner fragment",
+              "[Compilation Frame](/mascots/M-0001.html#compilation-frame-2)" in linker)
+        check("independent aphorism wiki link rewritten to trunk fragment",
+              f"[Independent Aphorism](/aphorisms.html#{aphorism_fallback_anchor})" in linker)
+        check("no verse wiki target remains",
+              "[[haikus/" not in linker
+              and "[[limericks/" not in linker
+              and "[[aphorisms/" not in linker)
 
         host = (root / "mascots" / "001.test-host.md").read_text(encoding="utf-8")
         check("impossible self relation line removed", "relations:" not in host)
@@ -180,10 +242,17 @@ def test_inline_owner_and_fallback():
 
         haiku_trunk = (root / "haikus.md").read_text(encoding="utf-8")
         limerick_trunk = (root / "limericks.md").read_text(encoding="utf-8")
+        aphorism_trunk = (root / "aphorisms.md").read_text(encoding="utf-8")
         check("haiku trunk index uses inline destination",
               'href="/mascots/M-0001.html#test-haiku-inline"' in haiku_trunk)
         check("limerick trunk index uses fallback destination",
               f'href="/limericks.html#{fallback_anchor}"' in limerick_trunk)
+        check("aphorism trunk uses singular index label", "## Aphorism index" in aphorism_trunk)
+        check("aphorism trunk index uses inline destination",
+              'href="/mascots/M-0001.html#compilation-frame-2"' in aphorism_trunk)
+        check("independent aphorism staged on trunk fallback",
+              "Independent paragraph one." in aphorism_trunk
+              and f"{{#{aphorism_fallback_anchor}}}" in aphorism_trunk)
         check("fallback body staged on trunk",
               "A fallback verse must remain," in limerick_trunk
               and "Its stanza breaks not drift or wane." in limerick_trunk)
@@ -214,22 +283,47 @@ def test_inline_owner_and_fallback():
         check("map carries stanza witness groups",
               entries["haikus/HAI-0001"]["stanzas"]
               == [["First cold ledger", "Second line of snow"], ["Third line alone"]])
+        check("map inline aphorism destination explicit",
+              entries["aphorisms/APH-0001"]["destination"]
+              == "mascots/M-0001.html#compilation-frame-2")
+        check("map independent aphorism destination explicit",
+              entries["aphorisms/APH-0002"]["destination"]
+              == f"aphorisms.html#{aphorism_fallback_anchor}")
+        check("aphorism paragraphs are stanza witnesses",
+              entries["aphorisms/APH-0001"]["stanzas"]
+              == [["First compilation paragraph with emphasis."], ["Second compilation paragraph."]]
+              and entries["aphorisms/APH-0001"]["stanza_count"] == 2)
 
         check("nested generic verse label softened in staged host",
               '<p class="verse-copy__label">Haikus</p>' in host and "## Haikus" not in host)
-        check("generic heading softening counted", summary["generic_headings_softened"] == 1)
+        check("compilation internal label softened without losing visible text",
+              '<p class="verse-copy__label" id="contextual-records-2">Contextual Records</p>' in host
+              and "## Contextual Records {#contextual-records-2}" not in host)
+        check("same-named heading at non-compilation level remains a heading",
+              "### Contextual Records {#contextual-records-3}" in host)
+        check("generic heading softening counted", summary["generic_headings_softened"] == 2)
 
         redirects = redirects_path.read_text(encoding="utf-8")
         check("inline canonical legacy redirect present",
               "/haikus/HAI-0001 /mascots/M-0001.html#test-haiku-inline 301" in redirects)
         check("fallback canonical legacy redirect present",
               f"/limericks/LIM-0002 /limericks.html#{fallback_anchor} 301" in redirects)
-        check("legacy .html spellings left to Pages canonicalization",
+        check("inline aphorism canonical legacy redirect present",
+              "/aphorisms/APH-0001 /mascots/M-0001.html#compilation-frame-2 301" in redirects)
+        check("independent aphorism canonical legacy redirect present",
+              f"/aphorisms/APH-0002 /aphorisms.html#{aphorism_fallback_anchor} 301" in redirects)
+        check("no per-record static .html redirects",
               "/haikus/HAI-0001.html " not in redirects
-              and "/limericks/LIM-0002.html " not in redirects)
+              and "/limericks/LIM-0002.html " not in redirects
+              and "/aphorisms/APH-0001.html " not in redirects)
         check("trailing-slash normalizers present",
-              "/haikus/:verse_id/ /haikus/:verse_id 301" in redirects
+              "/aphorisms/:verse_id/ /aphorisms/:verse_id 301" in redirects
+              and "/haikus/:verse_id/ /haikus/:verse_id 301" in redirects
               and "/limericks/:verse_id/ /limericks/:verse_id 301" in redirects)
+        check(".html normalizers present",
+              "/aphorisms/:verse_id.html /aphorisms/:verse_id 301" in redirects
+              and "/haikus/:verse_id.html /haikus/:verse_id 301" in redirects
+              and "/limericks/:verse_id.html /limericks/:verse_id 301" in redirects)
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
 
@@ -250,6 +344,14 @@ status: published
 ---
 
 # Limericks
+""")
+    write(root / "aphorisms.md", """---
+title: "Aphorisms"
+id: aphorisms
+status: published
+---
+
+# Aphorisms
 """)
     write(root / "limericks" / "LIM-LLG-08xx-EPS.md", """---
 title: "Empathegy Productization Spur"
@@ -334,6 +436,30 @@ the drawer approves the evidence
     write(root / "mascots" / "325.peppy-clerk.md", mascot_haiku)
 
 
+def test_untitled_host_copy_uses_trunk_fallback():
+    print("== untitled host copy fallback ==")
+    tmp = tempfile.mkdtemp(prefix="verse-unanchored-test-")
+    try:
+        root = fixture_root(tmp)
+        host_path = root / "mascots" / "001.test-host.md"
+        host_path.write_text(
+            host_path.read_text(encoding="utf-8").replace(
+                "### Compilation Frame {#compilation-frame-2}\n\n", ""
+            ),
+            encoding="utf-8",
+        )
+        map_path = Path(tmp) / "map.json"
+        summary = stage_verse_publication(root, map_output=map_path)
+        entries = {entry["id"]: entry for entry in json.loads(map_path.read_text())["verses"]}
+        fallback_anchor = stable_fallback_anchor("aphorisms/APH-0001")
+        check("collection-section heading is not a verse owner anchor",
+              entries["aphorisms/APH-0001"]["destination"]
+              == f"aphorisms.html#{fallback_anchor}")
+        check("unanchored complete copy increases fallback count", summary["fallbacks"] == 3)
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
 def test_lorelog_derived_duplicate_copy_ownership():
     print("== Lorelog-derived duplicate ownership ==")
     tmp = tempfile.mkdtemp(prefix="verse-owner-test-")
@@ -359,6 +485,9 @@ def test_normalization_preserves_stanza_boundaries():
     left = normalize_verse_text("One  \nTwo\n\n\nThree’\n")
     right = normalize_verse_text("One\nTwo\n\nThree'\n")
     check("typography and blank-run normalization match", left == right)
+    anchored_heading = normalize_verse_text("## Contextual Records {#contextual-records-2}\n\nOne\n")
+    plain_heading = normalize_verse_text("## Contextual Records\n\nOne\n")
+    check("explicit heading anchors are markup, not comparison text", anchored_heading == plain_heading)
     different = normalize_verse_text("One\nTwo\nThree'\n")
     check("missing stanza break does not match", left != different)
     multiline_markup = normalize_verse_text('She misfiled a harvest as "*tropical  \nContract*"—a filing quite topical')
@@ -459,6 +588,8 @@ Second visible line
 
 def main():
     test_inline_owner_and_fallback()
+    print()
+    test_untitled_host_copy_uses_trunk_fallback()
     print()
     test_lorelog_derived_duplicate_copy_ownership()
     print()
