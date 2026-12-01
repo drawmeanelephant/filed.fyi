@@ -7,11 +7,11 @@ This directory contains the Python, Shell, and automation scripts used to build,
 ## 🛠️ Build & Publication Pipeline Scripts
 
 ### 📜 `filed-build.sh`
-* **Purpose**: Primary site build pipeline. Executes pre-render verse staging (`verse_stage.py`), compiles `content/` with Boris using the Cantilever production theme into `dist/cantilever/`, verifies post-render verse residue (`verse_residue.py`), audits HTML IDs (`audit_html_ids.py`), and executes the mandatory publication certification gate (`certify_publication.py`).
+* **Purpose**: Primary site build pipeline. Executes pre-render inline Cooklang staging (`cooklang_stage.py`) and verse staging (`verse_stage.py`) on a copied content tree, compiles that staged tree with Boris using the Cantilever production theme into `dist/cantilever/`, verifies post-render verse residue (`verse_residue.py`), audits HTML IDs (`audit_html_ids.py`), and executes the mandatory publication certification gate (`certify_publication.py`).
 * **Usage**: `./scripts/filed-build.sh`
 
 ### 📜 `filed-publish.sh`
-* **Purpose**: Generates publication artifacts under `publish/`, including HTML site, Intermediate Representation (IR), RAG data, AI Context projections, sitemap, and `llms.txt`. Runs relationship recovery and validation checks before release.
+* **Purpose**: Generates publication artifacts under `publish/`, including HTML site, Intermediate Representation (IR), RAG data, AI Context projections, sitemap, and `llms.txt`. The HTML export uses the same pre-rendered staged input as the production build; IR, RAG, Context, and `llms.txt` remain source-based exports of `content/`. Runs relationship recovery and validation checks before release.
 * **Usage**: `./scripts/filed-publish.sh`
 
 ### 📜 `cloudflare-build.sh`
@@ -78,6 +78,10 @@ This directory contains the Python, Shell, and automation scripts used to build,
 
 ## 🛡️ Presentation & Certification Gates
 
+### 📜 `cooklang_stage.py`
+* **Purpose**: **Pre-render** inline recipe staging for the bounded Cooklang pilot. Rewrites a *staged copy* of the Markdown host so Boris itself renders the recipe panel. The canonical inline fence is copied verbatim to a one-page scratch tree and compiled with the pinned Boris `--cooklang` mode solely to reuse its Oliver-backed parser, structured recipe IR facet, and adapted Markdown; this script does not parse Cooklang or build a parallel site. During the pilot exactly one marked recipe is permitted.
+* **Usage**: `python3 scripts/cooklang_stage.py <staged-content-dir> --boris-bin <boris>`
+
 ### 📜 `verse_stage.py`
 * **Purpose**: **Pre-render** presentation staging. Rewrites a *staged copy* of the Markdown content tree so Boris itself renders the **Related residue** panel — the appended verse sections (`## Related Aphorisms / Haikus / Limericks`) become one labelled panel (`<h2 id="verse-residue">`, id-free `<h3>` labels, `<h4>` poem titles) with all original heading ids preserved, empty/`Stub:`-only sections dropped, and long collections collapsed behind a native `<details>` element. Run automatically by `filed-build.sh` before the Boris compile.
 * **Usage**: `python3 scripts/verse_stage.py <staged-content-dir>`
@@ -113,6 +117,7 @@ This directory contains the Python, Shell, and automation scripts used to build,
 Run test suites individually to verify pipeline components:
 
 * `python3 scripts/test_certify_publication.py` — Tests stale-proof tamper matrix and certification gate invariants.
+* `python3 scripts/test_cooklang_stage.py` — Tests inline Cooklang directive extraction, Boris-adapter use, panel shape, and pilot bounds.
 * `python3 scripts/test_content_audit_policy.py` — Tests poetry ownership mapping and content audit policy verification.
 * `python3 scripts/test_ensure_boris.py` — Tests Boris binary resolution and checksum validation.
 * `python3 scripts/test_normalize_literal_newline_haikus.py` — Tests literal `\n` normalization safety and idempotency.

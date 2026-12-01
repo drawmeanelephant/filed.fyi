@@ -918,6 +918,100 @@ body {
 
 .article .callout blockquote { margin: 0.4rem 0 0; }
 
+.recipe-panel {
+  margin: var(--space-6) 0;
+  padding: 1.15rem 1.3rem 1.25rem;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: 0 0.3rem 1rem rgb(52 43 34 / 0.04);
+}
+
+.recipe-panel > h2 {
+  margin: 0 0 var(--space-4);
+  font-size: var(--text-xl);
+}
+
+.recipe-panel > h2::after {
+  width: 2rem;
+  height: 2px;
+  margin-top: var(--space-2);
+}
+
+.recipe-panel__meta {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-3);
+  margin: 0 0 var(--space-5);
+  padding: var(--space-3) 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.recipe-panel__meta div { min-width: 0; }
+
+.recipe-panel__meta dt {
+  margin: 0 0 var(--space-1);
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+.recipe-panel__meta dd {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.recipe-panel__timer {
+  border-bottom: 1px dashed var(--accent);
+}
+
+.recipe-panel__group {
+  margin-top: var(--space-4);
+  padding-top: var(--space-3);
+  border-top: 1px dashed var(--line);
+}
+
+.recipe-panel__label {
+  margin: 0 0 var(--space-2);
+  color: var(--accent-strong);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.recipe-panel ul,
+.recipe-panel ol {
+  margin: var(--space-2) 0 0;
+}
+
+.recipe-panel li > p {
+  margin: 0;
+}
+
+.recipe-panel li + li {
+  margin-top: var(--space-2);
+}
+
+.recipe-panel blockquote {
+  margin: var(--space-4) 0 0;
+  padding: var(--space-2) 0 var(--space-2) var(--space-3);
+  border-left-color: var(--muted);
+  color: var(--ink-soft);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: 1.55;
+}
+
 /* ---------- verse residue (appended poetry appendix) ----------
    Boris appends "Related Aphorisms / Haikus / Limericks" sections to the
    tail of records. The staged Markdown (scripts/verse_stage.py, run BEFORE
@@ -1332,6 +1426,8 @@ body {
   .site-footer--front { padding: var(--space-4) var(--space-4) var(--space-6); }
   .site-search__button { padding: 0 0.75rem; }
   .article { font-size: var(--text-base); }
+  .recipe-panel { padding: 1rem; }
+  .recipe-panel__meta { grid-template-columns: 1fr; }
 }
 
 @media (prefers-reduced-motion: reduce) {

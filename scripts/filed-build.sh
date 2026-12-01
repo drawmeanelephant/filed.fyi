@@ -35,13 +35,14 @@ if rg -n '^:::note\[' "$CONTENT_DIR" >/dev/null; then
   exit 1
 fi
 
-# Publication evidence certifies the exact bytes Boris renders. The verse
-# residue presentation must therefore exist BEFORE Boris runs, never by
-# rewriting certified HTML afterward. Stage the content tree, express the
-# residue panel in the staged Markdown, and compile the staged tree.
+# Publication evidence certifies the exact bytes Boris renders. Inline recipe
+# and verse-residue presentations must therefore exist BEFORE Boris runs,
+# never by rewriting certified HTML afterward. Stage the content tree, express
+# those panels in the staged Markdown, and compile the staged tree.
 rm -rf "$STAGE_DIR"
 mkdir -p "$STAGE_DIR"
 cp -R "$CONTENT_DIR"/. "$STAGE_DIR"/
+python3 scripts/cooklang_stage.py "$STAGE_DIR" --boris-bin "$BORIS_BIN"
 python3 scripts/verse_stage.py "$STAGE_DIR"
 
 "$BORIS_BIN" \

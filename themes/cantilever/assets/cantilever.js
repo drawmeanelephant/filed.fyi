@@ -183,6 +183,22 @@
     return path.split('/').every(function (segment) { return segment && segment !== '.' && segment !== '..'; });
   }
 
+  function isWordCharacter(value) {
+    return typeof value === 'string' && value.length === 1 && /[\p{L}\p{N}]/u.test(value);
+  }
+
+  function containsTerm(value, term) {
+    var index = value.indexOf(term);
+    while (index >= 0) {
+      var before = index > 0 ? value.charAt(index - 1) : '';
+      var afterIndex = index + term.length;
+      var after = afterIndex < value.length ? value.charAt(afterIndex) : '';
+      if (!isWordCharacter(before) && !isWordCharacter(after)) return true;
+      index = value.indexOf(term, index + 1);
+    }
+    return false;
+  }
+
   function scoreDocument(doc, terms, phrase) {
     var title = normalize(doc.title);
     var best = null;
@@ -190,12 +206,12 @@
       var values = [normalize(section.heading), normalize(section.text), normalize(section.code)];
       var score = 0;
       terms.forEach(function (term) {
-        if (title.indexOf(term) >= 0) score += 16;
-        if (values[0].indexOf(term) >= 0) score += 10;
-        if (values[1].indexOf(term) >= 0) score += 2;
-        if (values[2].indexOf(term) >= 0) score += 1;
+        if (containsTerm(title, term)) score += 16;
+        if (containsTerm(values[0], term)) score += 10;
+        if (containsTerm(values[1], term)) score += 2;
+        if (containsTerm(values[2], term)) score += 1;
       });
-      if (phrase && (title.indexOf(phrase) >= 0 || values.some(function (value) { return value.indexOf(phrase) >= 0; }))) score += 8;
+      if (phrase && (title.indexOf(phrase) >= 0 || values.some(function (value) { return value.indexOf(phrase) >= 0; }))) score += 8 * terms.length;
       if (score && section.level === 1) score += 1;
       if (score && (!best || score > best.score)) best = { doc: doc, section: section, sectionIndex: sectionIndex, score: score };
     });

@@ -87,6 +87,8 @@ The publishing routine writes HTML, IR, RAG, Context, sitemap, and `llms.txt` ar
 ./scripts/filed-publish.sh
 ```
 
+The HTML export uses the same pre-rendered staged content as the production build. IR, RAG, Context, and `llms.txt` remain source-based exports of `content/`; for the inline Cooklang pilot, RAG and Context carry the authored fence on the host page rather than the generated presentation panel.
+
 Review `publish/README.txt` before uploading source-derived RAG or Context artifacts. Publication scripts perform defensive UTF-8 validation checks on `llms.txt` exports to ensure release artifact safety.
 
 ---
