@@ -553,6 +553,13 @@ class Destination:
     def public_fragment(self) -> str:
         return f"{self.public_path}#{self.fragment}"
 
+    @property
+    def redirect_fragment(self) -> str:
+        public_path = self.public_path
+        if public_path.endswith(".html"):
+            public_path = public_path[:-5]
+        return f"{public_path}#{self.fragment}"
+
 
 def _collection_of(path: Path, root: Path) -> str:
     relative = path.relative_to(root)
@@ -1028,12 +1035,13 @@ def build_redirects(records: list[VerseRecord], destinations: dict[str, Destinat
         "# Legacy standalone verse article routes retired by inline publication.",
         "# Dynamic rules normalize legacy .html and trailing-slash spellings to",
         "# the extensionless paths below. Source fragments are client-side and",
-        "# cannot be evaluated by Pages; each canonical legacy path redirects to",
-        "# the mapped inline verse destination.",
+        "# cannot be evaluated by Pages; each canonical legacy path redirects",
+        "# directly to the extensionless inline verse destination so fragments",
+        "# are not dropped by a subsequent Pages .html canonicalization hop.",
     ]
     for record in sorted(records, key=lambda item: item.record_id):
         destination = destinations[record.record_id]
-        lines.append(f"/{record.record_id} /{destination.public_fragment} 301")
+        lines.append(f"/{record.record_id} /{destination.redirect_fragment} 301")
     for collection in sorted(VERSE_COLLECTIONS):
         lines.append(f"/{collection}/:verse_id/ /{collection}/:verse_id 301")
         lines.append(f"/{collection}/:verse_id.html /{collection}/:verse_id 301")

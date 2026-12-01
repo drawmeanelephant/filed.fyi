@@ -305,13 +305,13 @@ def test_inline_owner_and_fallback():
 
         redirects = redirects_path.read_text(encoding="utf-8")
         check("inline canonical legacy redirect present",
-              "/haikus/HAI-0001 /mascots/M-0001.html#test-haiku-inline 301" in redirects)
+              "/haikus/HAI-0001 /mascots/M-0001#test-haiku-inline 301" in redirects)
         check("fallback canonical legacy redirect present",
-              f"/limericks/LIM-0002 /limericks.html#{fallback_anchor} 301" in redirects)
+              f"/limericks/LIM-0002 /limericks#{fallback_anchor} 301" in redirects)
         check("inline aphorism canonical legacy redirect present",
-              "/aphorisms/APH-0001 /mascots/M-0001.html#compilation-frame-2 301" in redirects)
+              "/aphorisms/APH-0001 /mascots/M-0001#compilation-frame-2 301" in redirects)
         check("independent aphorism canonical legacy redirect present",
-              f"/aphorisms/APH-0002 /aphorisms.html#{aphorism_fallback_anchor} 301" in redirects)
+              f"/aphorisms/APH-0002 /aphorisms#{aphorism_fallback_anchor} 301" in redirects)
         check("no per-record static .html redirects",
               "/haikus/HAI-0001.html " not in redirects
               and "/limericks/LIM-0002.html " not in redirects

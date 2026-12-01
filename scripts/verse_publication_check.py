@@ -156,6 +156,13 @@ def is_dynamic_redirect(source: str) -> bool:
     return "*" in source or re.search(r"/:[A-Za-z]\w*", source) is not None
 
 
+def extensionless_fragment(destination: str) -> str:
+    path, separator, fragment = destination.partition("#")
+    if path.endswith(".html"):
+        path = path[:-5]
+    return path + separator + fragment
+
+
 def fragment_section_html(rendered: str, fragment: str) -> str:
     """HTML following a heading fragment until the next heading of equal or higher rank."""
     start_match = re.search(
@@ -426,7 +433,7 @@ def check_publication(html_dir: Path, map_path: Path) -> list[str]:
                 findings.append(f"mapped search section has empty indexed text for {label}")
 
         required_sitemap_paths.add(public_path)
-        expected_redirect = f"/{destination}"
+        expected_redirect = f"/{extensionless_fragment(destination)}"
         legacy_source = f"/{record_id}"
         actual_redirect = static_redirect_rules.get(legacy_source)
         if actual_redirect is None:
