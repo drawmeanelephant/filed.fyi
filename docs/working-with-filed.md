@@ -99,6 +99,46 @@ second database that the Markdown corpus must obey.
 When a wrapper disagrees with Boris, determine which rule is actually intended
 before changing content to satisfy the wrapper.
 
+### Inline Cooklang pilot
+
+Filed has one bounded inline-recipe pilot on `reference/FREF-0945-44FEL`. The
+source of record is the host page's explicitly marked Cooklang fence:
+
+````markdown
+<!-- filed-cooklang
+title: Traditional Fellowship
+id: traditional-fellowship
+preparation: 11 minutes
+yield: 1 fellowship
+-->
+```cooklang
+...
+```
+````
+
+The pinned Boris compiler exposes Cooklang only as a whole-tree input mode.
+`python3 scripts/cooklang_stage.py <staged-content-dir>` is therefore the
+bounded pre-render seam: it copies the inline fence verbatim into a one-page
+scratch tree, invokes the pinned Boris binary with `--cooklang` solely to reuse
+its Oliver-backed parser, structured recipe IR facet, and adapted Markdown, and
+rewrites only the staged host copy into the inline panel. It does not parse
+Cooklang itself and it is not a parallel site build. The pilot is capped at one
+marked recipe until maintainers approve the display and search behavior.
+
+`filed-build.sh` and the HTML portion of `filed-publish.sh` compile that staged
+tree, so rendered HTML, the rendered-search index, and publication proof all
+cover the same panel bytes readers receive. The recipe has no standalone route,
+graph node, collection child, sitemap URL, or search document; its public
+destination is `reference/FREF-0945-44FEL.html#traditional-fellowship`.
+
+IR, RAG, Context, and `llms.txt` exports intentionally remain source-based:
+Boris reads the original `content/` tree for those artifacts. RAG and Context
+carry the host document with the literal directive and Cooklang fence as
+authored. IR remains the graph/frontmatter projection and gains no recipe node
+or facet; `llms.txt` remains the derived catalog. None carries the generated
+presentation panel. This is deliberate provenance behavior, not a second
+recipe copy.
+
 ---
 
 ## 4. Frontmatter: Boris grammar vs Filed policy
