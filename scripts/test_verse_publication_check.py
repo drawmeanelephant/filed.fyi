@@ -103,7 +103,7 @@ def fixture(
     legacy_source = "/haikus/HAI-0001.html" if html_redirect else "/haikus/HAI-0001"
     write(
         html_dir / "_redirects",
-        f"""{legacy_source} /mascots/M-0001.html#test-haiku 301
+        f"""{legacy_source} /mascots/M-0001#test-haiku 301
 /aphorisms/:verse_id/ /aphorisms/:verse_id 301
 /aphorisms/:verse_id.html /aphorisms/:verse_id 301
 /haikus/:verse_id/ /haikus/:verse_id 301
@@ -280,6 +280,17 @@ def main():
           any("missing legacy redirect for haikus/HAI-0001" in finding for finding in html_redirect_findings))
     check("legacy .html rule rejected as coverage",
           any("unexpected verse redirect rule" in finding for finding in html_redirect_findings))
+
+    html_target_findings = run_redirect_mutation(
+        lambda path: path.write_text(
+            path.read_text(encoding="utf-8").replace(
+                "/mascots/M-0001#test-haiku", "/mascots/M-0001.html#test-haiku"
+            ),
+            encoding="utf-8",
+        )
+    )
+    check(".html redirect target rejected",
+          any("legacy redirect for haikus/HAI-0001 is" in finding for finding in html_target_findings))
 
     missing_relation_findings = run_case("missing-relation", missing_relation=True)
     check("missing rendered relation owner link detected",
