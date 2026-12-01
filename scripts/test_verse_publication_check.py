@@ -67,6 +67,7 @@ def fixture(
 </article></body></html>
 """,
     )
+    write(html_dir / "aphorisms.html", "<html><body>Aphorisms</body></html>\n")
     write(html_dir / "haikus.html", '<html><body><a href="/mascots/M-0001.html#test-haiku">Test Haiku</a></body></html>\n')
     write(html_dir / "limericks.html", "<html><body>Limericks</body></html>\n")
     relation_html = "" if missing_relation else """<section class="semantic-relations" aria-label="Semantic relations">
@@ -103,6 +104,7 @@ def fixture(
     write(
         html_dir / "_redirects",
         f"""{legacy_source} /mascots/M-0001.html#test-haiku 301
+/aphorisms/:verse_id/ /aphorisms/:verse_id 301
 /haikus/:verse_id/ /haikus/:verse_id 301
 /limericks/:verse_id/ /limericks/:verse_id 301
 """,
@@ -168,6 +170,16 @@ def run_case(name, **kwargs):
         shutil.rmtree(tmp, ignore_errors=True)
 
 
+def run_output_mutation(mutate):
+    tmp = tempfile.mkdtemp(prefix="verse-publication-check-test-")
+    try:
+        html_dir, map_path = fixture(tmp)
+        mutate(html_dir)
+        return check_publication(html_dir, map_path)
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
 def run_redirect_mutation(mutate):
     tmp = tempfile.mkdtemp(prefix="verse-publication-check-test-")
     try:
@@ -196,6 +208,39 @@ def main():
     check("complete fixture passes", run_case("pass") == [])
     check("precise witness exceptions satisfy source-line accounting",
           run_case("pass-with-exception", witness_exception=True) == [])
+
+    aphorism_html_findings = run_output_mutation(
+        lambda html_dir: (
+            (html_dir / "aphorisms").mkdir(exist_ok=True),
+            (html_dir / "aphorisms" / "APH-0001.html").write_text("stale", encoding="utf-8"),
+        )
+    )
+    check("standalone aphorism HTML detected",
+          any("standalone aphorisms HTML file" in finding for finding in aphorism_html_findings))
+
+    def add_aphorism_search_document(html_dir):
+        search_path = html_dir / "_boris" / "search" / "search-index.json"
+        payload = json.loads(search_path.read_text(encoding="utf-8"))
+        payload["documents"].append({"path": "aphorisms/APH-0001.html", "title": "Stale", "sections": []})
+        search_path.write_text(json.dumps(payload), encoding="utf-8")
+
+    aphorism_search_findings = run_output_mutation(add_aphorism_search_document)
+    check("standalone aphorism search document detected",
+          any("standalone verse search document remains: aphorisms/APH-0001.html" in finding
+              for finding in aphorism_search_findings))
+
+    aphorism_sitemap_findings = run_output_mutation(
+        lambda html_dir: (html_dir / "sitemap.xml").write_text(
+            (html_dir / "sitemap.xml").read_text(encoding="utf-8").replace(
+                "</urlset>",
+                "<url><loc>https://filed.fyi/aphorisms/APH-0001.html</loc></url></urlset>",
+            ),
+            encoding="utf-8",
+        )
+    )
+    check("standalone aphorism sitemap URL detected",
+          any("standalone verse sitemap URL remains: https://filed.fyi/aphorisms/APH-0001.html" in finding
+              for finding in aphorism_sitemap_findings))
 
     collapsed_findings = run_case("collapsed", collapsed=True)
     check("collapsed stanza paragraphs detected",
@@ -264,6 +309,16 @@ def main():
     )
     check("trailing-slash normalizer required",
           any("missing trailing-slash normalizer redirect for haikus" in finding for finding in normalizer_findings))
+
+    aphorism_normalizer_findings = run_redirect_mutation(
+        lambda path: path.write_text(
+            path.read_text(encoding="utf-8").replace("/aphorisms/:verse_id/ /aphorisms/:verse_id 301\n", ""),
+            encoding="utf-8",
+        )
+    )
+    check("aphorism trailing-slash normalizer required",
+          any("missing trailing-slash normalizer redirect for aphorisms" in finding
+              for finding in aphorism_normalizer_findings))
 
     if FAILURES:
         print("FAILED:")

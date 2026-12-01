@@ -4,7 +4,7 @@
 This validator is read-only.  It checks the certified HTML tree against the
 explicit pre-render map written by ``scripts/verse_publish_stage.py``:
 
-  * no standalone haiku/limerick article HTML survives;
+  * no standalone aphorism/haiku/limerick article HTML survives;
   * search and sitemap contain no standalone verse documents or URLs;
   * every mapped destination file exists, contains exactly one target fragment,
     and exposes the mapped verse heading in the rendered search index;
@@ -34,7 +34,7 @@ import sys
 from html.parser import HTMLParser
 from pathlib import Path
 
-VERSE_COLLECTIONS = ("haikus", "limericks")
+VERSE_COLLECTIONS = ("aphorisms", "haikus", "limericks")
 MAX_STATIC_REDIRECTS = 2000
 
 _TYPOGRAPHY = str.maketrans(
@@ -258,7 +258,7 @@ def check_publication(html_dir: Path, map_path: Path) -> list[str]:
             for document in documents:
                 path = document.get("path", "")
                 search_documents[path] = document
-                if path.startswith(("haikus/", "limericks/")):
+                if path.startswith(tuple(f"{collection}/" for collection in VERSE_COLLECTIONS)):
                     findings.append(f"standalone verse search document remains: {path}")
         except (OSError, UnicodeError, json.JSONDecodeError) as error:
             findings.append(f"rendered search index unreadable: {error}")
@@ -270,8 +270,11 @@ def check_publication(html_dir: Path, map_path: Path) -> list[str]:
     else:
         sitemap = sitemap_path.read_text(encoding="utf-8")
         sitemap_urls = set(re.findall(r"<loc>(.*?)</loc>", sitemap))
+        verse_url_re = re.compile(
+            r"https://filed\.fyi/(?:" + "|".join(VERSE_COLLECTIONS) + r")/"
+        )
         for url in sorted(sitemap_urls):
-            if re.search(r"https://filed\.fyi/(?:haikus|limericks)/", url):
+            if verse_url_re.search(url):
                 findings.append(f"standalone verse sitemap URL remains: {url}")
 
     redirects_path = html_dir / "_redirects"
@@ -477,7 +480,7 @@ def check_publication(html_dir: Path, map_path: Path) -> list[str]:
     unexpected_verse_redirects = [
         source
         for source, _, _ in redirect_rules
-        if source.startswith(("/haikus/", "/limericks/"))
+        if source.startswith(tuple(f"/{collection}/" for collection in VERSE_COLLECTIONS))
         and source not in {f"/{entry.get('id')}" for entry in verses}
         and source not in expected_dynamic_sources
     ]
