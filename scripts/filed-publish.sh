@@ -18,19 +18,22 @@ fi
 
 mkdir -p "$PUBLISH_DIR"
 
-rm -rf "$STAGE_DIR"
-mkdir -p "$STAGE_DIR"
-cp -R "$CONTENT_DIR"/. "$STAGE_DIR"/
-python3 scripts/cooklang_stage.py "$STAGE_DIR" --boris-bin "$BORIS_BIN"
-python3 scripts/verse_stage.py "$STAGE_DIR"
-
 echo "==> Exporting Filed publishing artifacts to $PUBLISH_DIR"
 echo "    Boris: $BORIS_BIN"
 echo "    Input: $CONTENT_DIR"
 echo "    HTML staged input: $STAGE_DIR"
 echo "    Theme: $THEME"
 
-"$BORIS_BIN" --input "$STAGE_DIR" --theme "$THEME" --html-dir "$PUBLISH_DIR/site" --sitemap --site-url "$SITE_URL" --jobs "$BORIS_JOBS" --quiet
+BORIS_BIN="$BORIS_BIN" \
+CONTENT_DIR="$CONTENT_DIR" \
+THEME="$THEME" \
+DIST_DIR="$PUBLISH_DIR/site" \
+STAGE_DIR="$PUBLISH_DIR/.stage-content" \
+STAGE_HOSTING_DIR="$PUBLISH_DIR/.stage-hosting" \
+VERSE_META_DIR="$PUBLISH_DIR/.stage-verse-publication" \
+SITE_URL="$SITE_URL" \
+BORIS_JOBS="$BORIS_JOBS" \
+  ./scripts/filed-build.sh
 "$BORIS_BIN" --input "$CONTENT_DIR" --out "$PUBLISH_DIR/ir" --quiet
 "$BORIS_BIN" --input "$CONTENT_DIR" --rag-dir "$PUBLISH_DIR/rag" --quiet
 "$BORIS_BIN" --input "$CONTENT_DIR" --context-dir "$PUBLISH_DIR/context" --quiet
@@ -74,7 +77,7 @@ fi
 cat > "$PUBLISH_DIR/README.txt" <<'EOF'
 Filed publishing artifacts
 
-site/     Public HTML site (add a theme build here when publishing).
+site/     Public HTML site built through the staged inline-publication pipeline.
 llms.txt  Public crawler/discovery index, when supported by Boris.
 context/  Provenance-rich bundle for deliberate LLM context uploads.
 rag/      Retrieval corpus for local or hosted RAG systems.

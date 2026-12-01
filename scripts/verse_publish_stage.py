@@ -14,7 +14,8 @@ rewrites that staged copy before Boris runs:
   * adds a verse index to each collection trunk whose links use the selected
     public ``path#fragment`` destinations;
   * rewrites wiki links to verse IDs as ordinary root-relative Markdown links;
-  * removes staged relation edges that target omitted verse entities;
+  * remaps staged relation edges that target omitted verse entities to their
+    public owner records, dropping only impossible self-edges or duplicates;
   * removes the standalone verse Markdown files from the staged input only;
   * writes the explicit verse-ID-to-destination map used by the post-render
     gate, plus Cloudflare Pages ``_redirects`` compatibility rules; and
@@ -46,6 +47,18 @@ from pathlib import Path
 
 HOST_COLLECTIONS = {"mascots", "lorelog", "reference", "posts"}
 VERSE_COLLECTIONS = {"haikus", "limericks"}
+VERSE_INTERNAL_LABELS = {
+    "9",
+    "Archival Additions",
+    "Archival Limericks",
+    "Archival Records",
+    "Archival Residue",
+    "Archival Verses",
+    "Continuity Renderings",
+    "Haikus",
+    "Inherited Assumptions",
+    "Limericks",
+}
 
 HEADING_RE = re.compile(r"^(#{1,6})[ \t]+(.*?)\s*$", re.M)
 EXPLICIT_ID_RE = re.compile(r"\s*\{#([A-Za-z0-9][A-Za-z0-9_-]*)\}\s*$")
@@ -149,37 +162,54 @@ def rendered_text_line(line: str) -> str:
     return line
 
 
-def verse_text_lines(raw_body: str) -> list[str]:
-    """Rendered-text witness lines for post-render destination checks.
+def strict_witness_line(raw_line: str) -> str:
+    if any(marker in raw_line for marker in ("<", ">", "\\", "*", "_", "`")):
+        return ""
+    return rendered_text_line(normalize_verse_text(raw_line))
 
-    Owner selection still compares the complete normalized body.  For the
-    post-render spot check, prefer lines whose source spelling survives the
-    Markdown renderer directly; lines using inline code, raw HTML, escaped
-    punctuation, or emphasis are deliberately not used as witnesses.
-    """
-    witnesses: list[str] = []
+
+def verse_stanzas(raw_body: str) -> list[list[str]]:
+    """Rendered-text witness lines grouped into blank-line-separated stanzas."""
+    strict_groups: list[list[str]] = []
+    current: list[str] = []
+    strict_witnesses = 0
     for raw_line in raw_body.splitlines():
         if not raw_line.strip() or raw_line.lstrip().startswith("#"):
+            if current:
+                strict_groups.append(current)
+                current = []
             continue
-        if any(marker in raw_line for marker in ("<", ">", "\\", "*", "_", "`")):
-            continue
-        normalized = normalize_verse_text(raw_line)
-        rendered = rendered_text_line(normalized)
+        rendered = strict_witness_line(raw_line)
         if rendered:
-            witnesses.append(rendered)
-    if witnesses:
-        return witnesses
+            strict_witnesses += 1
+            current.append(rendered)
+    if current:
+        strict_groups.append(current)
+    if strict_witnesses:
+        return strict_groups
 
     # Some records emphasize every poetic line. In that case the markup-free
     # normalized rendering is still a useful witness: owner selection has
     # already required the complete normalized body, and the renderer's own
     # output shows whether the destination kept those lines.
+    fallback_groups: list[list[str]] = []
     for line in normalize_verse_text(raw_body).splitlines():
-        if line.strip() and not line.lstrip().startswith("#"):
-            rendered = rendered_text_line(line)
-            if rendered:
-                witnesses.append(rendered)
-    return witnesses
+        if not line.strip() or line.lstrip().startswith("#"):
+            if current:
+                fallback_groups.append(current)
+                current = []
+            continue
+        rendered = rendered_text_line(line)
+        if rendered:
+            current.append(rendered)
+    if current:
+        fallback_groups.append(current)
+    return fallback_groups
+
+
+def verse_text_lines(raw_body: str) -> list[str]:
+    """Rendered-text witness lines for post-render destination checks."""
+    return [line for stanza in verse_stanzas(raw_body) for line in stanza]
 
 
 def stanza_count(normalized_body: str) -> int:
@@ -438,18 +468,17 @@ def best_heading_for_occurrence(
     return label, explicit, position
 
 
-def preferred_collection(record_id: str) -> str | None:
-    stem = record_id.split("/", 1)[-1]
+def preferred_collection(verse: VerseRecord) -> str | None:
+    stem = verse.record_id.split("/", 1)[-1]
+    evidence = f"{stem} {verse.source_path.name}".lower()
+    if "-llg-" in evidence or "-ds-" in evidence:
+        return "lorelog"
+    if "-fref-" in evidence:
+        return "reference"
+    if "-ffp-" in evidence or re.fullmatch(r"(?:HAI|LIM)-FFP-\d+", stem):
+        return "posts"
     if re.fullmatch(r"(?:HAI|LIM)-\d+", stem):
         return "mascots"
-    if "-LLG-" in stem:
-        return "lorelog"
-    if "-FREF-" in stem:
-        return "reference"
-    if "-FFP-" in stem or re.fullmatch(r"(?:HAI|LIM)-FFP-\d+", stem):
-        return "posts"
-    if "-DS-" in stem:
-        return "lorelog"
     return None
 
 
@@ -466,8 +495,16 @@ def choose_owner(
         host, label, explicit, position = relation_matches[0]
         return host, label, explicit, position, "declared-relation"
 
-    preferred = preferred_collection(verse.record_id)
     pool = hits
+    numeric = re.fullmatch(r"(?:HAI|LIM)-(\d+)", verse.record_id.split("/", 1)[-1])
+    if numeric:
+        lorelog_id = f"lorelog/LLG-{int(numeric.group(1)):04d}"
+        lorelog_number_hits = [hit for hit in hits if hit[0].record_id == lorelog_id]
+        if len(lorelog_number_hits) == 1:
+            host, label, explicit, position = lorelog_number_hits[0]
+            return host, label, explicit, position, "lorelog-number"
+
+    preferred = preferred_collection(verse)
     if preferred:
         preferred_hits = [hit for hit in hits if hit[0].collection == preferred]
         if len(preferred_hits) == 1:
@@ -475,6 +512,15 @@ def choose_owner(
             return host, label, explicit, position, f"preferred-{preferred}"
         if preferred_hits:
             pool = preferred_hits
+    else:
+        for collection in ("lorelog", "mascots", "reference", "posts"):
+            collection_hits = [hit for hit in hits if hit[0].collection == collection]
+            if len(collection_hits) == 1:
+                host, label, explicit, position = collection_hits[0]
+                return host, label, explicit, position, f"preferred-{collection}"
+            if collection_hits:
+                pool = collection_hits
+                break
 
     title_key = plain_key(verse.title)
     title_hits = [hit for hit in pool if plain_key(hit[0].title) == title_key]
@@ -482,7 +528,6 @@ def choose_owner(
         host, label, explicit, position = title_hits[0]
         return host, label, explicit, position, "host-title"
 
-    numeric = re.fullmatch(r"(?:HAI|LIM)-(\d+)", verse.record_id.split("/", 1)[-1])
     if numeric:
         number = str(int(numeric.group(1)))
         numeric_hits = [
@@ -507,11 +552,13 @@ def relevel_fallback_body(body: str) -> str:
         if not match:
             output.append(line)
             continue
-        label, _ = heading_parts(match.group(2))
-        if label in {"Haikus", "Limericks"}:
-            # The fallback entry title already supplies the public anchor.
-            # Repeating the generic collection heading in every recovered
-            # record would emit duplicate id="haikus"/"limericks" elements.
+        label, explicit = heading_parts(match.group(2))
+        # Internal collection/scaffolding labels belong to the copied verse
+        # container, not the public heading outline; keep their visible text
+        # without letting them split the titled verse search section.
+        if label in VERSE_INTERNAL_LABELS:
+            id_attribute = f' id="{html.escape(explicit, quote=True)}"' if explicit else ""
+            output.append(f'<p class="verse-copy__label"{id_attribute}>{label}</p>')
             continue
         level = len(match.group(1))
         new_level = 4 if level in (1, 2, 3) else min(6, level + 1)
@@ -567,6 +614,31 @@ def append_trunk_publication(
     trunk.write_text(text.rstrip("\n") + "\n" + "\n".join(lines).rstrip("\n") + "\n", encoding="utf-8")
 
 
+def soften_nested_generic_verse_headings(root: Path) -> int:
+    """Keep copied generic verse labels from splitting their titled search section."""
+    softened = 0
+    for path in sorted(root.rglob("*.md")):
+        if _collection_of(path, root) not in HOST_COLLECTIONS:
+            continue
+        lines = path.read_text(encoding="utf-8").splitlines(keepends=True)
+        changed = False
+        for index, line in enumerate(lines):
+            match = HEADING_RE.match(line.rstrip("\n"))
+            if not match:
+                continue
+            label, explicit = heading_parts(match.group(2).strip())
+            if label not in VERSE_INTERNAL_LABELS:
+                continue
+            id_attribute = f' id="{html.escape(explicit, quote=True)}"' if explicit else ""
+            newline = "\n" if line.endswith("\n") else ""
+            lines[index] = f'<p class="verse-copy__label"{id_attribute}>{label}</p>{newline}'
+            softened += 1
+            changed = True
+        if changed:
+            path.write_text("".join(lines), encoding="utf-8")
+    return softened
+
+
 def rewrite_wiki_links(root: Path, destinations: dict[str, Destination], titles: dict[str, str]) -> int:
     rewritten = 0
 
@@ -588,36 +660,70 @@ def rewrite_wiki_links(root: Path, destinations: dict[str, Destination], titles:
     return rewritten
 
 
-def strip_verse_relations(root: Path, verse_ids: set[str]) -> int:
-    stripped = 0
-    relation_line = re.compile(r"^relations:[ \t]*\[(.*?)\][ \t]*$", re.M)
+def rewrite_verse_relations(
+    root: Path, destinations: dict[str, Destination]
+) -> tuple[int, int, list[dict[str, str]]]:
+    remapped = 0
+    dropped = 0
+    rewrites: list[dict[str, str]] = []
+    relation_line = re.compile(r"^relations:[ \t]*\[(.*?)\][ \t]*(?:\n|$)", re.M)
     for path in sorted(root.rglob("*.md")):
         if _collection_of(path, root) in VERSE_COLLECTIONS and path.parent != root:
             continue
         text = path.read_text(encoding="utf-8")
+        frontmatter, _ = split_frontmatter(text)
+        source_id = _record_id(frontmatter, path, root)
 
         def rewrite(match: re.Match[str]) -> str:
-            nonlocal stripped
+            nonlocal remapped, dropped
             kept = []
-            removed = False
-            for item in match.group(1).split(","):
-                target = item.split("=", 1)[1].strip() if "=" in item else ""
-                if target in verse_ids:
-                    removed = True
-                    stripped += 1
-                elif item.strip():
-                    kept.append(item.strip())
+            seen: set[tuple[str, str]] = set()
+            changed = False
+            for raw_item in match.group(1).split(","):
+                item = raw_item.strip()
+                if not item:
+                    continue
+                if "=" not in item:
+                    kept.append(item)
+                    continue
+                kind, target = (part.strip() for part in item.split("=", 1))
+                mapped_target = target
+                destination = destinations.get(target)
+                if destination is not None:
+                    mapped_target = destination.host_id
+                    changed = True
+                    if mapped_target == source_id:
+                        dropped += 1
+                        continue
+                    remapped += 1
+                    rewrites.append(
+                        {
+                            "source": source_id,
+                            "kind": kind,
+                            "verse": target,
+                            "target": mapped_target,
+                            "target_path": f"{mapped_target}.html",
+                            "verse_destination": destination.public_fragment,
+                        }
+                    )
+                key = (kind, mapped_target)
+                if key in seen:
+                    dropped += 1
+                    changed = True
+                    continue
+                seen.add(key)
+                kept.append(f"{kind}={mapped_target}")
             if not kept:
                 return ""
-            return "relations: [" + ", ".join(kept) + "]" if removed else match.group(0)
+            if not changed:
+                return match.group(0)
+            newline = "\n" if match.group(0).endswith("\n") else ""
+            return "relations: [" + ", ".join(kept) + "]" + newline
 
         updated = relation_line.sub(rewrite, text)
-        # Removing a whole line can leave its newline behind; collapse only the
-        # exact double-newline frontmatter artifact produced by that removal.
-        updated = updated.replace("\n\nparent:", "\nparent:", 1)
         if updated != text:
             path.write_text(updated, encoding="utf-8")
-    return stripped
+    return remapped, dropped, rewrites
 
 
 def remove_staged_verse_files(records: list[VerseRecord]) -> None:
@@ -628,12 +734,20 @@ def remove_staged_verse_files(records: list[VerseRecord]) -> None:
 def build_redirects(records: list[VerseRecord], destinations: dict[str, Destination]) -> str:
     lines = [
         "# Legacy standalone verse article routes retired by inline publication.",
-        "# Source fragments are client-side and cannot be evaluated by Pages; each",
-        "# legacy article path redirects to the canonical inline verse destination.",
+        "# Cloudflare Pages canonicalizes legacy .html and trailing-slash spellings",
+        "# to the extensionless paths below. Source fragments are client-side and",
+        "# cannot be evaluated by Pages; each canonical legacy path redirects to",
+        "# the mapped inline verse destination.",
     ]
     for record in sorted(records, key=lambda item: item.record_id):
         destination = destinations[record.record_id]
-        lines.append(f"/{record.record_id}.html /{destination.public_fragment} 301")
+        lines.append(f"/{record.record_id} /{destination.public_fragment} 301")
+    lines.extend(
+        [
+            "/haikus/:verse_id/ /haikus/:verse_id 301",
+            "/limericks/:verse_id/ /limericks/:verse_id 301",
+        ]
+    )
     return "\n".join(lines) + "\n"
 
 
@@ -745,9 +859,10 @@ def stage_verse_publication(
             fallback_by_collection[collection],
         )
 
+    generic_headings_softened = soften_nested_generic_verse_headings(root)
     titles = {verse.record_id: verse.title for verse in verses}
     rewritten_links = rewrite_wiki_links(root, destinations, titles)
-    stripped_relations = strip_verse_relations(root, set(destinations))
+    relations_remapped, relations_dropped, relation_rewrites = rewrite_verse_relations(root, destinations)
 
     remaining = []
     for path in sorted(root.rglob("*.md")):
@@ -765,15 +880,21 @@ def stage_verse_publication(
     if clean_html_output is not None:
         clean_legacy_output(clean_html_output)
 
+    stanza_groups = {verse.record_id: verse_stanzas(verse.body) for verse in verses}
     map_payload = {
         "format": "filed-verse-publication-map",
         "schema_version": 1,
+        "relation_rewrites": sorted(
+            relation_rewrites,
+            key=lambda item: (item["source"], item["kind"], item["verse"]),
+        ),
         "verses": [
             {
                 "id": verse.record_id,
                 "collection": verse.collection,
                 "title": verse.title,
                 "legacy_path": f"{verse.record_id}.html",
+                "legacy_canonical_path": verse.record_id,
                 "public_path": destinations[verse.record_id].public_path,
                 "fragment": destinations[verse.record_id].fragment,
                 "destination": destinations[verse.record_id].public_fragment,
@@ -781,8 +902,10 @@ def stage_verse_publication(
                 "host_id": destinations[verse.record_id].host_id,
                 "method": destinations[verse.record_id].method,
                 "anchor_heading": destinations[verse.record_id].anchor_heading,
-                "verse_lines": verse_text_lines(verse.body),
+                "verse_lines": [line for stanza in stanza_groups[verse.record_id] for line in stanza],
+                "stanzas": stanza_groups[verse.record_id],
                 "stanza_count": stanza_count(verse.normalized_body),
+                "witness_stanza_count": len(stanza_groups[verse.record_id]),
             }
             for verse in sorted(verses, key=lambda item: item.record_id)
         ],
@@ -801,7 +924,9 @@ def stage_verse_publication(
         "fallbacks": len(fallback_records),
         "duplicate_copies": duplicate_copies,
         "wiki_links_rewritten": rewritten_links,
-        "relations_stripped": stripped_relations,
+        "relations_remapped": relations_remapped,
+        "relations_dropped": relations_dropped,
+        "generic_headings_softened": generic_headings_softened,
         "owner_methods": dict(sorted(owner_methods.items())),
     }
 
@@ -838,7 +963,8 @@ def main(argv: list[str] | None = None) -> int:
         "(%(inline_hosts)d inline, %(fallbacks)d trunk fallback, "
         "%(duplicate_copies)d with duplicate copies); "
         "%(wiki_links_rewritten)d wiki links rewritten; "
-        "%(relations_stripped)d staged relations stripped"
+        "%(relations_remapped)d staged relations remapped "
+        "(%(relations_dropped)d impossible self/duplicate edges dropped)"
         % summary
     )
     print("Verse owner methods: " + json.dumps(summary["owner_methods"], sort_keys=True))

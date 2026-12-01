@@ -74,6 +74,8 @@ status: archived
 
 # Test Haiku
 
+## Haikus
+
 
 First cold ledger  
 Second line of snow  
@@ -110,6 +112,9 @@ relations: [relates_to=haikus/HAI-0001]
 
 ### Test Haiku {#test-haiku-inline}
 
+## Haikus
+
+
 First cold ledger  
 Second line of snow  
 
@@ -120,6 +125,7 @@ title: "Linker"
 id: posts/POST-0001
 parent: posts
 status: published
+relations: [relates_to=haikus/HAI-0001]
 ---
 
 # Linker
@@ -149,7 +155,8 @@ def test_inline_owner_and_fallback():
         check("one inline owner", summary["inline_hosts"] == 1)
         check("one trunk fallback", summary["fallbacks"] == 1)
         check("two wiki links rewritten", summary["wiki_links_rewritten"] == 2)
-        check("verse relation stripped", summary["relations_stripped"] == 1)
+        check("verse relation remapped", summary["relations_remapped"] == 1)
+        check("impossible self relation dropped", summary["relations_dropped"] == 1)
         check("standalone verse inputs removed",
               not (root / "haikus" / "hai-test.md").exists()
               and not (root / "limericks" / "lim-fallback.md").exists())
@@ -165,7 +172,9 @@ def test_inline_owner_and_fallback():
         check("no verse wiki target remains", "[[haikus/" not in linker and "[[limericks/" not in linker)
 
         host = (root / "mascots" / "001.test-host.md").read_text(encoding="utf-8")
-        check("staged relation target removed", "haikus/HAI-0001" not in host)
+        check("impossible self relation line removed", "relations:" not in host)
+        check("external verse relation remapped to owner",
+              "relations: [relates_to=mascots/M-0001]" in linker)
 
         haiku_trunk = (root / "haikus.md").read_text(encoding="utf-8")
         limerick_trunk = (root / "limericks.md").read_text(encoding="utf-8")
@@ -184,6 +193,15 @@ def test_inline_owner_and_fallback():
         payload = json.loads(map_path.read_text(encoding="utf-8"))
         entries = {entry["id"]: entry for entry in payload["verses"]}
         check("map uses explicit format", payload["format"] == "filed-verse-publication-map")
+        check("map records relation rewrite",
+              payload["relation_rewrites"] == [{
+                  "source": "posts/POST-0001",
+                  "kind": "relates_to",
+                  "verse": "haikus/HAI-0001",
+                  "target": "mascots/M-0001",
+                  "target_path": "mascots/M-0001.html",
+                  "verse_destination": "mascots/M-0001.html#test-haiku-inline",
+              }])
         check("map inline destination explicit",
               entries["haikus/HAI-0001"]["destination"]
               == "mascots/M-0001.html#test-haiku-inline")
@@ -191,12 +209,145 @@ def test_inline_owner_and_fallback():
               entries["limericks/LIM-0002"]["destination"]
               == f"limericks.html#{fallback_anchor}")
         check("map carries stanza count", entries["haikus/HAI-0001"]["stanza_count"] == 2)
+        check("map carries stanza witness groups",
+              entries["haikus/HAI-0001"]["stanzas"]
+              == [["First cold ledger", "Second line of snow"], ["Third line alone"]])
+
+        check("nested generic verse label softened in staged host",
+              '<p class="verse-copy__label">Haikus</p>' in host and "## Haikus" not in host)
+        check("generic heading softening counted", summary["generic_headings_softened"] == 1)
 
         redirects = redirects_path.read_text(encoding="utf-8")
-        check("inline legacy redirect present",
-              "/haikus/HAI-0001.html /mascots/M-0001.html#test-haiku-inline 301" in redirects)
-        check("fallback legacy redirect present",
-              f"/limericks/LIM-0002.html /limericks.html#{fallback_anchor} 301" in redirects)
+        check("inline canonical legacy redirect present",
+              "/haikus/HAI-0001 /mascots/M-0001.html#test-haiku-inline 301" in redirects)
+        check("fallback canonical legacy redirect present",
+              f"/limericks/LIM-0002 /limericks.html#{fallback_anchor} 301" in redirects)
+        check("legacy .html spellings left to Pages canonicalization",
+              "/haikus/HAI-0001.html " not in redirects
+              and "/limericks/LIM-0002.html " not in redirects)
+        check("trailing-slash normalizers present",
+              "/haikus/:verse_id/ /haikus/:verse_id 301" in redirects
+              and "/limericks/:verse_id/ /limericks/:verse_id 301" in redirects)
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def write_ownership_fixture(root):
+    write(root / "haikus.md", """---
+title: "Haikus"
+id: haikus
+status: published
+---
+
+# Haikus
+""")
+    write(root / "limericks.md", """---
+title: "Limericks"
+id: limericks
+status: published
+---
+
+# Limericks
+""")
+    write(root / "limericks" / "LIM-LLG-08xx-EPS.md", """---
+title: "Empathegy Productization Spur"
+id: limericks/LIM-0002
+parent: limericks
+status: archived
+---
+
+# Empathegy Productization Spur
+
+Lorelog ownership evidence appears here
+with every copied line intact
+
+A second stanza keeps the record honest
+and makes the comparison specific
+""")
+    write(root / "haikus" / "hai-llg-ia-8c-annex.md", """---
+title: "Bin 8C Reindexing Annex"
+id: haikus/HAI-0090
+parent: haikus
+status: archived
+---
+
+# Bin 8C Reindexing Annex
+
+Annex copies index themselves in silence
+the drawer approves the evidence
+""")
+    lorelog_limerick = """---
+title: "Empathegy Productization Spur"
+id: lorelog/LLG-0002
+parent: lorelog
+status: published
+---
+
+# Empathegy Productization Spur
+
+### Empathegy Productization Spur
+
+Lorelog ownership evidence appears here
+with every copied line intact
+
+A second stanza keeps the record honest
+and makes the comparison specific
+"""
+    mascot_limerick = lorelog_limerick.replace(
+        'id: lorelog/LLG-0002', 'id: mascots/M-0229'
+    ).replace(
+        'title: "Empathegy Productization Spur"', 'title: "Soft Green Sealie"', 1
+    ).replace(
+        '# Empathegy Productization Spur', '# Soft Green Sealie', 1
+    )
+    write(root / "lorelog" / "LLG-08xx-EPS.md", lorelog_limerick)
+    write(root / "mascots" / "229.soft-green-sealie.md", mascot_limerick)
+
+    lorelog_haiku = """---
+title: "Bin 8C Reindexing Annex: Self-Indexing and Containment Practices"
+id: lorelog/LLG-0008
+parent: lorelog
+status: published
+---
+
+# Bin 8C Reindexing Annex: Self-Indexing and Containment Practices
+
+### Bin 8C Reindexing Annex
+
+Annex copies index themselves in silence
+the drawer approves the evidence
+"""
+    mascot_haiku = lorelog_haiku.replace(
+        'id: lorelog/LLG-0008', 'id: mascots/M-0325'
+    ).replace(
+        'title: "Bin 8C Reindexing Annex: Self-Indexing and Containment Practices"',
+        'title: "Peppy Clerk"',
+        1,
+    ).replace(
+        '# Bin 8C Reindexing Annex: Self-Indexing and Containment Practices',
+        '# Peppy Clerk',
+        1,
+    )
+    write(root / "lorelog" / "LLG-IA-8C-ANNEX.md", lorelog_haiku)
+    write(root / "mascots" / "325.peppy-clerk.md", mascot_haiku)
+
+
+def test_lorelog_derived_duplicate_copy_ownership():
+    print("== Lorelog-derived duplicate ownership ==")
+    tmp = tempfile.mkdtemp(prefix="verse-owner-test-")
+    try:
+        root = Path(tmp) / "content"
+        write_ownership_fixture(root)
+        map_path = Path(tmp) / "map.json"
+        summary = stage_verse_publication(root, map_output=map_path)
+        entries = {entry["id"]: entry for entry in json.loads(map_path.read_text())["verses"]}
+        check("numeric Lorelog host beats mascot duplicate",
+              entries["limericks/LIM-0002"]["host_id"] == "lorelog/LLG-0002"
+              and entries["limericks/LIM-0002"]["method"] == "lorelog-number")
+        check("LLG source naming beats mascot duplicate",
+              entries["haikus/HAI-0090"]["host_id"] == "lorelog/LLG-0008"
+              and entries["haikus/HAI-0090"]["method"] == "preferred-lorelog")
+        check("duplicate ownership fixture has no fallbacks", summary["fallbacks"] == 0)
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
 
@@ -216,6 +367,8 @@ def test_normalization_preserves_stanza_boundaries():
 
 def main():
     test_inline_owner_and_fallback()
+    print()
+    test_lorelog_derived_duplicate_copy_ownership()
     print()
     test_normalization_preserves_stanza_boundaries()
     print()
