@@ -312,7 +312,7 @@ def test_inline_owner_and_fallback():
               "/aphorisms/APH-0001 /mascots/M-0001.html#compilation-frame-2 301" in redirects)
         check("independent aphorism canonical legacy redirect present",
               f"/aphorisms/APH-0002 /aphorisms.html#{aphorism_fallback_anchor} 301" in redirects)
-        check("legacy .html spellings left to Pages canonicalization",
+        check("no per-record static .html redirects",
               "/haikus/HAI-0001.html " not in redirects
               and "/limericks/LIM-0002.html " not in redirects
               and "/aphorisms/APH-0001.html " not in redirects)
@@ -320,6 +320,10 @@ def test_inline_owner_and_fallback():
               "/aphorisms/:verse_id/ /aphorisms/:verse_id 301" in redirects
               and "/haikus/:verse_id/ /haikus/:verse_id 301" in redirects
               and "/limericks/:verse_id/ /limericks/:verse_id 301" in redirects)
+        check(".html normalizers present",
+              "/aphorisms/:verse_id.html /aphorisms/:verse_id 301" in redirects
+              and "/haikus/:verse_id.html /haikus/:verse_id 301" in redirects
+              and "/limericks/:verse_id.html /limericks/:verse_id 301" in redirects)
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
 

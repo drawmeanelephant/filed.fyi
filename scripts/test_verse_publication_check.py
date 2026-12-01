@@ -105,8 +105,11 @@ def fixture(
         html_dir / "_redirects",
         f"""{legacy_source} /mascots/M-0001.html#test-haiku 301
 /aphorisms/:verse_id/ /aphorisms/:verse_id 301
+/aphorisms/:verse_id.html /aphorisms/:verse_id 301
 /haikus/:verse_id/ /haikus/:verse_id 301
+/haikus/:verse_id.html /haikus/:verse_id 301
 /limericks/:verse_id/ /limericks/:verse_id 301
+/limericks/:verse_id.html /limericks/:verse_id 301
 """,
     )
     map_path = root / "map.json"
@@ -319,6 +322,16 @@ def main():
     check("aphorism trailing-slash normalizer required",
           any("missing trailing-slash normalizer redirect for aphorisms" in finding
               for finding in aphorism_normalizer_findings))
+
+    html_normalizer_findings = run_redirect_mutation(
+        lambda path: path.write_text(
+            path.read_text(encoding="utf-8").replace("/haikus/:verse_id.html /haikus/:verse_id 301\n", ""),
+            encoding="utf-8",
+        )
+    )
+    check(".html normalizer required",
+          any("missing .html normalizer redirect for haikus" in finding
+              for finding in html_normalizer_findings))
 
     if FAILURES:
         print("FAILED:")

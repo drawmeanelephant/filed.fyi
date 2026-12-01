@@ -1026,18 +1026,17 @@ def remove_staged_verse_files(records: list[VerseRecord]) -> None:
 def build_redirects(records: list[VerseRecord], destinations: dict[str, Destination]) -> str:
     lines = [
         "# Legacy standalone verse article routes retired by inline publication.",
-        "# Cloudflare Pages canonicalizes legacy .html and trailing-slash spellings",
-        "# to the extensionless paths below. Source fragments are client-side and",
+        "# Dynamic rules normalize legacy .html and trailing-slash spellings to",
+        "# the extensionless paths below. Source fragments are client-side and",
         "# cannot be evaluated by Pages; each canonical legacy path redirects to",
         "# the mapped inline verse destination.",
     ]
     for record in sorted(records, key=lambda item: item.record_id):
         destination = destinations[record.record_id]
         lines.append(f"/{record.record_id} /{destination.public_fragment} 301")
-    lines.extend(
-        f"/{collection}/:verse_id/ /{collection}/:verse_id 301"
-        for collection in sorted(VERSE_COLLECTIONS)
-    )
+    for collection in sorted(VERSE_COLLECTIONS):
+        lines.append(f"/{collection}/:verse_id/ /{collection}/:verse_id 301")
+        lines.append(f"/{collection}/:verse_id.html /{collection}/:verse_id 301")
     return "\n".join(lines) + "\n"
 
 

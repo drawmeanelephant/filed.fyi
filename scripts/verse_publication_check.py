@@ -319,6 +319,9 @@ def check_publication(html_dir: Path, map_path: Path) -> list[str]:
         source = f"/{collection}/:verse_id/"
         if dynamic_redirect_rules.get(source) != (f"/{collection}/:verse_id", "301"):
             findings.append(f"missing trailing-slash normalizer redirect for {collection}")
+        source = f"/{collection}/:verse_id.html"
+        if dynamic_redirect_rules.get(source) != (f"/{collection}/:verse_id", "301"):
+            findings.append(f"missing .html normalizer redirect for {collection}")
 
     trunk_html: dict[str, str] = {}
     for collection in VERSE_COLLECTIONS:
@@ -476,7 +479,11 @@ def check_publication(html_dir: Path, map_path: Path) -> list[str]:
                     f"rendered relation slot missing mapped owner link for {label}: {expected_href}"
                 )
 
-    expected_dynamic_sources = {f"/{collection}/:verse_id/" for collection in VERSE_COLLECTIONS}
+    expected_dynamic_sources = {
+        f"/{collection}/:verse_id/" for collection in VERSE_COLLECTIONS
+    } | {
+        f"/{collection}/:verse_id.html" for collection in VERSE_COLLECTIONS
+    }
     unexpected_verse_redirects = [
         source
         for source, _, _ in redirect_rules
