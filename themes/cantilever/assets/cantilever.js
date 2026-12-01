@@ -9,7 +9,27 @@
   document.addEventListener('DOMContentLoaded', function () {
     syncNavDrawer();
     buildSearch();
+    revealFragmentDetails();
   });
+
+  window.addEventListener('hashchange', revealFragmentDetails);
+
+  function revealFragmentDetails() {
+    var hash = window.location.hash ? window.location.hash.slice(1) : '';
+    if (!hash) return;
+    var id = hash;
+    try { id = decodeURIComponent(hash); } catch (error) { return; }
+    var target = document.getElementById(id);
+    if (!target) return;
+    var node = target.parentElement;
+    while (node) {
+      if (node.tagName === 'DETAILS') node.open = true;
+      node = node.parentElement;
+    }
+    if (typeof target.scrollIntoView === 'function') {
+      window.setTimeout(function () { target.scrollIntoView(); }, 0);
+    }
+  }
 
   /* The navigation drawer ships closed so narrow screens open on the page,
      not on the menu. On wide screens it is the sidebar, so open it there and
