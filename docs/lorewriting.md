@@ -30,6 +30,15 @@ ironic, delete it. The fact pattern does the work or nothing does.
   `94.7%` confidence. `67%` of the bereft. `Day 1,140`. The archive expresses
   grief, absurdity, and dread through metadata — see LLG-0390-KCL, where a
   kitchen credit balance is the entire eulogy.
+- **Interjections are not seasoning.** Do not inject `regrettably`, `of course`,
+  `it seems`, `apparently`, `perhaps`, `naturally`, or `somewhat` into flat
+  declaratives. If uncertainty is not factually required, cut the hedge. Across
+  a batch, these additions read as one editor clearing their throat in every
+  record.
+- **Never use italics to announce irony.** If `*official*`, `*helpfully*`,
+  `*misplaced*`, or `*eventually*` is meant to tell the reader where the joke
+  is, remove the italics. If the sentence only works with the signpost, cut the
+  sentence.
 - **Cultural specificity is allowed; meme vocabulary is not.** "One oat-milk
   cortado" in a log line is culture observed flatly. "Vibe coding," "10x
   engineer," "rewrite it in Rust" are punchline-first references that flatter
@@ -82,6 +91,9 @@ the archive keeps.
 | Brad laid off, "his ghost endorses him for skills he never had," poltergeist-union material | `Brad's separation record finally propagated through the contact system` |
 | `I went to a run club this morning. What happened at mile two changed how I think about distribution.` | `Mile two changed how I think about distribution.` — the artifact stands alone; the scaffolding was the cringe |
 | `The system compiled the page you are reading` | deleted — the archive does not know it is a website |
+| `Silence, it seems, entered the record with full procedural honors` | `Silence entered the record with full procedural honors` |
+| `Bricky objected that the *kerning* was bad` | `Bricky objected that the kerning was bad` |
+| `Exception denied, after due consideration.` | `Exception denied.` |
 
 ## 5. The full-suite manifest
 
@@ -130,3 +142,7 @@ any answer is yes, revise before delivering:
    because you stopped? Fill or declare.
 7. Read the final record aloud in a flat voice, as a clerk filing it. If any
    sentence only works when read with a smirk, rewrite it until it doesn't.
+8. Search the batch for `regrettably`, `somewhat`, `of course`, `it seems`,
+   `apparently`, `perhaps`, `naturally`, and irony-marking italics. If the same
+   interjection appears across multiple records, the batch has acquired an
+   editor. Remove the editor.
