@@ -55,6 +55,26 @@ No application has been rejected. Rejection would require the Office to convene.
 >
 > **Note 4.** There is no note 4. The room will do.
 
+<!-- filed-cooklang
+title: Traditional Fellowship
+id: traditional-fellowship
+preparation: 11 minutes
+yield: 1 fellowship
+-->
+```cooklang
+Place @unsigned application{1} in @available room{1}.
+
+Fold in @proposed fellowship name{1}. Avoid adding purpose.
+
+Have the last person to leave sign using a #pen.
+
+File the application in the #filing tray{} and leave it with an #unattended calendar{} for ~{90%days}.
+
+Check for @objections{0}. Remove the certificate. Do not convene.
+
+> Keeps indefinitely under ordinary administrative conditions. No refrigeration or membership activity required.
+```
+
 ## 4. Revision History
 
 | Revision | Change | Effect |
