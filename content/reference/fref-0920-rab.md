@@ -4,7 +4,7 @@ id: reference/FREF-0920-RAB
 parent: reference
 status: published
 tags: ["reference", "religious-administration", "managed-absence", "capture-taxonomy", "comparative-seams"]
-relations: [relates_to=reference/FREF-0815-MAP, relates_to=lorelog/LLG-0938-CAPTURE-VECTOR, relates_to=mascots/M-0091]
+relations: [relates_to=reference/FREF-0815-MAP, relates_to=lorelog/LLG-0938-CAPTURE-VECTOR, relates_to=mascots/M-0091, relates_to=reference/FREF-0890-BVEC, relates_to=reference/FREF-0892-EFOS, relates_to=reference/FREF-0894-SPLT, relates_to=reference/FREF-0896-EMEM, relates_to=reference/FREF-0898-SKIP, relates_to=reference/FREF-0840-RWRR]
 ---
 
 # Religious Administrative Bureaucracy
@@ -61,6 +61,8 @@ These modes name bureaucratic capture patterns, not moral properties of a tradit
 ## Inherited Workaround Doctrine
 
 An inherited workaround becomes doctrine when it is repeated after its authorizing condition disappears. First it is an accommodation. Then it is local knowledge. Then a successor assumes it was always required. File it as LCGU where local authority remains visible; file it as CAAR where the original authority is retired but its behavior persists.
+
+**Seam Note:** This entry names the *stage* (Stage 2 of the Splint Doctrine lifecycle). The full lifecycle — Accommodation → Local Knowledge → Assumed Requirement → Compliance Surface → Load-Bearing Vertebra → Original Ritual — is staged in **FREF-0894-SPLT** Splint Doctrine. The vector-side mechanisms (emission carrier, fossil trace, forgetting, absent population) are in **FREF-0890-BVEC**, **FREF-0892-EFOS**, **FREF-0896-EMEM**, **FREF-0898-SKIP**. The successor-layer structural condition is **FREF-0840-RWRR**.
 
 ## Replacement Without Release
 
