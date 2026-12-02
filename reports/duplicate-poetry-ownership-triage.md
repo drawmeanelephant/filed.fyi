@@ -25,6 +25,10 @@ It can mean ownership, but it can also describe participation or affiliation.
 The review therefore treats `relatedMascots` as real evidence while refusing to
 use it as automatic proof when the poem body does not corroborate the mapping.
 
+In this report, “intentional multiple coverage” means multiple distinct poems
+of the same type mapped to one owner. It does not mean that one poem has
+multiple owners.
+
 ## Dispositions
 
 | owner/type | implicated poetry | disposition | evidence and action |

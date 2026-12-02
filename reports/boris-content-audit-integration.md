@@ -173,7 +173,9 @@ These upstream issues now bound what Filed should expect from this integration:
   report provenance and findings need more structured evidence. Until that
   lands, `scripts/export_content_audit_worklists.py` is the local conservative
   consumer for duplicate participants, malformed cohorts, orphan populations,
-  and missing-coverage rows.
+  and missing-coverage rows. It preserves absent upstream fields as JSON nulls
+  and per-record `unreported_fields` rather than treating missing evidence as
+  zero or inventing it.
 - [boris-content-audit#9](https://github.com/drawmeanelephant/boris-content-audit/issues/9):
   non-verse record furniture can be counted as malformed verse blocks. Filed's
   core/seam malformed-unit findings are therefore parser-boundary telemetry

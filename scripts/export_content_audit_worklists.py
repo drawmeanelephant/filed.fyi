@@ -13,6 +13,30 @@ from typing import Any
 
 SCHEMA_VERSION = 1
 
+POEM_FIELDS = [
+    "id",
+    "source_path",
+    "status",
+    "poetry_type",
+    "alignment",
+    "owner",
+    "evidence",
+    "verse_units",
+    "substantive_units",
+    "malformed_units",
+]
+SOURCE_FIELDS = ["id", "source_path", "collection", "status", "coverage"]
+FIELD_REPORTING = {
+    "convention": (
+        "null means the input report did not provide a field; "
+        "an empty evidence list means the report explicitly provided no evidence entries."
+    ),
+    "surface": (
+        "Each record carries unreported_fields listing expected fields "
+        "absent from the input report."
+    ),
+}
+
 ORPHAN_CATEGORIES = {
     "llg_bound_id_shape": {
         "label": "LLG-bound ID shape",
@@ -97,15 +121,30 @@ def report_metadata(report: dict[str, Any]) -> dict[str, Any]:
     }
 
 
+def unreported_fields(record: dict[str, Any], expected: list[str]) -> list[str]:
+    return [field for field in expected if field not in record]
+
+
+def evidence_summary(record: dict[str, Any]) -> list[str] | None:
+    evidence = record.get("evidence")
+    if not isinstance(evidence, list):
+        return None
+    return sorted(str(item) for item in evidence)
+
+
 def poem_summary(record: dict[str, Any]) -> dict[str, Any]:
     return {
         "id": record.get("id"),
         "source_path": record.get("source_path"),
         "status": record.get("status"),
         "poetry_type": record.get("poetry_type"),
-        "verse_units": record.get("verse_units", 0),
-        "substantive_units": record.get("substantive_units", 0),
-        "malformed_units": record.get("malformed_units", 0),
+        "alignment": record.get("alignment"),
+        "owner": record.get("owner"),
+        "evidence": evidence_summary(record),
+        "verse_units": record.get("verse_units"),
+        "substantive_units": record.get("substantive_units"),
+        "malformed_units": record.get("malformed_units"),
+        "unreported_fields": unreported_fields(record, POEM_FIELDS),
     }
 
 
@@ -116,6 +155,7 @@ def source_summary(record: dict[str, Any]) -> dict[str, Any]:
         "collection": record.get("collection"),
         "status": record.get("status"),
         "coverage": parse_coverage(record.get("coverage")),
+        "unreported_fields": unreported_fields(record, SOURCE_FIELDS),
     }
 
 
@@ -152,6 +192,7 @@ def duplicate_coverage_worklist(report: dict[str, Any]) -> dict[str, Any]:
 
     return {
         "artifact": "boris-content-audit-duplicate-coverage-worklist",
+        "field_reporting": FIELD_REPORTING,
         "schema_version": SCHEMA_VERSION,
         "report": report_metadata(report),
         "case_count": len(cases),
@@ -164,7 +205,7 @@ def malformed_verse_worklist(scoped_report: dict[str, Any], full_report: dict[st
         records = [
             poem_summary(record)
             for record in report["records"]
-            if record.get("kind") == "poetry" and record.get("malformed_units", 0) > 0
+            if record.get("kind") == "poetry" and (record.get("malformed_units") or 0) > 0
         ]
         return sorted(records, key=lambda record: (record.get("poetry_type") or "", record.get("id") or ""))
 
@@ -172,6 +213,7 @@ def malformed_verse_worklist(scoped_report: dict[str, Any], full_report: dict[st
     full = malformed_records(full_report)
     return {
         "artifact": "boris-content-audit-malformed-verse-worklist",
+        "field_reporting": FIELD_REPORTING,
         "schema_version": SCHEMA_VERSION,
         "caveat": "Malformed-unit counts are shape findings. They are prompts for classification, not literal counts of broken poems.",
         "scoped_report": report_metadata(scoped_report),
@@ -225,6 +267,7 @@ def orphan_population_worklist(report: dict[str, Any]) -> dict[str, Any]:
 
     return {
         "artifact": "boris-content-audit-orphan-population-worklist",
+        "field_reporting": FIELD_REPORTING,
         "schema_version": SCHEMA_VERSION,
         "caveat": "Categories are investigative aids derived from ID shapes. They are not ownership evidence.",
         "report": report_metadata(report),
@@ -262,6 +305,7 @@ def missing_coverage_worklist(report: dict[str, Any]) -> dict[str, Any]:
     rows.sort(key=lambda record: record.get("id") or "")
     return {
         "artifact": "boris-content-audit-missing-coverage-worklist",
+        "field_reporting": FIELD_REPORTING,
         "schema_version": SCHEMA_VERSION,
         "caveat": "Missing poetry is a valid archival state. This worklist is editorial visibility, not a completion quota.",
         "report": report_metadata(report),
@@ -325,21 +369,35 @@ def delta_worklist(report: dict[str, Any], previous_report: dict[str, Any]) -> d
     }
 
 
+def evidence_text(evidence: list[str] | None) -> str:
+    if evidence is None:
+        return "evidence not reported"
+    if not evidence:
+        return "no evidence entries"
+    return "evidence: " + ",".join(evidence)
+
+
+def poem_reference(poem: dict[str, Any]) -> str:
+    source_path = poem.get("source_path") or "source path not reported"
+    return f"{poem.get('id')} ({source_path}; {evidence_text(poem.get('evidence'))})"
+
+
 def render_duplicate_markdown(worklist: dict[str, Any]) -> str:
     lines = [
         "# Duplicate poetry coverage worklist",
         "",
         "Each row groups poetry records that the report maps to the same owner and poetry type.",
         "The grouping is audit telemetry. It is not proof that a mapping is wrong.",
+        "Field reporting: " + FIELD_REPORTING["convention"],
         "",
         markdown_table(
-            ["owner", "type", "mapped poems", "poetry IDs"],
+            ["owner", "type", "mapped poems", "poetry IDs, source paths, and evidence"],
             [
                 [
                     case["owner"],
                     case["poetry_type"],
                     case["mapped_poetry_count"],
-                    ", ".join(poem["id"] for poem in case["poems"]),
+                    "; ".join(poem_reference(poem) for poem in case["poems"]),
                 ]
                 for case in worklist["cases"]
             ],
@@ -354,13 +412,22 @@ def render_malformed_markdown(worklist: dict[str, Any]) -> str:
         "# Malformed verse-unit worklist",
         "",
         worklist["caveat"],
+        "Field reporting: " + FIELD_REPORTING["convention"],
         "",
         "## Scoped mapped poetry",
         "",
         markdown_table(
-            ["record", "type", "verse units", "malformed units", "source path"],
+            ["record", "type", "alignment", "owner", "verse units", "malformed units", "source path"],
             [
-                [record["id"], record["poetry_type"], record["verse_units"], record["malformed_units"], record["source_path"]]
+                [
+                    record["id"],
+                    record["poetry_type"],
+                    record["alignment"],
+                    record["owner"],
+                    record["verse_units"],
+                    record["malformed_units"],
+                    record["source_path"],
+                ]
                 for record in worklist["scoped_records"]
             ],
         ).rstrip(),
@@ -368,9 +435,17 @@ def render_malformed_markdown(worklist: dict[str, Any]) -> str:
         "## Full-tree poetry",
         "",
         markdown_table(
-            ["record", "type", "verse units", "malformed units", "source path"],
+            ["record", "type", "alignment", "owner", "verse units", "malformed units", "source path"],
             [
-                [record["id"], record["poetry_type"], record["verse_units"], record["malformed_units"], record["source_path"]]
+                [
+                    record["id"],
+                    record["poetry_type"],
+                    record["alignment"],
+                    record["owner"],
+                    record["verse_units"],
+                    record["malformed_units"],
+                    record["source_path"],
+                ]
                 for record in worklist["full_records"]
             ],
         ).rstrip(),
@@ -384,6 +459,7 @@ def render_orphan_markdown(worklist: dict[str, Any]) -> str:
         "# Orphan poetry population worklist",
         "",
         worklist["caveat"],
+        "Field reporting: " + FIELD_REPORTING["convention"],
         "",
     ]
     for category in worklist["categories"]:
@@ -412,6 +488,7 @@ def render_missing_markdown(worklist: dict[str, Any]) -> str:
         "# Missing poetry coverage worklist",
         "",
         worklist["caveat"],
+        "Field reporting: " + FIELD_REPORTING["convention"],
         "",
         markdown_table(
             ["source record", "collection", "missing types", "coverage states", "source path"],

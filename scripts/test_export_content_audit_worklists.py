@@ -126,6 +126,8 @@ class ExportContentAuditWorklistTests(unittest.TestCase):
     def test_malformed_worklist_separates_scoped_and_full_records(self):
         worklist = malformed_verse_worklist(copy.deepcopy(self.report), copy.deepcopy(self.full_report))
         self.assertEqual([record["id"] for record in worklist["scoped_records"]], ["limericks/LIM-0001"])
+        self.assertEqual(worklist["scoped_records"][0]["alignment"], "mapped")
+        self.assertEqual(worklist["scoped_records"][0]["owner"], "mascots/M-0001")
         self.assertEqual(
             [record["id"] for record in worklist["full_records"]],
             ["limericks/LIM-0001", "limericks/LIM-FFP-0380"],
@@ -183,6 +185,18 @@ class ExportContentAuditWorklistTests(unittest.TestCase):
             )
             for name in names:
                 self.assertEqual((first / name).read_bytes(), (second / name).read_bytes(), name)
+
+    def test_missing_report_fields_are_explicit_not_zeroed(self):
+        report = copy.deepcopy(self.report)
+        poem = next(record for record in report["records"] if record["id"] == "haikus/HAI-0001")
+        del poem["evidence"]
+        del poem["malformed_units"]
+        worklist = duplicate_coverage_worklist(report)
+        exported = next(poem for poem in worklist["cases"][0]["poems"] if poem["id"] == "haikus/HAI-0001")
+        self.assertIsNone(exported["evidence"])
+        self.assertIsNone(exported["malformed_units"])
+        self.assertEqual(exported["unreported_fields"], ["evidence", "malformed_units"])
+        self.assertIn("null means the input report did not provide", worklist["field_reporting"]["convention"])
 
     def test_previous_report_adds_delta_outputs(self):
         previous = copy.deepcopy(self.report)

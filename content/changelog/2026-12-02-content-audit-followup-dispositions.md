@@ -13,13 +13,13 @@ tags: ["changelog", "maintenance", "content-audit", "poetry", "triage"]
 
 ## What changed
 
-- Added a deterministic local worklist exporter for `boris-content-audit` reports. It exports duplicate-coverage cases, malformed-verse cohorts, orphan-population heuristics, missing-coverage rows, and optional report deltas without inferring ownership from ID shapes.
+- Added a deterministic local worklist exporter for `boris-content-audit` reports. It exports duplicate-coverage cases, malformed-verse cohorts, orphan-population heuristics, missing-coverage rows, and optional report deltas without inferring ownership from ID shapes. Fields absent from the upstream report schema remain explicit JSON nulls with per-record `unreported_fields` rather than becoming silent zeroes.
 - Added explicit revision provenance to `scripts/filed-content-audit.sh`. CI reports use `ci:<sha>`; local reports distinguish clean committed revisions from dirty worktrees.
 - Corrected and expanded the integration report. It now distinguishes full-tree telemetry from scoped ratchet enforcement, explains the changelog identity false positives, links upstream issues, and cautions that malformed-unit counts require classification rather than automatic rewriting.
 - Dispositioned the 14 duplicate mascot poetry owner/type cases in `reports/duplicate-poetry-ownership-triage.md`. No mapping was proven incorrect; seven cases have corroborated intentional multiple coverage and seven remain uncertain rather than resolved by inference.
-- Classified malformed verse findings in `reports/malformed-verse-classification.md`. The scoped mapped limericks were preserved as intentional form or archival marginalia. Representative core/seam orphan findings were classified as parser-boundary telemetry and escalated as `drawmeanelephant/boris-content-audit#9`.
+- Classified malformed verse findings in `reports/malformed-verse-classification.md`. The scoped mapped limericks were preserved as intentional form or archival marginalia. All 52 current full-tree malformed-unit records were classified; core/seam findings were classified as parser-boundary telemetry and escalated as `drawmeanelephant/boris-content-audit#9`.
 - Defined the orphan-population policy in `reports/orphan-poetry-population-policy.md`. Orphan status remains valid archival telemetry; LLG, FREF, numbered, seam, and miscellany populations are not bulk-mapped by naming shape.
-- Planned the bounded lorelog verse pilot in `reports/lorelog-verse-pilot-plan.md`. The plan selects five potential satellite poems across four mature lorelog records, names exclusion controls, and schedules authoring behind an explicit ownership-representation decision rather than creating unowned verse.
+- Planned the bounded lorelog verse pilot in `reports/lorelog-verse-pilot-plan.md`. The plan selects five satellite verse records across four mature lorelog records, names exclusion controls and writing order, and defers authoring behind an explicit ownership-representation decision rather than creating unowned verse.
 - Documented the exporter and upstream caveats in operator documentation.
 
 ## What was deliberately left alone
@@ -32,7 +32,7 @@ tags: ["changelog", "maintenance", "content-audit", "poetry", "triage"]
 
 ## Verification performed
 
-- `python3 scripts/test_export_content_audit_worklists.py` — PASS; 8 tests passed.
+- `python3 scripts/test_export_content_audit_worklists.py` — PASS; 9 tests passed.
 - `python3 scripts/build_content_audit_policy.py --check` — PASS; committed `policy.json` and `summary.json` match fresh deterministic generation.
 - `python3 scripts/test_content_audit_policy.py` — PASS; all 16 checks passed.
 - `python3 scripts/test_content_audit_baseline.py` — PASS; 12 tests passed.

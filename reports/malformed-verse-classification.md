@@ -5,7 +5,7 @@
 - **Generated worklist:** `.tools/content-audit/worklists/malformed-verse.json`
 
 This record classifies the malformed-unit findings in the current
-`boris-content-audit` reports. The finding is structural. It is not a literal
+`boris-content-audit` reports. These are structural findings, not a literal
 count of broken poems.
 
 ## Method
@@ -46,8 +46,13 @@ No scoped record was classified as a repairable accident.
 
 ## Full-tree population
 
-The full-tree worklist reports 52 records with malformed units. They fall into
-the same evidence classes rather than into a single cleanup queue.
+The full-tree worklist reports 52 records with malformed units. This pass
+classified all 52 rather than sampling a subset, so the selection rationale is
+exhaustive coverage of the current finding population. Their ID-shape coverage
+includes LLG-bound, seam, and numbered mascot-looking records. No FREF-bound,
+MAP/MA, or other-miscellany malformed records are present in the current
+worklist, so those categories had no cases to sample. The records fall into the
+same evidence classes rather than into a single cleanup queue.
 
 | population | records | class | disposition |
 |---|---|---|---|

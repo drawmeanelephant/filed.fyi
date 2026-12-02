@@ -1,6 +1,6 @@
 # Lorelog verse-writing pilot plan
 
-- **Status:** bounded cohort selected; authoring scheduled, not yet started
+- **Status:** bounded cohort selected; authoring deferred pending ownership representation
 - **Date:** 2026-12-02
 - **Generated worklist:** `.tools/content-audit/worklists/missing-coverage.json`
 
@@ -17,15 +17,15 @@ policy treats ordinary `relates_to` links as semantic cross-references, not
 poetry-ownership evidence. The audit can consume explicit
 `filed_poetry_ownership` relations, but Filed has not approved that custom
 relation kind for content use. A past migration note explicitly says no
-synthetic kinds were introduced despite the compiler's open kind grammar. The exact-mapping
-pipeline is derived from reviewed recovery evidence and is not a place to
-hand-enter new ownership claims.
+synthetic kinds were introduced despite the compiler's open kind grammar. The
+exact-mapping pipeline derives from reviewed recovery evidence; it is not a
+place to hand-enter new ownership claims.
 
 Writing satellite poems now would therefore increase the orphan population
 without reducing scoped missing coverage. That would make the archive look
 busier while making the audit less clear.
 
-The authoring step is scheduled behind a small ownership-representation
+The authoring step is deferred behind a small ownership-representation
 decision:
 
 1. either approve `filed_poetry_ownership` as a documented Filed relation kind
@@ -34,7 +34,10 @@ decision:
    evidence can enter `exact_mappings` without hand-editing `policy.json`.
 
 Until one path is chosen, this plan is the bounded pilot artifact. It does not
-manufacture ownership metadata.
+manufacture ownership metadata. When unblocked, the writing order is
+`LLG-0447-SLA` haiku, `LLG-0447-SLA` limerick, `LLG-0418-RSK`,
+`LLG-0422-SCP`, then `LLG-0436-ASF`, followed by the validation and audit-delta
+review below.
 
 ## Selection method
 
@@ -86,7 +89,7 @@ No additional lorelog enters the pilot without maintainer review.
    the same change.
 6. Review the audit delta after writing. Coverage-state changes are expected
    for the authored pairs, but the delta still requires inspection rather than
-   celebration by default.
+   being assumed beneficial.
 
 ## Current coverage delta
 
