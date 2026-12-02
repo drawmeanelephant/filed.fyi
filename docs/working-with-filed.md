@@ -96,6 +96,15 @@ independent content authorities.** They may detect a Filed-policy violation,
 but they must not silently redefine canonical IDs, invent metadata, or create a
 second database that the Markdown corpus must obey.
 
+`boris-content-audit` is one such helper. It is deterministic and read-only,
+but it is not a publication gate and does not understand every current Boris
+identity convenience. Filed therefore uses it in two lanes: full-tree telemetry
+for inspection, and a scoped lorelog/mascot regression ratchet whose contract
+is committed in `metadata/content-audit-baseline.json`. The ratchet blocks new
+structural exceptions, loss of previously present verse coverage, and growth in
+malformed verse units; it does not require every historical orphan or missing
+poem to be repaired before unrelated work can land.
+
 When a wrapper disagrees with Boris, determine which rule is actually intended
 before changing content to satisfy the wrapper.
 
@@ -318,6 +327,7 @@ filed-boris-2026-08-02/  .freebuff/  .inbox/  *.log  .DS_Store  Thumbs.db
 | `./bin/validate_graph.sh` | **The gate.** Boris `check` + full Cantilever compile. Run before every completion. |
 | `./preview.sh` | Build and serve locally at `http://localhost:8000`. |
 | `./scripts/filed-build.sh` | Production HTML build into `dist/cantilever/`. |
+| `./scripts/filed-content-audit.sh` | Read-only poetry audit into `.tools/content-audit/` plus the committed regression ratchet. |
 | `./scripts/filed-publish.sh` | Publish exports: HTML, IR, RAG, Context, sitemap, `llms.txt` into `publish/`. |
 | `./scripts/clean-binaries.sh` | Remove stale compiler binaries from `bin/`. |
 | `python3 scripts/test_*.py` | Python regression suites (relationship repair, tag roundtrip, verse residue, etc.). |

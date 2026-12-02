@@ -79,10 +79,70 @@ jobs:
           fi
           echo "relationship integrity: PASS"
 
+  content-audit:
+    name: Content audit regression ratchet
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout Filed
+        uses: actions/checkout@v4
+
+      - name: Run content audit regressions
+        run: |
+          python3 scripts/test_content_audit_baseline.py
+          python3 scripts/test_content_audit_policy.py
+          python3 scripts/test_ensure_boris_content_audit.py
+
+      - name: Run pinned content audit
+        id: audit
+        run: |
+          set +e
+          BORIS_CONTENT_AUDIT_AUTO_PROVISION=1 ./scripts/filed-content-audit.sh --provision
+          audit_status=$?
+          echo "audit_status=${audit_status}" >> "$GITHUB_OUTPUT"
+          exit 0
+
+      - name: Upload content audit reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: boris-content-audit-reports
+          path: .tools/content-audit/
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Write content audit summary
+        if: always()
+        run: |
+          {
+            echo "## Boris content audit"
+            echo ""
+            if [ -f .tools/content-audit/scoped/REPORT.md ]; then
+              sed -n '1,42p' .tools/content-audit/scoped/REPORT.md
+            else
+              echo "No scoped audit report was produced."
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Enforce content audit status
+        if: always()
+        run: |
+          status="${{ steps.audit.outputs.audit_status }}"
+          if [ -z "${status}" ]; then
+            echo "no audit status captured; failing" >&2
+            exit 1
+          fi
+          if [ "${status}" != "0" ]; then
+            echo "content audit ratchet failed with status ${status}; report artifact uploaded" >&2
+            exit 1
+          fi
+          echo "content audit ratchet passed"
+
   ci:
     name: ci
     if: ${{ always() }}
-    needs: [validate, publish-export]
+    needs: [validate, publish-export, content-audit]
     runs-on: ubuntu-24.04
 
     steps:
@@ -90,9 +150,10 @@ jobs:
         env:
           VALIDATE_RESULT: ${{ needs.validate.result }}
           PUBLISH_RESULT: ${{ needs.publish-export.result }}
+          AUDIT_RESULT: ${{ needs.content-audit.result }}
         run: |
-          if [[ "$VALIDATE_RESULT" != "success" || "$PUBLISH_RESULT" != "success" ]]; then
-            echo "Filed verification result: $VALIDATE_RESULT; publish export result: $PUBLISH_RESULT" >&2
+          if [[ "$VALIDATE_RESULT" != "success" || "$PUBLISH_RESULT" != "success" || "$AUDIT_RESULT" != "success" ]]; then
+            echo "Filed verification result: $VALIDATE_RESULT; publish export result: $PUBLISH_RESULT; content audit result: $AUDIT_RESULT" >&2
             exit 1
           fi
-          echo "Filed verification and publish export passed."
+          echo "Filed verification, publish export, and content audit passed."

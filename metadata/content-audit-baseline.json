@@ -1,0 +1,2285 @@
+{
+  "duplicate_coverage_counts": {
+    "mascots/M-0005": {
+      "haiku": 2,
+      "limerick": 3
+    },
+    "mascots/M-0051": {
+      "haiku": 2,
+      "limerick": 2
+    },
+    "mascots/M-0058": {
+      "haiku": 3,
+      "limerick": 3
+    },
+    "mascots/M-0073": {
+      "limerick": 2
+    },
+    "mascots/M-0075": {
+      "limerick": 2
+    },
+    "mascots/M-0082": {
+      "limerick": 5
+    },
+    "mascots/M-0222": {
+      "haiku": 2,
+      "limerick": 2
+    },
+    "mascots/M-0325": {
+      "haiku": 4
+    },
+    "mascots/M-0403": {
+      "aphorism": 2
+    },
+    "mascots/M-0405": {
+      "limerick": 2
+    }
+  },
+  "policy_digest": "b2e308857178e885bc924977f7998a1590404fe1af509043ce22e8739b2c86b3",
+  "schema_version": 1,
+  "scope": {
+    "collections": [
+      "lorelog",
+      "mascots"
+    ],
+    "type": "source_collection_and_mapped_poetry"
+  },
+  "source_coverage": {
+    "lorelog/DS-0404-ALPHA": {
+      "haiku": "missing",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0001": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0001-NAV": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0002": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0002-CED": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0003": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0003-SVR": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0004": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0004-SMD": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0005": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0006": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0007": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0007-COMA": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0008": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0009": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0010": {
+      "haiku": "missing",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0011": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0012": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0012-A": {
+      "haiku": "missing",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0013": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0014": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0019-COMA": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0020-COMA19-PBC": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0027-B": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0040-C": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0051-E": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0052-MFX": {
+      "haiku": "missing",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0072-SOMA": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0088-B": {
+      "haiku": "missing",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0103-COMA": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0114-SOMA": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0115-TNS": {
+      "haiku": "missing",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0217-CNTR": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0218-FSD": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0220-UIS": {
+      "haiku": "missing",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0223-EFA": {
+      "haiku": "missing",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0226-SUPR": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0230-HYG": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0244-FSC": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0300-SC-X": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0302-CNTR": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0311-SRA": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0316-LC22": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0316-MBR": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0317-RLS": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0318-SRO": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0319-PAS": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0320-FRK": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0321-DRT": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0322-FTD": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0323-ASD": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0323-LC04": {
+      "haiku": "missing",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0324-MAP": {
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0325-ORT": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0326-DCB": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0326-DXS": {
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0327-AVA": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0327-AVR": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0328-MEC": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0329-OIR": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0330-TDE": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0331-TPI": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0332-SCD": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0333-MEO": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0334-CSI": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0336-CSE": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0338-SBI": {
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0339-SIRC": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0340-BPO": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0341-LME": {
+      "haiku": "missing",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0350-DOGE-CHARTER": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0351-DOGE-INTAKE": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0352-DOGE-RUBRIC": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0354-DOGE-EDGE-CASES": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0355-GEX-2R": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0356-DOGE-MEMO-FEELINGS": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0357-DOGE-RID": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0358-DOGE-W3": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0359-DOGE-AFTERCARE": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0360-RAGE-CHARTER": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0361-DOGE-STAMP-DRIFT": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0362-RAGE-EXTRACTION": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0363-RAGE-MISIDENTIFICATION": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0364-RAGE-BAIT-TAXONOMY": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0365-BAIT-B2A": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0366-BAIT-B4A": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0367-BAIT-B3A": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0368-RAGE-AQ": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0369-DOGE-SWAB": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0370-XEV": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0371-BAIT-B2B": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0372-BAIT-B5": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0373-DOGE-W5": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0374-DOGE-LA": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0375-BREED": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0376-BREED-GOV": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0377-GRAT": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0378-WFA": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0379-ROBOT-MEMO": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0380-MATCH": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0381-OPTOUT": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0382-BPD": {
+      "haiku": "missing",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0383-RAW": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0384-CIR": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0385-CEB": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0385-SED": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0386-LODGE-MERGE": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0387-SURV-NOP": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0388-EC-ORDER": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0389-AKL": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0389-MQM": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0390-HAP": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0390-KCL": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0391-LAA": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0391-RCD": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0392-RCS": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0392-SGL": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0393-BDA": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0393-RBR": {
+      "haiku": "missing",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0394-PRS": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0395-MSS": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0396-MSP": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0397-SBF": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0398-CCO": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0399-OCS": {
+      "haiku": "missing",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0400-CMA-TSP": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0400-SCAS": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0400-TRIAD": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0401-GLP": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0401-SCAS-ECHO": {
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0402-FSR": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0402-GMP": {
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0403-CWR": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0403-WBA": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0404-DCP": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0404-UPLC": {
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0405-DEV": {
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0405-MEL": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0405-SAC": {
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0406-FSD": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0407-SSP": {
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0408-AH1": {
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0408-DTS-DEP": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0409-IEL": {
+      "haiku": "missing",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0409-PRE": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0410-BWS": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0411-RRC": {
+      "haiku": "missing",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0414-WAD": {
+      "haiku": "missing",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0418-RSK": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0422-SCP": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0427-RAC": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0430-HBR": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0436-ASF": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0441-TSR": {
+      "haiku": "missing",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0446-OQF": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0447-SLA": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0450-SEAMS-PRESENT-TENSE": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0451-JIGGLER-EMPATHEGY-BRIDGE": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0452-SOMA-COMA-CHRONOLOGY": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0453-MASCOT-CHARACTER-ARC-MAP": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-04XX-CLIN-0404": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0811-EG": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0812-CTM": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0819-K": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0820-MCR": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0821-SCL": {
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0822-RKI": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0824-GBC": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0833-GTA": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0840-RCL": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0842-PCL": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0846-SIP": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0851-CSI": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0857-WLI": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0861-ACS": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0861-ARC": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0861-FPP": {
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0861-FRL": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0863-MAS": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0864-WRC": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0870-EAS": {
+      "haiku": "missing",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0871-ASF": {
+      "haiku": "missing",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0890-EPS": {
+      "haiku": "missing",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-0921-CURIA-ARCHIVE": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0922-SYNOD-PHANTOM": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0923-PHANTOM-CONSENT": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0924-MEGACHURCH-METRICS": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0925-WAQF-DRY-WELL": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0926-MARJA-ANALOGY": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0927-GET-FORGERY": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0928-DEVASTHANAM-GOLD": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0929-VINAYA-MERCEDES": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0930-TULKU-URN": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0931-SGPC-DYNASTY": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0932-CONSULTATION-LOOP": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0933-ETHICS-RETROACTIVE": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0934-CARGO-REQUISITION": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0935-WAMPUM-REPATRIATION": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0936-SUBAK-CALENDAR": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0937-TITLE-DOUBLE-LEDGER": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0938-CAPTURE-VECTOR": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0939-CORPORATE-MANENE": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0940-CORPORATE-FELLOWSHIP": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-0941-VEST-QUORUM": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-IA-8C-DRIFT-0001": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-IA-8C-DRIFT-0002": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-MA-8C-PEPPY-0001": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-MA8C-0006": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "lorelog/LLG-SYS-0008-REINDEX-0001": {
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "lorelog/LLG-SYS-0008-REINDEX-0002": {
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "mascots/M-0003": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0004": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0005": {
+      "aphorism": "present_substantive",
+      "haiku": "ambiguous_mapping",
+      "limerick": "ambiguous_mapping"
+    },
+    "mascots/M-0006": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0007": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0008": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0009": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0010": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0011": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0012": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0014": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0015": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0016": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0017": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0018": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0019": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0020": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0021": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0023": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0024": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0025": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0026": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0027": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0028": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0029": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0030": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0031": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0032": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0033": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0034": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0035": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0036": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0037": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0039": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0040": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0041": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0042": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0044": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0045": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0046": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0048": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0049": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0050": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0051": {
+      "aphorism": "present_substantive",
+      "haiku": "ambiguous_mapping",
+      "limerick": "ambiguous_mapping"
+    },
+    "mascots/M-0052": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0053": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0054": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0056": {
+      "aphorism": "present_substantive",
+      "haiku": "missing",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0057": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0058": {
+      "aphorism": "present_substantive",
+      "haiku": "ambiguous_mapping",
+      "limerick": "ambiguous_mapping"
+    },
+    "mascots/M-0059": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0060": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0061": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0063": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0064": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0065": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0066": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0067": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0068": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0069": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0070": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0071": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0072": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0073": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "ambiguous_mapping"
+    },
+    "mascots/M-0074": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0075": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "ambiguous_mapping"
+    },
+    "mascots/M-0076": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0077": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0078": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0079": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0080": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0081": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0082": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "ambiguous_mapping"
+    },
+    "mascots/M-0083": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0084": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0085": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0086": {
+      "aphorism": "missing",
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "mascots/M-0087": {
+      "aphorism": "missing",
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "mascots/M-0088": {
+      "aphorism": "missing",
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "mascots/M-0089": {
+      "aphorism": "missing",
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "mascots/M-0090": {
+      "aphorism": "missing",
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "mascots/M-0091": {
+      "aphorism": "missing",
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "mascots/M-0092": {
+      "aphorism": "missing",
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "mascots/M-0121": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0201": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0202": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0203": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0204": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0205": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0206": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0207": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0208": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0209": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0210": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0211": {
+      "aphorism": "present_substantive",
+      "haiku": "missing",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0212": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0213": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0214": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0215": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0216": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0217": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0218": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0219": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0220": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0221": {
+      "aphorism": "missing",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0222": {
+      "aphorism": "present_substantive",
+      "haiku": "ambiguous_mapping",
+      "limerick": "ambiguous_mapping"
+    },
+    "mascots/M-0223": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0224": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0225": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0226": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0227": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0228": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0229": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0230": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0231": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0232": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0233": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0234": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0235": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0236": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0237": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0238": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0239": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0240": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0241": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0242": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0243": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0244": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0245": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0246": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0247": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0248": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0249": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0250": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0251": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0252": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0253": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0254": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0255": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0256": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0257": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0258": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0259": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0260": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0261": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0262": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0263": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0264": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0265": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0266": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0267": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0268": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0269": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0270": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0271": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0272": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0273": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0274": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0275": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0276": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0277": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0278": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0279": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0280": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0281": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0282": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0283": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0284": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0285": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0286": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0287": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0288": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0289": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0290": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0291": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0292": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0293": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0294": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0295": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0296": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0297": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0298": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0299": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0300": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0301": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0304": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0305": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0306": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0307": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0308": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0309": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0310": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0311": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0312": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0313": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0314": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0315": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0316": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0317": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0318": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0319": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0320": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0321": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0322": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0323": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0324": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0325": {
+      "aphorism": "present_substantive",
+      "haiku": "ambiguous_mapping",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0326": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0327": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0400": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0403": {
+      "aphorism": "ambiguous_mapping",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0404": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0405": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "ambiguous_mapping"
+    },
+    "mascots/M-0408": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0409": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0410": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0411": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0412": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0413": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0414": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0415": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0416": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0417": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0418": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0421": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0422": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0423": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0424": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0425": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0426": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0428": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0429": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0431": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0432": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0433": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0434": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0435": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0436": {
+      "aphorism": "missing",
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "mascots/M-0437": {
+      "aphorism": "missing",
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "mascots/M-0438": {
+      "aphorism": "missing",
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "mascots/M-0439": {
+      "aphorism": "missing",
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "mascots/M-0440": {
+      "aphorism": "missing",
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "mascots/M-0441": {
+      "aphorism": "missing",
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "mascots/M-0442": {
+      "aphorism": "missing",
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "mascots/M-0443": {
+      "aphorism": "missing",
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "mascots/M-0444": {
+      "aphorism": "missing",
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "mascots/M-0445": {
+      "aphorism": "missing",
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "mascots/M-0446": {
+      "aphorism": "missing",
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "mascots/M-0451": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0502": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0503": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0504": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0672": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0677": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0937": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "missing"
+    },
+    "mascots/M-0938": {
+      "aphorism": "present_substantive",
+      "haiku": "present_substantive",
+      "limerick": "present_substantive"
+    },
+    "mascots/M-0939": {
+      "aphorism": "missing",
+      "haiku": "missing",
+      "limerick": "missing"
+    },
+    "mascots/M-0940": {
+      "aphorism": "missing",
+      "haiku": "missing",
+      "limerick": "missing"
+    }
+  },
+  "structural_exceptions": [
+    {
+      "detail": "multiple haiku poetry records are mapped to this source record",
+      "kind": "duplicate_coverage",
+      "record_id": "mascots/M-0005",
+      "severity": "structural"
+    },
+    {
+      "detail": "multiple limerick poetry records are mapped to this source record",
+      "kind": "duplicate_coverage",
+      "record_id": "mascots/M-0005",
+      "severity": "structural"
+    },
+    {
+      "detail": "multiple haiku poetry records are mapped to this source record",
+      "kind": "duplicate_coverage",
+      "record_id": "mascots/M-0051",
+      "severity": "structural"
+    },
+    {
+      "detail": "multiple limerick poetry records are mapped to this source record",
+      "kind": "duplicate_coverage",
+      "record_id": "mascots/M-0051",
+      "severity": "structural"
+    },
+    {
+      "detail": "multiple haiku poetry records are mapped to this source record",
+      "kind": "duplicate_coverage",
+      "record_id": "mascots/M-0058",
+      "severity": "structural"
+    },
+    {
+      "detail": "multiple limerick poetry records are mapped to this source record",
+      "kind": "duplicate_coverage",
+      "record_id": "mascots/M-0058",
+      "severity": "structural"
+    },
+    {
+      "detail": "multiple limerick poetry records are mapped to this source record",
+      "kind": "duplicate_coverage",
+      "record_id": "mascots/M-0073",
+      "severity": "structural"
+    },
+    {
+      "detail": "multiple limerick poetry records are mapped to this source record",
+      "kind": "duplicate_coverage",
+      "record_id": "mascots/M-0075",
+      "severity": "structural"
+    },
+    {
+      "detail": "multiple limerick poetry records are mapped to this source record",
+      "kind": "duplicate_coverage",
+      "record_id": "mascots/M-0082",
+      "severity": "structural"
+    },
+    {
+      "detail": "multiple haiku poetry records are mapped to this source record",
+      "kind": "duplicate_coverage",
+      "record_id": "mascots/M-0222",
+      "severity": "structural"
+    },
+    {
+      "detail": "multiple limerick poetry records are mapped to this source record",
+      "kind": "duplicate_coverage",
+      "record_id": "mascots/M-0222",
+      "severity": "structural"
+    },
+    {
+      "detail": "multiple haiku poetry records are mapped to this source record",
+      "kind": "duplicate_coverage",
+      "record_id": "mascots/M-0325",
+      "severity": "structural"
+    },
+    {
+      "detail": "multiple aphorism poetry records are mapped to this source record",
+      "kind": "duplicate_coverage",
+      "record_id": "mascots/M-0403",
+      "severity": "structural"
+    },
+    {
+      "detail": "multiple limerick poetry records are mapped to this source record",
+      "kind": "duplicate_coverage",
+      "record_id": "mascots/M-0405",
+      "severity": "structural"
+    }
+  ],
+  "tool": {
+    "format_id": "boris-content-audit",
+    "mode": "poetry",
+    "tool_version": "0.1.0"
+  },
+  "verse_totals": {
+    "aphorism": {
+      "malformed_units": 0
+    },
+    "haiku": {
+      "malformed_units": 23
+    },
+    "limerick": {
+      "malformed_units": 65
+    }
+  },
+  "verse_totals_scope": {
+    "collections": [],
+    "type": "all"
+  }
+}

@@ -9,3 +9,11 @@ Validate the graph directly with:
 ```
 
 Boris validates document identity uniqueness, missing collection trunks, invalid parent targets, and graph topology directly during `boris check`.
+
+## Content audit metadata
+
+`boris-content-audit-version.json` pins the standalone audit-tool repository,
+commit, and Zig toolchain. `content-audit-baseline.json` is the reviewed
+regression-ratchet contract for scoped poetry telemetry. The derived ownership
+policy lives under `content-audit-policy/`; regenerate it with
+`python3 scripts/build_content_audit_policy.py` and verify it with `--check`.

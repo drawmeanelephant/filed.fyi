@@ -853,7 +853,7 @@
   "excluded_ids": [],
   "excluded_statuses": [],
   "mapping_relation_kinds": [
-    "relates_to"
+    "filed_poetry_ownership"
   ],
   "placeholder": {
     "case_sensitive": true,

@@ -27,6 +27,18 @@ if [[ -f "${BIN_DIR}/boris.json" ]]; then
   count=$((count + 1))
 fi
 
+if [[ -f "${BIN_DIR}/boris-content-audit" ]]; then
+  rm -f "${BIN_DIR}/boris-content-audit"
+  echo "  Removed: bin/boris-content-audit"
+  count=$((count + 1))
+fi
+
+if [[ -f "${BIN_DIR}/boris-content-audit.json" ]]; then
+  rm -f "${BIN_DIR}/boris-content-audit.json"
+  echo "  Removed: bin/boris-content-audit.json"
+  count=$((count + 1))
+fi
+
 if [[ "${CLEAN_CACHE}" == "true" && -d "${TOOLS_DIR}" ]]; then
   rm -rf "${TOOLS_DIR}"
   echo "  Removed: .tools/ cache directory"
