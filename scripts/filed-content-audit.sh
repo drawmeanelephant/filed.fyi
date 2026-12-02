@@ -27,6 +27,26 @@ done
 POLICY="metadata/content-audit-policy/policy.json"
 OUT_ROOT="${CONTENT_AUDIT_OUT:-.tools/content-audit}"
 
+revision_label() {
+  if [[ "${CI:-}" == "true" && -n "${GITHUB_SHA:-}" ]]; then
+    printf 'ci:%s' "$GITHUB_SHA"
+    return
+  fi
+  if ! git rev-parse --is-inside-work-tree >/dev/null 2>&1; then
+    printf 'unknown'
+    return
+  fi
+  local committed
+  committed=$(git rev-parse HEAD)
+  if [[ -n "$(git status --porcelain)" ]]; then
+    printf 'commit:%s+dirty-worktree' "$committed"
+  else
+    printf 'commit:%s' "$committed"
+  fi
+}
+
+REVISION="$(revision_label)"
+
 echo "==> Checking derived poetry-ownership policy"
 python3 scripts/build_content_audit_policy.py --check
 
@@ -63,6 +83,7 @@ COMMON_ARGS=(
   --policy="$POLICY"
   --fail-on=none
   --format=all
+  --revision="$REVISION"
 )
 
 echo "==> Running full-tree audit telemetry"

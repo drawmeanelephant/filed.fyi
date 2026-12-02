@@ -105,6 +105,15 @@ structural exceptions, loss of previously present verse coverage, and growth in
 malformed verse units; it does not require every historical orphan or missing
 poem to be repaired before unrelated work can land.
 
+Current upstream caveats are tracked in
+[boris-content-audit#3](https://github.com/drawmeanelephant/boris-content-audit/issues/3),
+[boris-content-audit#4](https://github.com/drawmeanelephant/boris-content-audit/issues/4),
+[boris-content-audit#5](https://github.com/drawmeanelephant/boris-content-audit/issues/5),
+[boris-content-audit#9](https://github.com/drawmeanelephant/boris-content-audit/issues/9), and
+[boris#1197](https://github.com/drawmeanelephant/boris/issues/1197).
+`reports/boris-content-audit-integration.md` explains which of those affect
+local telemetry and which are masked by the policy drift check.
+
 When a wrapper disagrees with Boris, determine which rule is actually intended
 before changing content to satisfy the wrapper.
 
