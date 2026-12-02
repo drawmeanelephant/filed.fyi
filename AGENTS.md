@@ -44,6 +44,7 @@ Use these scripts for local workflow, validation, and publishing:
 * `./preview.sh`: Builds the site with Boris and launches a local preview.
 * `./bin/validate_graph.sh`: Validates graph relationships, trunk/satellite structures, and metadata constraints.
 * `./scripts/filed-build.sh`: Runs the production build pipeline using Boris and theme templates.
+* `./scripts/filed-content-audit.sh`: Runs read-only poetry audit telemetry and the committed regression ratchet. Use it for poetry, ownership-policy, or audit-tooling changes; it is not a publication gate.
 * `./scripts/filed-publish.sh`: Prepares and verifies deployment artifacts for production release.
 
 ---

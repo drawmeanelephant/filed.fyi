@@ -1,6 +1,6 @@
 # Filed & Forgotten Archive
 
-Filed is a 2,613-page static Markdown archive compiled by [Boris](https://github.com/drawmeanelephant/boris) using the Trunk/Satellite graph model and deployed to Cloudflare Pages at [https://filed.fyi](https://filed.fyi). The corpus includes 11 trunk pages (the home page and 10 collection roots) and 2,602 satellite records across mascots, lorelog, reference, posts, guides, releases, changelog, aphorisms, haikus, and limericks.
+Filed is a 2,614-page static Markdown archive compiled by [Boris](https://github.com/drawmeanelephant/boris) using the Trunk/Satellite graph model and deployed to Cloudflare Pages at [https://filed.fyi](https://filed.fyi). The corpus includes 11 trunk pages (the home page and 10 collection roots) and 2,603 satellite records across mascots, lorelog, reference, posts, guides, releases, changelog, aphorisms, haikus, and limericks.
 
 
 ---
@@ -38,6 +38,12 @@ Run the complete local validation gate:
 ./bin/validate_graph.sh
 ```
 
+Run the pinned poetry content audit and regression ratchet:
+
+```sh
+./scripts/filed-content-audit.sh
+```
+
 If the environment lacks a default compiler binary location, supply one explicitly via `BORIS_BIN`:
 
 ```sh
@@ -47,6 +53,8 @@ BORIS_BIN=/path/to/boris ./bin/validate_graph.sh
 Primary build and publishing scripts:
 
 * `./scripts/ensure-boris.sh`: Performs local-only resolution of `./bin/boris` (pass `--provision` or `BORIS_AUTO_PROVISION=1` to allow network downloading and building).
+* `./scripts/ensure-boris-content-audit.sh`: Performs pinned local-only resolution of `./bin/boris-content-audit` (pass `--provision` or `BORIS_CONTENT_AUDIT_AUTO_PROVISION=1` to allow network downloading and building).
+* `./scripts/filed-content-audit.sh`: Runs the poetry policy drift check, full-tree telemetry, scoped coverage audit, and committed regression ratchet.
 * `./scripts/clean-binaries.sh`: Cleans unneeded/stale compiler binary artifacts in `bin/`.
 * `./scripts/filed-build.sh`: Runs the production HTML build.
 * `./scripts/filed-publish.sh`: Exports HTML, IR, RAG, Context, sitemap, and `llms.txt` artifacts.
@@ -59,6 +67,8 @@ Primary build and publishing scripts:
 content/                    # Source Markdown corpus
 themes/cantilever/         # Primary production theme and templates
 scripts/ensure-boris.sh    # Automated Boris compiler binary provisioning
+scripts/ensure-boris-content-audit.sh  # Automated audit-tool binary provisioning
+scripts/filed-content-audit.sh  # Poetry audit reports + regression ratchet
 scripts/clean-binaries.sh  # Clean compiler binaries in bin/
 scripts/filed-build.sh     # Production HTML build script
 scripts/filed-publish.sh   # HTML, IR, RAG, Context, and llms publishing script
@@ -95,4 +105,4 @@ Review `publish/README.txt` before uploading source-derived RAG or Context artif
 
 ## Continuous Integration
 
-`.github/workflows/ci.yml` checks out this repository, builds Boris at the commit pinned in `metadata/boris-version.json` from [drawmeanelephant/boris](https://github.com/drawmeanelephant/boris), validates form-ID policy and graph diagnostics via `./bin/validate_graph.sh`, compiles the Cantilever site, and uploads the generated site as a workflow artifact.
+`.github/workflows/ci.yml` checks out this repository, builds Boris at the commit pinned in `metadata/boris-version.json` from [drawmeanelephant/boris](https://github.com/drawmeanelephant/boris), validates form-ID policy and graph diagnostics via `./bin/validate_graph.sh`, compiles the Cantilever site, and uploads the generated site as a workflow artifact. A separate content-audit job builds `boris-content-audit` at the commit pinned in `metadata/boris-content-audit-version.json`, runs the scoped poetry audit, enforces the committed regression ratchet, and uploads full/scoped reports as workflow artifacts.

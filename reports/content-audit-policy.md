@@ -1,6 +1,6 @@
 # Content Audit Policy — Reviewed Poetry Ownership Mapping
 
-**Status:** READY FOR REVIEW (observation only; not wired into CI)
+**Status:** HISTORICAL POLICY-DERIVATION RECORD (operational integration superseded by `reports/boris-content-audit-integration.md`)
 **Generator:** `scripts/build_content_audit_policy.py`
 **Policy inputs:** `metadata/content-audit-policy/population.json` + `categories.json`
 **Generated policy:** `metadata/content-audit-policy/policy.json` (Boris schema v1)
@@ -10,8 +10,9 @@
 
 This note answers one question: **can Filed deterministically derive a
 trustworthy Boris poetry-audit ownership policy from its committed canonical
-relationship evidence?** It does not wire the audit into CI, does not normalize
-content, and does not modify Boris.
+relationship evidence?** It was written before the standalone audit runner and
+CI ratchet existed. It remains useful as provenance for the policy generator;
+use `reports/boris-content-audit-integration.md` for current operating behavior.
 
 ---
 

@@ -23,7 +23,7 @@ This directory contains the Python, Shell, and automation scripts used to build,
 * **Usage**: `./scripts/ensure-boris.sh --provision`
 
 ### 📜 `clean-binaries.sh`
-* **Purpose**: Cleans provisioner-owned compiler artifacts in `bin/` (`bin/boris` and `bin/boris.json`). Pass `--cache` or `--all` to clean provisioner build cache (`.tools/`).
+* **Purpose**: Cleans provisioner-owned compiler artifacts in `bin/` (`bin/boris`, `bin/boris.json`, `bin/boris-content-audit`, and `bin/boris-content-audit.json`). Pass `--cache` or `--all` to clean provisioner build cache (`.tools/`).
 * **Usage**: `./scripts/clean-binaries.sh --all`
 
 ### 📜 `build-boris-main.sh`
@@ -45,6 +45,18 @@ This directory contains the Python, Shell, and automation scripts used to build,
 ### 📜 `build_content_audit_policy.py`
 * **Purpose**: Audits poetry ownership relationships, cross-references, and content categories against the corpus metadata policy under `metadata/content-audit-policy/`.
 * **Usage**: `python3 scripts/build_content_audit_policy.py --check`
+
+### 📜 `ensure-boris-content-audit.sh`
+* **Purpose**: Resolves or provisions the pinned standalone `boris-content-audit` binary into `bin/` using the commit and Zig toolchain metadata in `metadata/boris-content-audit-version.json`. Emits exactly one absolute binary path on stdout.
+* **Usage**: `./scripts/ensure-boris-content-audit.sh --provision`
+
+### 📜 `filed-content-audit.sh`
+* **Purpose**: Runs the poetry-policy drift check, builds full-tree and scoped `boris-content-audit` reports under `.tools/content-audit/`, and enforces the committed regression ratchet. Generated reports are local artifacts and are never committed.
+* **Usage**: `./scripts/filed-content-audit.sh` (add `--provision` when the pinned binary is absent; add `--update-baseline` only when intentionally reviewing and refreshing the ratchet contract)
+
+### 📜 `check_content_audit_baseline.py`
+* **Purpose**: Compares the scoped audit report with `metadata/content-audit-baseline.json` while using the full-tree report for malformed verse totals. Fails new structural exceptions, duplicate-coverage multiplicity growth, loss of previously present coverage, malformed-coverage appearance, and growth in malformed verse units while allowing historical baseline findings to remain visible.
+* **Usage**: `python3 scripts/check_content_audit_baseline.py --report .tools/content-audit/scoped/report.json --verse-report .tools/content-audit/full/report.json`
 
 ### 📜 `check_collection_counts.py`
 * **Purpose**: **Read-only** source census of Markdown files under `content/`. Checks that each collection trunk declares exactly one `Count: N records.` line matching its nested record count, that every record has a collection trunk, and that the page, trunk, and satellite totals claimed in `README.md` match the source. Not a Boris graph/schema validator.
@@ -118,8 +130,10 @@ Run test suites individually to verify pipeline components:
 
 * `python3 scripts/test_certify_publication.py` — Tests stale-proof tamper matrix and certification gate invariants.
 * `python3 scripts/test_cooklang_stage.py` — Tests inline Cooklang directive extraction, Boris-adapter use, panel shape, and pilot bounds.
+* `python3 scripts/test_content_audit_baseline.py` — Tests the poetry-audit regression ratchet transitions and CLI write/check loop.
 * `python3 scripts/test_content_audit_policy.py` — Tests poetry ownership mapping and content audit policy verification.
 * `python3 scripts/test_ensure_boris.py` — Tests Boris binary resolution and checksum validation.
+* `python3 scripts/test_ensure_boris_content_audit.py` — Tests audit-tool binary resolution, manifest verification, and fail-closed provisioning behavior.
 * `python3 scripts/test_normalize_literal_newline_haikus.py` — Tests literal `\n` normalization safety and idempotency.
 * `python3 scripts/test_reconcile_counts.py` — Tests write-mode declared-count repair, convergence, and human-only residue.
 * `python3 scripts/test_relationship_repair.py` — Tests relationship repair and export parity.
