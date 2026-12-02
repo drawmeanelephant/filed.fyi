@@ -4,6 +4,7 @@ id: reference/FREF-0840-RWRR
 parent: reference
 status: published
 tags: ["reference", "replacement-without-release", "doctrine", "refuge-classification", "shadow-deprecation", "legacy-retention", "governance-loop", "continuity-theatre", "archival-residue", "decommission-plan", "versioning-drift", "core-doctrines"]
+relations: [relates_to=reference/FREF-0890-BVEC, relates_to=reference/FREF-0892-EFOS, relates_to=reference/FREF-0894-SPLT, relates_to=reference/FREF-0896-EMEM, relates_to=reference/FREF-0898-SKIP, relates_to=reference/FREF-0815-MAP, relates_to=reference/FREF-0920-RAB, relates_to=lorelog/LLG-0414-WAD, relates_to=mascots/M-0435]
 ---
 
 # Replacement Without Release
@@ -241,6 +242,18 @@ Replacement often receives ceremonial closure before practical release has occur
 
 ### With Courtesy Without Leverage
 Warm successor language may soften the experience of inherited burden without changing the burden itself.
+
+---
+
+## Seam Cross-References: The Vector → Fossil → Doctrine Seam
+
+This doctrine (RWRR) describes the **successor-layer structural condition**. The following entries describe the vector-side mechanisms that produce it:
+
+- **FREF-0890-BVEC** Biological Vector — the emission carrier; Feedback Suppression and Category Assignment are the engines of provenance loss.
+- **FREF-0892-EFOS** Emission Fossil — the individual fossilized emission trace; RWRR Class 2 (Exception Load-Bearing) is the fossil fused to the spine.
+- **FREF-0894-SPLT** Splint Doctrine — the lifecycle staging; RWRR Classes 1–6 map to Stages 2–4 (Assumed Requirement → Compliance Surface → Load-Bearing Vertebra).
+- **FREF-0896-EMEM** Emission Memory — the forgetting mechanism; RWRR Class 6 (Exception Provenance Loss) is its structural symptom.
+- **FREF-0898-SKIP** The Skipped Vector — the absent population; the vectors who never reach the replacement layer because the workaround excluded them.
 
 ---
 

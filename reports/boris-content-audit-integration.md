@@ -83,7 +83,7 @@ runs before every audit.
 `./scripts/filed-content-audit.sh` writes two local, gitignored report trees:
 
 - `.tools/content-audit/full/` — whole-tree telemetry. This lane preserves
-  orphan-poem visibility: 1,689 poetry records, 837 mapped and 852 orphan at
+  orphan-poem visibility: 1,704 poetry records, 837 mapped and 867 orphan at
   integration time.
 - `.tools/content-audit/scoped/` — the enforcement lane. It scopes the two
   eligible source collections (`lorelog`, `mascots`) and their exactly mapped
@@ -116,11 +116,11 @@ Full-tree telemetry:
 
 | metric | value |
 |---|---:|
-| Records discovered | 2,594 |
-| Poetry records | 1,689 |
+| Records discovered | 2,614 |
+| Poetry records | 1,704 |
 | Mapped poetry | 837 |
-| Orphan poetry | 852 |
-| Verse units | 13,517 |
+| Orphan poetry | 867 |
+| Verse units | 13,645 |
 | Malformed verse units | 23 haiku + 65 limerick |
 | Tool-limitation malformed records | 257 changelog `missing_id` findings |
 

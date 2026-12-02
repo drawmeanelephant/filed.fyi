@@ -44,4 +44,4 @@ tags: ["changelog", "maintenance", "content-audit", "poetry", "ci"]
 
 - The upstream audit CLI reports `boris-content-audit/0.8.2`, while `report.json` carries `tool_version: "0.1.0"`. Filed preserves that upstream value in the pinned report contract rather than rewriting it.
 - The full-tree report remains useful for orphan-poem telemetry but noisy for changelog identity because the standalone auditor does not implement the current Boris path-derived identity convenience. The scoped ratchet avoids treating that limitation as a content failure.
-- The 852 unmapped poetry records visible in full-tree telemetry remain unmapped. This is a census observation, not an instruction to manufacture ownership.
+- The 867 unmapped poetry records visible in full-tree telemetry remain unmapped. This is a census observation, not an instruction to manufacture ownership.
