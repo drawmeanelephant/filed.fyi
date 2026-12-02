@@ -66,12 +66,14 @@ links: 56 scoped structural exceptions, including duplicate claims and
 ineligible reference targets.
 
 The population policy now uses the deliberately unassigned kind
-`filed_poetry_ownership`. Current Boris content cannot use that kind as a
-relationship type, so no frontmatter relation is interpreted as ownership
-evidence. Ownership comes from the reviewed `exact_mappings` table generated
-from canonical recovery evidence. This is the conservative reading required by
-`rules.md`: missing or unlinked states are valid; metadata must not be invented
-to make the graph look complete.
+`filed_poetry_ownership`. Under the current Boris semantic-relations contract,
+lowercase opaque custom relation tokens fit the grammar, so Boris can carry
+that token. Boris does not assign it ownership semantics. Filed also does not
+use ordinary semantic relations as ownership evidence. Ownership therefore
+comes only from the reviewed `exact_mappings` table generated from canonical
+recovery evidence. This is the conservative reading required by `rules.md`:
+missing or unlinked states are valid; metadata must not be invented to make the
+graph look complete.
 
 The same run regenerated `metadata/content-audit-policy/summary.json`. The
 committed summary had drifted in its poetry census (`records_total` and
@@ -94,8 +96,16 @@ The split is necessary because the standalone v0.8.2 auditor requires an
 explicit frontmatter `id` for every record it indexes. Current Boris and Filed
 correctly derive changelog identity from paths. Consequently the full lane
 reports 257 `malformed record: missing_id` exceptions, all in `changelog/`.
-Those are tool-grammar limitations, not Boris diagnostics or Filed policy
+Those are upstream false positives, not Boris diagnostics or Filed policy
 violations. They remain visible in telemetry but are outside the ratchet lane.
+Upstream tracks the identity mismatch as
+[boris-content-audit#3](https://github.com/drawmeanelephant/boris-content-audit/issues/3).
+
+The lanes have different jobs. The full lane is telemetry. It shows orphan,
+missing, malformed, and tool-limitation counts without turning those counts
+into quotas. The scoped lane is the regression control. It protects the reviewed
+ownership population from silent deterioration while leaving editorial absence
+and historical ambiguity visible.
 
 ## 5. Integration-time measurements
 
@@ -129,7 +139,59 @@ not require the orphan or missing counts to improve before unrelated work can
 land; it prevents them from becoming silently worse in the protected ways
 listed above.
 
-## 6. Toolchain constraints
+Malformed-unit counts need the same care. They mean that the auditor observed a
+shape mismatch in a verse unit. They do not mean that the archive contains that
+many broken poems. A one-line archival form, overlapping shape failures, or
+intentional marginalia can produce counts that need classification before any
+content edit is justified.
+
+The follow-up disposition records are:
+
+- `reports/duplicate-poetry-ownership-triage.md` for the 14 inherited duplicate
+  owner/type cases;
+- `reports/malformed-verse-classification.md` for malformed-unit classes and
+  representative orphan cases;
+- `reports/orphan-poetry-population-policy.md` for the 867-record orphan
+  taxonomy; and
+- `reports/lorelog-verse-pilot-plan.md` for the bounded lorelog verse cohort.
+
+## 6. Known upstream limitations and follow-ups
+
+These upstream issues now bound what Filed should expect from this integration:
+
+- [boris-content-audit#3](https://github.com/drawmeanelephant/boris-content-audit/issues/3):
+  path-derived identity false positives. This explains the integration-time
+  count of 257 changelog `missing_id` findings; the count can move with the
+  changelog census.
+- [boris-content-audit#4](https://github.com/drawmeanelephant/boris-content-audit/issues/4):
+  filtered reports can drop stale exact-mapping findings. Filed's policy drift
+  check currently masks this in normal operation because stale committed
+  mappings fail `python3 scripts/build_content_audit_policy.py --check` before
+  the scoped audit runs. Direct hand-edited policy input would not receive that
+  protection.
+- [boris-content-audit#5](https://github.com/drawmeanelephant/boris-content-audit/issues/5):
+  report provenance and findings need more structured evidence. Until that
+  lands, `scripts/export_content_audit_worklists.py` is the local conservative
+  consumer for duplicate participants, malformed cohorts, orphan populations,
+  and missing-coverage rows. It preserves absent upstream fields as JSON nulls
+  and per-record `unreported_fields` rather than treating missing evidence as
+  zero or inventing it.
+- [boris-content-audit#9](https://github.com/drawmeanelephant/boris-content-audit/issues/9):
+  non-verse record furniture can be counted as malformed verse blocks. Filed's
+  core/seam malformed-unit findings are therefore parser-boundary telemetry
+  pending an upstream or local content-convention decision.
+- [boris#1197](https://github.com/drawmeanelephant/boris/issues/1197): Boris
+  may expose a canonical machine-readable source model. That would let audit
+  tools consume compiler identity and frontmatter semantics instead of cloning
+  them.
+
+The wrapper passes an explicit `--revision` value. CI runs use `ci:<sha>`.
+Local runs use `commit:<sha>` for a clean worktree or
+`commit:<sha>+dirty-worktree` when the worktree has uncommitted or untracked
+changes. The value is provenance, not a claim that the committed revision alone
+describes a dirty tree.
+
+## 7. Toolchain constraints
 
 The upstream repository builds with Zig 0.16. The host's Zig 0.17.1 compiler
 fails before compiling source because the build script uses the Zig 0.16 build
@@ -150,7 +212,7 @@ as `boris-content-audit/0.8.2`, while `report.json` carries `tool_version:
 "0.1.0"`. Because the commit is pinned, this is deterministic but confusing.
 It is upstream evidence, not something Filed rewrites.
 
-## 7. Operational commands
+## 8. Operational commands
 
 Normal local use:
 
@@ -184,7 +246,7 @@ The publication gate remains `./bin/validate_graph.sh`. The content audit is
 additional development telemetry and CI regression control; it does not alter
 Boris graph semantics, publication certification, or archive canon.
 
-## 8. Verification already performed during integration
+## 9. Verification already performed during integration
 
 Executed against the working tree before writing this report:
 
