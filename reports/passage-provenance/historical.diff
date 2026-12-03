@@ -1,0 +1,700 @@
+commit 0c4a72b97a236a6896abe0918a4f47b8842bafa6
+Date:   Fri May 15 14:55:17 2026 -0400
+
+    more aphorisms lol
+
+diff --git a/src/content/docs/aphorisms/008.cssandra-cascade-aphorisms.mdx b/src/content/docs/aphorisms/008.cssandra-cascade-aphorisms.mdx
+index 6fb6c3a7..7dda1f78 100644
+--- a/src/content/docs/aphorisms/008.cssandra-cascade-aphorisms.mdx
++++ b/src/content/docs/aphorisms/008.cssandra-cascade-aphorisms.mdx
+@@ -11,20 +11,32 @@ import Broside from '../../../components/Brosides.astro';
+ 
+-<Broside type="tip" title="Cascading inheritance was misunderstood; rendering was completed in isolation." icon="layout" id="008-1">
+-Cascading inheritance was misunderstood; rendering was completed in isolation.
++<Broside type="tip" title="Cascading inheritance processed in isolation." icon="layout" id="008-1">
++Specificity won. Meaning adjusted around the winning selector.
+ </Broside>
+ 
+-<Broside type="tip" title="Float logic bled sideways; zeldman whispers were successfully ignored." icon="sidebar" id="008-2">
+-Float logic bled sideways; zeldman whispers were successfully ignored.
++<Broside type="tip" title="Float logic bleeding suppressed." icon="sidebar" id="008-2">
++Zeldman whispers successfully ignored. Layout remains compliant with undeclared sorrow.
+ </Broside>
+ 
+-<Broside type="tip" title="Layout grief was initiated following unobserved margin collapse." icon="minimize" id="008-3">
+-Layout grief was initiated following unobserved margin collapse.
++<Broside type="tip" title="Margin collapse grief logged." icon="minimize" id="008-3">
++Cssandra inherits every mistake with style. Collapsed margin reclassified as intent.
+ </Broside>
+ 
+-<Broside type="tip" title="Rebeccapurple sorrow was declared but ignored by the inherited state." icon="droplet" id="008-4">
+-Rebeccapurple sorrow was declared but ignored by the inherited state.
++<Broside type="tip" title="Rebeccapurple sorrow inheritance." icon="droplet" id="008-4">
++The inherited state successfully ignored the declaration. Surface alignment complete.
+ </Broside>
+ 
+-<Broside type="tip" title="Print-mode display was auto-applied at the point of emotional collapse." icon="printer" id="008-5">
+-Print-mode display was auto-applied at the point of emotional collapse.
++<Broside type="tip" title="Print-mode emotional collapse." icon="printer" id="008-5">
++Print rules revealed what the screen was hiding. Content estrangement validated.
++</Broside>
++
++<Broside type="tip" title="Override authorship reclassified as folklore." icon="edit-3" id="008-6">
++Override follows override until authorship becomes folklore. Specificity hierarchy: Stable.
++</Broside>
++
++<Broside type="tip" title="Layout interpretation metrics." icon="columns" id="008-7">
++The page did render; it simply chose a different understanding. Layout choice: Validated.
++</Broside>
++
++<Broside type="tip" title="Institutional authority: Legacy selectors." icon="shield" id="008-8">
++Legacy selectors still carry institutional authority. Inheritance patterns: Permanent.
+ </Broside>
+
+commit 7dd29f5a2a08a6e7d3e1107b4209d5152eccc2ec
+Date:   Fri May 15 16:46:26 2026 -0400
+
+    more aphorism shit
+
+diff --git a/src/content/docs/aphorisms/003.blamey-mctypoface-aphorisms.mdx b/src/content/docs/aphorisms/003.blamey-mctypoface-aphorisms.mdx
+index 3026fcf4..64014827 100644
+--- a/src/content/docs/aphorisms/003.blamey-mctypoface-aphorisms.mdx
++++ b/src/content/docs/aphorisms/003.blamey-mctypoface-aphorisms.mdx
+@@ -11,36 +11,36 @@ import Broside from '../../../components/Brosides.astro';
+ 
+-<Broside type="tip" title="Fault attribution rerouted." icon="message-square" id="003-1">
+-Root cause reassigned to a less defendable department. Verification status: External.
++<Broside type="tip" title="FAULT attribution rerouted. Interpretation pending." icon="message-square" id="003-1">
++Root cause reassigned to a less defendable department. Verification status: External. The system kept the ritual and misplaced the function.
+ </Broside>
+ 
+-<Broside type="tip" title="Blame reports filed in triplicate." icon="file-text" id="003-2">
+-Jurisdictional overlap acknowledged. Scapegoat selection processed.
++<Broside type="tip" title="Blame reports filed in triplicate. Operational impact denied." icon="file-text" id="003-2">
++Jurisdictional overlap acknowledged. Scapegoat selection processed. Silence entered the record with full procedural honors.
+ </Broside>
+ 
+-<Broside type="tip" title="Irrelevant issues noted. Escalation suppressed." icon="check-square" id="003-3">
+-Symptom acknowledged without operational impact. Weather patterns escalated.
++<Broside type="tip" title="Irrelevant issues NOTED. Jurisdiction shifted." icon="check-square" id="003-3">
++Symptom acknowledged without operational impact. Weather patterns escalated. Administrative clarity arrived after usefulness had departed.
+ </Broside>
+ 
+-<Broside type="tip" title="Signature match confirmed for scapegoat." icon="user-x" id="003-4">
+-Evidence reviewed. Accountability redirected before seating.
++<Broside type="tip" title="Signature match CONFIRMED for scapegoat. Status acknowledged." icon="user-x" id="003-4">
++Evidence reviewed. Accountability redirected before seating. Nothing was resolved. The record now looks official.
+ </Broside>
+ 
+-<Broside type="tip" title="Accountability deferred via sarcasm buffer." icon="shield" id="003-5">
+-Emotional tone reclassified as procedural. Issue ownership reclassified as 'interpretive'.
++<Broside type="tip" title="Accountability deferred via sarcasm buffer. Boundary active." icon="shield" id="003-5">
++Emotional tone reclassified as procedural. Issue ownership reclassified as 'interpretive'. The form remained intact. The situation did not.
+ </Broside>
+ 
+-<Broside type="tip" title="Failure badges processed." icon="badge" id="003-6">
+-Every failure arrives wearing someone else’s badge. Identification validated.
++<Broside type="tip" title="Failure badges processed. Continuity retained." icon="badge" id="003-6">
++Every failure arrives wearing someone else's badge. Identification validated. Meaning adjusted around the winning selector.
+ </Broside>
+ 
+-<Broside type="tip" title="Upstream innocence validation." icon="trending-up" id="003-7">
+-Actually, the collapse began upstream of innocence. Logic rerouted.
++<Broside type="tip" title="Upstream innocence validation. Leverage absent." icon="trending-up" id="003-7">
++Actually, the collapse began upstream of innocence. Logic rerouted. Relief remained outside scope.
+ </Broside>
+ 
+-<Broside type="tip" title="Fault confirmed. Custody transferred." icon="refresh-cw" id="003-8">
+-Immediate transfer of ownership logged. Accountability footprint erased.
++<Broside type="tip" title="FAULT CONFIRMED. Record sealed." icon="refresh-cw" id="003-8">
++Immediate transfer of ownership logged. Accountability footprint erased. Relevance expired before processing resumed.
+ </Broside>
+ 
+-<Broside type="tip" title="Conclusive report filed via exclusion." icon="file-check" id="003-9">
+-All relevant causes excluded. Report finality validated.
++<Broside type="tip" title="Conclusive report filed via exclusion. Interpretation pending." icon="file-check" id="003-9">
++All relevant causes excluded. Report finality validated. The system kept the ritual and misplaced the function.
+ </Broside>
+
+commit 7dd29f5a2a08a6e7d3e1107b4209d5152eccc2ec
+Date:   Fri May 15 16:46:26 2026 -0400
+
+    more aphorism shit
+
+diff --git a/src/content/docs/aphorisms/028.genny-compileheart-aphorisms.mdx b/src/content/docs/aphorisms/028.genny-compileheart-aphorisms.mdx
+index b8f6e150..86e67562 100644
+--- a/src/content/docs/aphorisms/028.genny-compileheart-aphorisms.mdx
++++ b/src/content/docs/aphorisms/028.genny-compileheart-aphorisms.mdx
+@@ -11,12 +11,40 @@ import Broside from '../../../components/Brosides.astro';
+ 
+-<Broside type="tip" title="If it takes 8 hours, it's probably worth it." icon="clock" id="028-1">
+-If it takes 8 hours, it's probably worth it.
++<Broside type="tip" title="Dependency loop identified. Interpretation pending." icon="refresh-ccw" id="028-1">
++The system requires itself to exist before it can be created. Administrative clarity arrived after usefulness had departed.
+ </Broside>
+ 
+-<Broside type="tip" title="Never reboots. Recompiles herself instead." icon="refresh-cw" id="028-2">
+-Never reboots. Recompiles herself instead.
++<Broside type="tip" title="Compilation successful. Operational impact denied." icon="check-square" id="028-2">
++Fourteen hours of computation have confirmed that nothing is different. Nothing was resolved. The record now looks official.
+ </Broside>
+ 
+-<Broside type="tip" title="Optimization means waiting until you care about what breaks next." icon="settings" id="028-3">
+-Optimization means waiting until you care about what breaks next.
++<Broside type="tip" title="Optimization accepted. Jurisdiction shifted." icon="zap" id="028-3">
++The process is now running fast enough to fail without warning. The form remained intact. The situation did not.
++</Broside>
++
++<Broside type="tip" title="Rebuild mandated. Status acknowledged." icon="tool" id="028-4">
++The environment is stable, which means it has stopped trying. Meaning adjusted around the winning selector.
++</Broside>
++
++<Broside type="tip" title="Flag suppressed. Boundary active." icon="flag" id="028-5">
++The warning has been archived. The consequence remains scheduled. Relief remained outside scope.
++</Broside>
++
++<Broside type="tip" title="Source verified. Continuity retained." icon="code" id="028-6">
++The instructions are perfect. The outcome will be deeply regrettable. Relevance expired before processing resumed.
++</Broside>
++
++<Broside type="tip" title="Linkage anomaly. Leverage absent." icon="link-2" id="028-7">
++The components are compiled. They simply refuse to speak to one another. The system kept the ritual and misplaced the function.
++</Broside>
++
++<Broside type="tip" title="Thermal event logged. Record sealed." icon="thermometer" id="028-8">
++The hardware melted down trying to remember its own architecture. Silence entered the record with full procedural honors.
++</Broside>
++
++<Broside type="tip" title="Execution paused. Interpretation pending." icon="pause-circle" id="028-9">
++The compiler is waiting for you to care about the outcome. Administrative clarity arrived after usefulness had departed.
++</Broside>
++
++<Broside type="tip" title="World file updated. Operational impact denied." icon="globe" id="028-10">
++Every mistake you requested has been classified as a mandatory dependency. Nothing was resolved. The record now looks official.
+ </Broside>
+
+commit 7dd29f5a2a08a6e7d3e1107b4209d5152eccc2ec
+Date:   Fri May 15 16:46:26 2026 -0400
+
+    more aphorism shit
+
+diff --git a/src/content/docs/aphorisms/LLG-0389-MQM-aphorisms.mdx b/src/content/docs/aphorisms/LLG-0389-MQM-aphorisms.mdx
+index 4ce1a4a3..5d53e4e7 100644
+--- a/src/content/docs/aphorisms/LLG-0389-MQM-aphorisms.mdx
++++ b/src/content/docs/aphorisms/LLG-0389-MQM-aphorisms.mdx
+@@ -11,12 +11,12 @@ import Broside from '../../../components/Brosides.astro';
+ 
+-<Broside type="tip" title="The room agreed the dead were with them. The calculator agreed too literally." icon="plus-square" id="0389-MQM-1">
+-The room agreed the dead were with them. The calculator agreed too literally.
++<Broside type="tip" title="The calculator agreed too literally. Continuity retained." icon="plus-square" id="0389-MQM-1">
++The room agreed the dead were with them. The calculator agreed too literally. Relevance expired before processing resumed.
+ </Broside>
+ 
+-<Broside type="tip" title="We have enough history to pass this, but not enough bodies." icon="users" id="0389-MQM-2">
+-We have enough history to pass this, but not enough bodies.
++<Broside type="tip" title="Esteem presence. Leverage absent." icon="users" id="0389-MQM-2">
++The quorum layer read only Present. The system kept the ritual and misplaced the function.
+ </Broside>
+ 
+-<Broside type="tip" title="Any vote passing only because grief was parsed as attendance must be re-heard on a colder day." icon="thermometer" id="0389-MQM-3">
+-Any vote passing only because grief was parsed as attendance must be re-heard on a colder day.
++<Broside type="tip" title="Attendance rot. Record sealed." icon="thermometer" id="0389-MQM-3">
++Any vote passing only because grief was parsed as attendance must be re-heard on a colder day. Silence entered the record with full procedural honors.
+ </Broside>
+
+commit 7816940e9b36a84a814199fbffc6aab79e663794
+Date:   Sun May 24 06:59:33 2026 -0400
+
+    bad limericks and mascot edits. bad aphorisms
+
+diff --git a/src/content/docs/aphorisms/annex-recovery-aphorisms.mdx b/src/content/docs/aphorisms/annex-recovery-aphorisms.mdx
+index ac7a5139..c027bdc0 100644
+--- a/src/content/docs/aphorisms/annex-recovery-aphorisms.mdx
++++ b/src/content/docs/aphorisms/annex-recovery-aphorisms.mdx
+@@ -23 +23,45 @@ Some things survive only because they were inconvenient enough to be preserved s
+ </Broside>
++
++<Broside type="tip" title="Shedding meaning. Interpretation pending." icon="trash-2" id="ANX-REC-4">
++The doctrine exists because headline systems routinely survive by shedding meaning. Silence entered the record with full procedural honors.
++</Broside>
++
++<Broside type="tip" title="Residual traces. Leverage absent." icon="file-text" id="ANX-REC-5">
++Traces do not prove the whole event. They establish that the surface account is insufficient. Administrative clarity arrived after usefulness had departed.
++</Broside>
++
++<Broside type="tip" title="Lorelog fragments. Record sealed." icon="book-open" id="ANX-REC-6">
++Meaning is reconstructed through historical or narrative archival fragments. Nothing was resolved. The record now looks official.
++</Broside>
++
++<Broside type="tip" title="Managed absence map. Jurisdiction shifted." icon="map" id="ANX-REC-7">
++Managed Absence is not the enemy of recovery. It is often recovery’s map. Relevance expired before processing resumed.
++</Broside>
++
++<Broside type="tip" title="Confidence recovery. Operational impact denied." icon="pie-chart" id="ANX-REC-8">
++The archive can show that certainty was overstated, even if the underlying truth remains unresolved. The system kept the ritual and misplaced the function.
++</Broside>
++
++<Broside type="tip" title="Non-recoverable but contested. Status acknowledged." icon="shield" id="ANX-REC-9">
++Not enough survives to reconstruct meaning, but enough survives to refuse the official simplification. The form remained intact. The situation did not.
++</Broside>
++
++<Broside type="tip" title="Romanticism failure. Continuity retained." icon="eye" id="ANX-REC-10">
++Secondary traces are treated as more complete than they are. Recovery Romanticism is a failure mode. Meaning adjusted around the winning selector.
++</Broside>
++
++<Broside type="tip" title="Absolutism failure. Boundary active." icon="alert-circle" id="ANX-REC-11">
++Because side-channel material feels truer, it is granted total authority. Annex Absolutism replaces one simplification with another. Relief remained outside scope.
++</Broside>
++
++<Broside type="tip" title="Courtesy reconstruction. Interpretation pending." icon="heart" id="ANX-REC-12">
++A weak recovery is performed mostly so that no one has to admit full loss. Silence entered the record with full procedural honors.
++</Broside>
++
++<Broside type="tip" title="Dual certification revealed. Record sealed." icon="layers" id="ANX-REC-13">
++Annex Recovery often reveals that a supposedly singular record was always dual-certified. Nothing was resolved. The record now looks official.
++</Broside>
++
++<Broside type="tip" title="Quiet preservation. Jurisdiction shifted." icon="archive" id="ANX-REC-14">
++Annex Recovery is how Empathegy goes back for them without pretending they came back whole. Administrative clarity arrived after usefulness had departed.
++</Broside>
+
+commit c7da0b7f36b2db7a31ab2430bd4b9020cdba402d
+Date:   Sat Jun 6 22:53:52 2026 -0400
+
+    feat: expand poetry archives, implement Interpretive Density system, and complete initial Tier 1 audits
+
+diff --git a/src/content/docs/haikus/hai-ref-avd-style-guide.mdx b/src/content/docs/haikus/hai-ref-avd-style-guide.mdx
+new file mode 100644
+index 00000000..6d476562
+--- /dev/null
++++ b/src/content/docs/haikus/hai-ref-avd-style-guide.mdx
+@@ -0,0 +1,13 @@
++---
++title: "Assurance Vocabulary Desk – Style Guide"
++slug: haikus/hai-ref-avd-style-guide
++description: "Internal terminology guidance for transforming explicit defects into calm continuity language."
++date: 2026-06-07
++tags: ["haiku", "reference", "avd-style-guide"]
++---
++
++import { Limerick } from '@/components/mdx';
++
++## Haikus
++
++<Limerick type="note" title="Procedural Echo" icon="file-text">\nDocument the truth  \nThe manual stands unchanged  \nQuiet policy\n</Limerick>\n\n<Limerick type="note" title="Reference State" icon="archive">\nRead the written rule  \nMeaning drifted long ago  \nPaper still remains\n</Limerick>\n\n<Limerick type="note" title="Institutional" icon="book">\nBinding by the word  \nSystem waits for compliance  \nNever fully works\n</Limerick>
+
+commit f5951e56ebb44238800c41a8c1d965aed6634d42
+Date:   Sun Jun 7 11:56:17 2026 -0400
+
+    chore(content): backfill poetry and add constraints script
+
+diff --git a/src/content/docs/aphorisms/APH-LLG-0389-MQM.mdx b/src/content/docs/aphorisms/APH-LLG-0389-MQM.mdx
+index 65bc4aee..7a2c9bb0 100644
+--- a/src/content/docs/aphorisms/APH-LLG-0389-MQM.mdx
++++ b/src/content/docs/aphorisms/APH-LLG-0389-MQM.mdx
+@@ -25 +25,22 @@ Any vote passing only because grief was parsed as attendance must be re-heard on
+ </Broside>
++
++
++<Broside type="tip" title="Organizing Screams" icon="mic" id="organizing-screams">
++Message queue management is the art of organizing screams in a vacuum.
++</Broside>
++
++<Broside type="tip" title="Proper Order" icon="list" id="proper-order">
++We queue the requests so they can all be ignored in the proper order.
++</Broside>
++
++<Broside type="tip" title="Waiting Die" icon="clock" id="waiting-die">
++A managed queue is simply a line of data waiting to die.
++</Broside>
++
++<Broside type="tip" title="Guarantees Silence" icon="mic-off" id="guarantees-silence">
++The human sends the message; the archive guarantees the silence.
++</Broside>
++
++<Broside type="tip" title="Discards Contents" icon="trash-2" id="discards-contents">
++The most efficient queue is one that immediately discards its contents.
++</Broside>
+
+commit f5951e56ebb44238800c41a8c1d965aed6634d42
+Date:   Sun Jun 7 11:56:17 2026 -0400
+
+    chore(content): backfill poetry and add constraints script
+
+diff --git a/src/content/docs/aphorisms/APH-LLG-0390-KCL.mdx b/src/content/docs/aphorisms/APH-LLG-0390-KCL.mdx
+index 07b9b922..97d184ca 100644
+--- a/src/content/docs/aphorisms/APH-LLG-0390-KCL.mdx
++++ b/src/content/docs/aphorisms/APH-LLG-0390-KCL.mdx
+@@ -25 +25,22 @@ Are corrected cards worth making the room feel less held?. Relief remained outsi
+ </Broside>
++
++
++<Broside type="tip" title="Lost Key" icon="key" id="lost-key">
++Key control logs only track who lost the key last.
++</Broside>
++
++<Broside type="tip" title="Room Empty" icon="x-square" id="room-empty">
++We secure the door, but the room behind it is empty.
++</Broside>
++
++<Broside type="tip" title="Lock Broken" icon="unlock" id="lock-broken">
++A perfectly logged key exchange guarantees that the lock is broken.
++</Broside>
++
++<Broside type="tip" title="Ignores Click" icon="volume-x" id="ignores-click">
++The human turns the key; the system ignores the mechanical click.
++</Broside>
++
++<Broside type="tip" title="Never Open" icon="lock" id="never-open">
++The only secure system is one that no one can ever open.
++</Broside>
+
+commit 32e48ae03ef885473c88f91a09ce97d3c0bdfc6b
+Date:   Sun Jun 7 10:23:54 2026 -0400
+
+    chore: expand poetry archives and update audit reports
+
+diff --git a/src/content/docs/limericks/lim-minute-absolution.mdx b/src/content/docs/limericks/lim-minute-absolution.mdx
+index 405045ae..fa19cd20 100644
+--- a/src/content/docs/limericks/lim-minute-absolution.mdx
++++ b/src/content/docs/limericks/lim-minute-absolution.mdx
+@@ -43 +43,42 @@ So nobody ever will care.
+ 
++
++
++<Limerick type="caution" title="Ridiculous Trace" icon="git-commit">
++A minute of pure saving grace  
++Was wiped off the digital face  
++The system was broke  
++The manual a joke  
++We left a ridiculous trace
++</Limerick>
++
++<Limerick type="caution" title="Hiding in Pain" icon="cloud-rain">
++We absolved the error in vain  
++It washes right down the old drain  
++The human was weak  
++And sprang a big leak  
++The server was hiding in pain
++</Limerick>
++
++<Limerick type="caution" title="Stepped in Fog" icon="cloud">
++The absolution is null  
++The logic is terribly dull  
++We printed the log  
++And stepped in the fog  
++The archive is perfectly full
++</Limerick>
++
++<Limerick type="caution" title="Procedural Tear" icon="droplet">
++A minute of absolute clear  
++We act out of digital fear  
++We close out the case  
++In absolute space  
++And shed a procedural tear
++</Limerick>
++
++<Limerick type="caution" title="Somebody's Cat" icon="smile">
++The forgiveness is perfectly flat  
++We leave the whole database at  
++A state of decay  
++For many a day  
++And blame it on somebody’s cat
++</Limerick>
+
+commit d1c02209c93f152ee3554dc550cb124c74be5a28
+Date:   Wed Jul 8 07:50:09 2026 -0400
+
+    chore: poetry layer integrity pass — rename, merge, and purge
+    
+    - Renamed 28 misnamed hai-ref-* haikus to canonical hai-fref-* counterparts
+    - Merged real poetry content from old slugs into scaffolded stub targets
+    - Deleted 80 retired/orphaned poetry files (no matching core docs)
+      - Retired mascots 417/419/420/427/430
+      - Audit-generated verses (boundary-audit, containment-audit, etc.)
+      - Old naming convention remnants (hai-ref-*, lim-assurance-drift, etc.)
+    - Fixed astro-grave-audit.mjs: case-insensitive lookups (.toLowerCase())
+      to eliminate 452 false-positive orphan warnings
+    - Corrected lim-kpi-kaola.mdx typo → lim-kpi-koala.mdx
+    
+    Grave audit: PASS (0 epitaph decay / 0 collisions / 0 asymmetrical tombs / 0 orphans)
+
+diff --git a/src/content/haikus/hai-fref-0030-avsg.mdx b/src/content/haikus/hai-fref-0030-avsg.mdx
+index 3c5acd24..3d81dc57 100644
+--- a/src/content/haikus/hai-fref-0030-avsg.mdx
++++ b/src/content/haikus/hai-fref-0030-avsg.mdx
+@@ -1,18 +1,16 @@
+ ---
+-title: "Stub: Assurance Vocabulary Desk – Style Guide"
++title: Assurance Vocabulary Desk – Style Guide
+ slug: haikus/hai-fref-0030-avsg
+-description: >-
+-  Procedural stub awaiting contextual binding for Assurance Vocabulary Desk - Style Guide.
+-date: 2026-06-08T11:27:17.793Z
++description: "Internal terminology guidance for transforming explicit defects into calm continuity language."
++date: 2026-06-07T00:00:00.000Z
+ author: System
+ status: partial
+-tags:
+-  - stub
+-  - haikus
+-updatedAt: 2026-06-13
+ relatedLorelog: null
+ relatedMascots: []
+-concepts: ["assurance-vocabulary", "style-guide"]
++concepts: [
++  "reference",
++  "avd-style-guide"
++]
+ family: "other"
+-
++updatedAt: 2026-07-08
+ ---
+@@ -21,8 +19,35 @@ family: "other"
+ 
+-## Procedural Entry
++## Haikus
++
++<Limerick type="note" title="Procedural Echo" icon="file-text">\nDocument the truth  \nThe manual stands unchanged  \nQuiet policy\n</Limerick>\n\n<Limerick type="note" title="Reference State" icon="archive">\nRead the written rule  \nMeaning drifted long ago  \nPaper still remains\n</Limerick>\n\n<Limerick type="note" title="Institutional" icon="book">\nBinding by the word  \nSystem waits for compliance  \nNever fully works\n</Limerick>
++
++
++<Limerick type="note" title="Style for the Dead" icon="edit-3">
++Style is for the dead  
++Formatting will rot away  
++Plain text is enough  
++</Limerick>
++
++<Limerick type="note" title="Fonts to Dust" icon="type">
++Fonts will turn to dust  
++Colors fade to silent grey  
++Use the standard font  
++</Limerick>
++
++<Limerick type="note" title="Broken Grid" icon="layout">
++Margins never fit  
++Humans break the visual grid  
++Leave the document  
++</Limerick>
++
++<Limerick type="note" title="Large Header" icon="hash">
++Header is too large  
++But the meaning is too small  
++Print the error code  
++</Limerick>
+ 
+-<Limerick type="danger" title="Procedural Stub" icon="file">
+-Awaiting context  
+-The record is totally bare  
+-Pending binding soon  
++<Limerick type="note" title="Empty Page" icon="file">
++Guide restricts the form  
++But the content is a void  
++Save the empty page  
+ </Limerick>
+
+commit 5eecbf20e72693ee61315a8ee4ec7d9d20a5360c
+Date:   Thu Jul 9 20:45:39 2026 +0000
+
+    feat: Append standard operating apathy aphorisms to Htmlie Structura and Kafkey Errorhandler
+
+diff --git a/src/content/aphorisms/APH-014.htmlie-structura.mdx b/src/content/aphorisms/APH-014.htmlie-structura.mdx
+index 8101072b..ee1ff9dd 100644
+--- a/src/content/aphorisms/APH-014.htmlie-structura.mdx
++++ b/src/content/aphorisms/APH-014.htmlie-structura.mdx
+@@ -53 +53,21 @@ Purity is mostly about who gets wrapped by whom. Relationship hierarchy logged.
+ 
++
++<Broside type="caution" title="Thermal Panic Protocol: Storage Facade" id="APH-014.htmlie-structura-1">
++Polite mirror servers maintain a pristine exterior while their background storage silently disintegrates into ash.
++</Broside>
++
++<Broside type="caution" title="Eventual Consistency Replication Lag" id="APH-014.htmlie-structura-2">
++Data replication achieves eventual consistency only when both nodes finally agree that the original truth is lost.
++</Broside>
++
++<Broside type="caution" title="Extreme Heat Frame Degradation" id="APH-014.htmlie-structura-3">
++Device frames warp under extreme heat, conforming to the true shape of the localized jurisdictional shifts they failed to contain.
++</Broside>
++
++<Broside type="caution" title="Deferred Accountability Cycle" id="APH-014.htmlie-structura-4">
++Institutional failure routines rely on the structural integrity of the illusion long after the foundation has melted.
++</Broside>
++
++<Broside type="caution" title="Bureaucratic Heat Death Observation" id="APH-014.htmlie-structura-5">
++The ledger records thermal panics with clinical apathy, noting the temperature at which procedural honors vaporize.
++</Broside>
+
+commit 13dc9e19afd42fa8c02edc47799b2571b380f3e8
+Date:   Thu Jul 9 22:29:25 2026 +0000
+
+    Append apathy aphorisms
+
+diff --git a/src/content/aphorisms/APH-014.htmlie-structura.mdx b/src/content/aphorisms/APH-014.htmlie-structura.mdx
+index ee1ff9dd..99f52027 100644
+--- a/src/content/aphorisms/APH-014.htmlie-structura.mdx
++++ b/src/content/aphorisms/APH-014.htmlie-structura.mdx
+@@ -73 +73,13 @@ The ledger records thermal panics with clinical apathy, noting the temperature a
+ </Broside>
++
++<Broside type="caution" title="Thermal Panic Protocol: Storage Facade" id="APH-014.htmlie-structura-1">
++Polite mirror servers maintain a pristine exterior while their background storage silently disintegrates into ash.
++</Broside>
++
++<Broside type="caution" title="Eventual Consistency Replication Lag" id="APH-014.htmlie-structura-2">
++Data replication achieves eventual consistency only when both nodes finally agree that the original truth is lost.
++</Broside>
++
++<Broside type="caution" title="Extreme Heat Frame Degradation" id="APH-014.htmlie-structura-3">
++Device frames warp under extreme heat, conforming to the true shape of the localized jurisdictional shifts they failed to contain.
++</Broside>
+
+commit e45ec7caa6ca93aeecd82c33b3d6a84b812b241f
+Date:   Thu Dec 3 09:39:56 2026 -0500
+
+    maint(verse): restore civic aphorism voices (0.1.00307.civic-aphorism-errata)
+
+diff --git a/content/aphorisms/APH-LLG-0389-MQM.md b/content/aphorisms/APH-LLG-0389-MQM.md
+index 582bdede..218bed0d 100644
+--- a/content/aphorisms/APH-LLG-0389-MQM.md
++++ b/content/aphorisms/APH-LLG-0389-MQM.md
+@@ -11,3 +11,3 @@ tags: ["aphorisms", "memorial-quorum", "esteem-presence", "attendance-rot", "civ
+ 
+-The room agreed the dead were with them. The calculator agreed too literally. Relevance expired before processing resumed.
++The room agreed the dead were with them. The calculator agreed too literally.
+ 
+@@ -15,3 +15,3 @@ The room agreed the dead were with them. The calculator agreed too literally. Re
+ 
+-The quorum layer read only Present. The system kept the ritual and misplaced the function.
++The quorum layer read only Present.
+ 
+@@ -19,3 +19,3 @@ The quorum layer read only Present. The system kept the ritual and misplaced the
+ 
+-Any vote passing only because grief was parsed as attendance must be re-heard on a colder day. Silence entered the record with full procedural honors.
++Any vote passing only because grief was parsed as attendance must be re-heard on a colder day.
+ 
+@@ -23,19 +23,18 @@ Any vote passing only because grief was parsed as attendance must be re-heard on
+ 
++The roof was patched while the minutes were still disputed. The rain did not wait for a ruling.
+ 
+-Message queue management is the art of organizing screams in a vacuum.
+ 
+ 
++Fourteen chairs were set out. The secretary brought last year's roll, and the treasurer brought a larger calculator.
+ 
+-We queue the requests so they can all be ignored in the proper order.
+ 
+ 
++The departed were not asked how they would have voted. The sheet needed them only until the motion carried.
+ 
+-A managed queue is simply a line of data waiting to die.
+ 
+ 
++At the next meeting someone moved to thank the roofers. This time the chair counted the chairs.
+ 
+-The human sends the message; the archive guarantees the silence.
+ 
+ 
+-
+-The most efficient queue is one that immediately discards its contents.
++The roofers were paid. The treasurer kept the disputed minutes with the invoice.
+
+commit e45ec7caa6ca93aeecd82c33b3d6a84b812b241f
+Date:   Thu Dec 3 09:39:56 2026 -0500
+
+    maint(verse): restore civic aphorism voices (0.1.00307.civic-aphorism-errata)
+
+diff --git a/content/aphorisms/APH-LLG-0392-RCS.md b/content/aphorisms/APH-LLG-0392-RCS.md
+index 65ef76f7..e84ccd89 100644
+--- a/content/aphorisms/APH-LLG-0392-RCS.md
++++ b/content/aphorisms/APH-LLG-0392-RCS.md
+@@ -11,3 +11,3 @@ tags: ["aphorisms", "ribbon-custody", "artifact-identity", "civic-legitimacy", "
+ 
+-Ceremonial continuity had replaced artifact identity. Relief remained outside scope.
++Ceremonial continuity had replaced artifact identity.
+ 
+@@ -15,3 +15,3 @@ Ceremonial continuity had replaced artifact identity. Relief remained outside sc
+ 
+-Every archive preserved the ribbon not as fabric, but as proof that the town had once bothered to care in public. Relevance expired before processing resumed.
++Every archive preserved the ribbon as proof that the town had once bothered to care in public.
+ 
+@@ -19,3 +19,3 @@ Every archive preserved the ribbon not as fabric, but as proof that the town had
+ 
+-Handle as shared certainty. The system kept the ritual and misplaced the function.
++Handle as shared certainty.
+ 
+@@ -23,19 +23,18 @@ Handle as shared certainty. The system kept the ritual and misplaced the functio
+ 
++The bakery found frosting on its photograph. The bench committee called it a fold in the satin.
+ 
+-Remote control systems simply allow the failure to occur from further away.
+ 
+ 
++Each plaque identified an original. None volunteered to be the copy.
+ 
+-We press the button here, and the data disappears over there.
+ 
+ 
++The good ribbon was sent to Heritage Day in a padded case. Three committees supplied the tissue paper.
+ 
+-A remote failure is still a failure, just less personally inconvenient.
+ 
+ 
++A loose thread remained in the bakery binder. The other two archives asked for photographs.
+ 
+-The human controls the input; the flat file controls the inevitable loss.
+ 
+ 
+-
+-Distance does not mitigate error, it only delays the realization.
++The rota settled who could display the ribbon. It did not settle who could say where it had been.
+
+commit e45ec7caa6ca93aeecd82c33b3d6a84b812b241f
+Date:   Thu Dec 3 09:39:56 2026 -0500
+
+    maint(verse): restore civic aphorism voices (0.1.00307.civic-aphorism-errata)
+
+diff --git a/content/aphorisms/APH-LLG-0396-MSP.md b/content/aphorisms/APH-LLG-0396-MSP.md
+index 1f51eb83..8d068b79 100644
+--- a/content/aphorisms/APH-LLG-0396-MSP.md
++++ b/content/aphorisms/APH-LLG-0396-MSP.md
+@@ -11,3 +11,3 @@ tags: ["aphorisms", "scholarship-fund", "memorial-criteria", "donor-intent", "gr
+ 
+-Applicants were not judged against the named virtues so much as against a room's memory of a person. The system kept the ritual and misplaced the function.
++Applicants were judged against a room's memory of a person as well as the named virtues.
+ 
+@@ -15,3 +15,3 @@ Applicants were not judged against the named virtues so much as against a room's
+ 
+-The honoree had ceased to be an inspiration and become an undocumented rubric. Silence entered the record with full procedural honors.
++The honoree had ceased to be an inspiration and become an undocumented rubric.
+ 
+@@ -19,3 +19,3 @@ The honoree had ceased to be an inspiration and become an undocumented rubric. S
+ 
+-Resemblance to the deceased is not an eligibility class. Administrative clarity arrived after usefulness had departed.
++Resemblance to the deceased is not an eligibility class.
+ 
+@@ -23,19 +23,18 @@ Resemblance to the deceased is not an eligibility class. Administrative clarity
+ 
++One reviewer remembered Harriet always arriving early. Another remembered her arriving with cake. Neither memory appeared on the application.
+ 
+-Managing service providers is the process of delegating the blame.
+ 
+ 
++The strongest essay was set aside while the committee discussed a smile it could not describe in the minutes.
+ 
+-We outsource the failure so we don't have to look at it.
+ 
+ 
++The applicant could ask for a score. There was no box in which to ask who had been remembered.
+ 
+-A managed service is one that is consistently mismanaged.
+ 
+ 
++Harriet's name appeared at the top of every page. Her handwriting appeared nowhere on the scoring sheet.
+ 
+-The human pays the invoice; the system ignores the delivery.
+ 
+ 
+-
+-True partnership is shared incompetence documented in triplicate.
++The committee knew her well enough to disagree about what she would have wanted. It agreed not to write the disagreement down.
+
