@@ -9,4 +9,4 @@ tags: ["limericks"]
 
 Collected verse from the Filed world: limericks.
 
-Count: 581 records.
+Count: 584 records.
