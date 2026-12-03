@@ -9,15 +9,15 @@ tags: ["aphorisms", "chamber-luncheon", "implied-approval", "scholarship-breakfa
 # Chamber Meal Assent Aphorisms
 
 
-Reception is not disposition. Relief remained outside scope.
+Reception is not disposition.
 
 
 
-Any scholarship amount announced before the *second syrup spill* should be marked aspirational. Relevance expired before processing resumed.
+Any scholarship amount announced before the *second syrup spill* should be marked aspirational.
 
 
 
-Any phrase beginning 'it was understood at lunch' should trigger immediate interest from someone not seated at the lunch. The system kept the ritual and misplaced the function.
+Any phrase beginning 'it was understood at lunch' should trigger immediate interest from someone not seated at the lunch.
 
 
 

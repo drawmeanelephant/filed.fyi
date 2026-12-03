@@ -32,15 +32,15 @@ C.U.N.T.I.E.R. has proposed reintroducing shadow forms as a paid “experimental
 
 ### Form Shadow Copy
 
-Unapproved forms demonstrated unacceptable levels of usability. The form remained intact. The situation did not.
+Unapproved forms demonstrated unacceptable levels of usability.
 
 
 
-Decommissioned not for defects, but for having insufficient paperwork. Meaning adjusted around the winning selector.
+Decommissioned not for defects, but for having insufficient paperwork.
 
 
 
-Filers continued requesting the retired drafts by unofficial nickname. Relief remained outside scope.
+Filers continued requesting the retired drafts by unofficial nickname.
 
 
 

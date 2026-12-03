@@ -118,7 +118,7 @@ Future auditors are advised:
 
 ### Dual-Certification Protocol
 
-Green bars can hide red feelings. Nothing was resolved. The record now looks official.
+Green bars can hide red feelings.
 
 
 

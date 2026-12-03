@@ -81,11 +81,11 @@ Lorelog therefore records this as contested and unresolvable: not because the do
 
 ### Regulated Study Continuity Triad
 
-Privileges traceability over truth — a bureaucratic tautology that reads well in reports and poorly in replication. Silence entered the record with full procedural honors.
+Privileges traceability over truth — a bureaucratic tautology that reads well in reports and poorly in replication.
 
 
 
-Compliance without provenance is a brittle peace. Administrative clarity arrived after usefulness had departed.
+Compliance without provenance is a brittle peace.
 
 
 

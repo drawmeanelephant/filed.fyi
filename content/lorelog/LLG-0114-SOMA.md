@@ -25,15 +25,15 @@ See [[lorelog/LLG-0115-TNS|LLG-0115-TNS]] for the Tone Normalization Sweep that 
 
 ### SOMA Over-Feeling Intake
 
-Newly observed emotional states remain unnamed, but are still considered policy-relevant for dashboard shading. Relevance expired before processing resumed.
+Newly observed emotional states remain unnamed, but are still considered policy-relevant for dashboard shading.
 
 
 
-Feelings should not be allowed to outnumber available policy responses. The system kept the ritual and misplaced the function.
+Feelings should not be allowed to outnumber available policy responses.
 
 
 
-The mapping engine auto-allocated provisional codes that had no corresponding label or guidance. Silence entered the record with full procedural honors.
+The mapping engine auto-allocated provisional codes that had no corresponding label or guidance.
 
 
 

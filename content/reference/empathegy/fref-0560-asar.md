@@ -276,7 +276,7 @@ Empathegy preserves the decoration and the uncertainty together, where possible.
 
 ### Assurance Artifacts {#assurance-artifacts-2}
 
-Assurance Artifacts are incomplete in the direction of comfort. The form remained intact. The situation did not.
+Assurance Artifacts are incomplete in the direction of comfort.
 
 
 
@@ -284,7 +284,7 @@ Attaches to a burden-bearing or ambiguity-bearing condition. Meaning adjusted ar
 
 
 
-Assurance Artifacts are how an institution decorates uncertainty until the decoration starts issuing orders. Relief remained outside scope.
+Assurance Artifacts are how an institution decorates uncertainty until the decoration starts issuing orders.
 
 
 

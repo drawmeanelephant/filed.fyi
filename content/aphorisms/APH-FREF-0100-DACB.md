@@ -9,11 +9,11 @@ tags: ["aphorisms", "dashboard-optics", "success-bands", "indicator-drift", "thr
 # Band Management Aphorisms
 
 
-No surprises from green: stakeholders should not be startled by the narrative. Meaning adjusted around the winning selector.
+No surprises from green: stakeholders should not be startled by the narrative.
 
 
 
-Band drift is cheaper than rework: simpler to adjust *thresholds* than to adjust behavior. Relief remained outside scope.
+Band drift is cheaper than rework: simpler to adjust *thresholds* than to adjust behavior.
 
 
 

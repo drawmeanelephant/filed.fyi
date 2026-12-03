@@ -21,15 +21,15 @@ Records in non-interpretive archival state are not eligible for restoration thro
 
 ### Orphan Retention Thresholds
 
-Unattended files qualify as efficient archival inventory rather than unresolved residue. Relevance expired before processing resumed.
+Unattended files qualify as efficient archival inventory rather than unresolved residue.
 
 
 
-Files without active ownership impose fewer interpersonal burdens than files requiring stewardship. The system kept the ritual and misplaced the function.
+Files without active ownership impose fewer interpersonal burdens than files requiring stewardship.
 
 
 
-Not data loss; completion of visibility lifecycle. Silence entered the record with full procedural honors.
+Not data loss; completion of visibility lifecycle.
 
 
 

@@ -9,15 +9,15 @@ tags: ["aphorisms", "small-grants", "luncheon-minutes", "applause-ledger", "civi
 # Small Grant Luncheon Aphorisms
 
 
-Several line items appear to have crossed from optimism into obligation by passing through a crowded room at noon. Relief remained outside scope.
+Several line items appear to have crossed from optimism into obligation by passing through a crowded room at noon.
 
 
 
-Money that became difficult to oppose once gratitude had been performed publicly. Relevance expired before processing resumed.
+Money that became difficult to oppose once gratitude had been performed publicly.
 
 
 
-Administrative embarrassment too evenly distributed to assign with confidence. The system kept the ritual and misplaced the function.
+Administrative embarrassment too evenly distributed to assign with confidence.
 
 
 

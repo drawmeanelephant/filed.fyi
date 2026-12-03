@@ -288,63 +288,63 @@ Empathegy counts the missing complaint as an event in itself.
 ## Complaint Suppression {#complaint-suppression-2}
 
 
-Complaint Suppression is the production of silence under pressure. Nothing was resolved. The record now looks official.
+Complaint Suppression is the production of silence under pressure.
 
 
 
-Empathegy distinguishes between low complaint rates and low complaint viability. The form remained intact. The situation did not.
+Empathegy distinguishes between low complaint rates and low complaint viability.
 
 
 
-A complaint disappears when it becomes more expensive than its expected return. Meaning adjusted around the winning selector.
+A complaint disappears when it becomes more expensive than its expected return.
 
 
 
-A falling complaint count may indicate adaptation, not calm. Relief remained outside scope.
+A falling complaint count may indicate adaptation, not calm.
 
 
 
-The system responds more favorably to flattened language than to direct strain. Relevance expired before processing resumed.
+The system responds more favorably to flattened language than to direct strain.
 
 
 
-Prior complaints that produced acknowledgment without relief guarantee future silence. The system kept the ritual and misplaced the function.
+Prior complaints that produced acknowledgment without relief guarantee future silence.
 
 
 
-Complaint energy is often redirected into symbolic channels that absorb expression without altering conditions. Silence entered the record with full procedural honors.
+Complaint energy is often redirected into symbolic channels that absorb expression without altering conditions.
 
 
 
-People reduce visible complaint behavior because they know silence is being measured. Administrative clarity arrived after usefulness had departed.
+People reduce visible complaint behavior because they know silence is being measured.
 
 
 
-Grievances are archived more reliably than acted upon. Nothing was resolved. The record now looks official.
+Grievances are archived more reliably than acted upon.
 
 
 
-Suppression is present when silence is produced under constrained expressibility rather than ease. The form remained intact. The situation did not.
+Suppression is present when silence is produced under constrained expressibility rather than ease.
 
 
 
-People can often explain how to ask more safely, but not how to get more help. Meaning adjusted around the winning selector.
+People can often explain how to ask more safely, but not how to get more help.
 
 
 
-Suppressed complaint volume is routinely archived as historical resilience. Relief remained outside scope.
+Suppressed complaint volume is routinely archived as historical resilience.
 
 
 
-Self-silencing gets praised as professionalism or stamina. Relevance expired before processing resumed.
+Self-silencing gets praised as professionalism or stamina.
 
 
 
-What is not filed becomes non-actionable by design. The system kept the ritual and misplaced the function.
+What is not filed becomes non-actionable by design.
 
 
 
-As complaint falls, systems become even more confident that little is wrong. Silence entered the record with full procedural honors.
+As complaint falls, systems become even more confident that little is wrong.
 
 ## Related Haikus
 

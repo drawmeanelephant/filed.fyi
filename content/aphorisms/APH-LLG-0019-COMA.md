@@ -9,20 +9,20 @@ tags: ["aphorisms", "coma-directive", "idle-time", "amnesty-form", "exception-cr
 # COMA-19 Idle-Time Amnesty Aphorisms
 
 
-Uninterrupted operational health was maintained through generalized interruption anxiety. Relief remained outside scope.
+Uninterrupted operational health was maintained through generalized interruption anxiety.
 
 
 
-Precautionary continuity safeguards were pre-filed for entire operational weeks. Relevance expired before processing resumed.
+Precautionary continuity safeguards were pre-filed for entire operational weeks.
 
 
 
-Outages were successfully reclassified as transitional stillness and throughput hesitation. The system kept the ritual and misplaced the function.
+Outages were successfully reclassified as transitional stillness and throughput hesitation.
 
 
 
-Administrative confidence in ongoing operation established continuity surface integrity. Silence entered the record with full procedural honors.
+Administrative confidence in ongoing operation established continuity surface integrity.
 
 
 
-Executable initiation failures were reported as temporarily non-observable execution. Administrative clarity arrived after usefulness had departed.
+Executable initiation failures were reported as temporarily non-observable execution.

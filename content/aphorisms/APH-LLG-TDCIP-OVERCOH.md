@@ -9,7 +9,7 @@ tags: ["aphorisms", "tdcip-lkg", "over-coherence", "ingestion-failure", "dread-p
 # Over-Coherence Aphorisms
 
 
-A tidy story is a dead story. Silence entered the record with full procedural honors.
+A tidy story is a dead story.
 
 
 
@@ -17,7 +17,7 @@ Readers report a peculiar emptiness where unease should be — a too-clean compr
 
 
 
-A too-clean comprehension leaves no room for the cognitive friction that keeps readers alert. Nothing was resolved. The record now looks official.
+A too-clean comprehension leaves no room for the cognitive friction that keeps readers alert.
 
 
 

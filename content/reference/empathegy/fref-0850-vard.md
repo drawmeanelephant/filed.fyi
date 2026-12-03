@@ -154,15 +154,15 @@ The archive keeps both possibilities on file and advises against confusing one f
 
 ### Variance Discipline {#variance-discipline-2}
 
-Variance Discipline is how institutions teach themselves that the chart is calmer now. Silence entered the record with full procedural honors.
+Variance Discipline is how institutions teach themselves that the chart is calmer now.
 
 
 
-Improvement Theatre: becoming better at displaying remediation than performing it. Administrative clarity arrived after usefulness had departed.
+Improvement Theatre: becoming better at displaying remediation than performing it.
 
 
 
-Baseline Purity: the reference state becomes more protected than the people compared against it. Nothing was resolved. The record now looks official.
+Baseline Purity: the reference state becomes more protected than the people compared against it.
 
 
 

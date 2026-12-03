@@ -9,7 +9,7 @@ tags: ["aphorisms", "limericks", "assurance-language", "audit-rot", "optics"]
 # Assurance Drift Aphorisms
 
 
-Once the phrasing was neat, there was nothing to treat. Words had become the repair, is all. Relevance expired before processing resumed.
+Once the phrasing was neat, there was nothing to treat. Words had become the repair, is all.
 
 
 
@@ -17,7 +17,7 @@ A finding once shouted, defect. The system kept the ritual and misplaced the fun
 
 
 
-Curated absence can glow as a sign of intentional grace. Silence entered the record with full procedural honors.
+Curated absence can glow as a sign of intentional grace.
 
 
 

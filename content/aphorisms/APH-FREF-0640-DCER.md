@@ -9,15 +9,15 @@ tags: ["aphorisms", "dual-certification", "contradiction-retention", "co-valid",
 # Dual Certification Aphorisms
 
 
-Dual certification is not a reconciliation method. It is a *contradiction retention method*. Nothing was resolved. The record now looks official.
+Dual certification is not a reconciliation method. It is a *contradiction retention method*.
 
 
 
-Co-valid classifications retained; no single reading is authoritative across all layers. The form remained intact. The situation did not.
+Co-valid classifications retained; no single reading is authoritative across all layers.
 
 
 
-Institutional disagreement does not invalidate institutional output. Meaning adjusted around the winning selector.
+Institutional disagreement does not invalidate institutional output.
 
 
 

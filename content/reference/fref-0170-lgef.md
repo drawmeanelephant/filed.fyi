@@ -82,15 +82,15 @@ The filing cart started to move.
 
 ### Governed Entropy Framework
 
-The lorelog is a self-indexing bureaucratic decay field, not a correctness-oriented database. The system kept the ritual and misplaced the function.
+The lorelog is a self-indexing bureaucratic decay field, not a correctness-oriented database.
 
 
 
-Sparsity is often just delayed completeness. Silence entered the record with full procedural honors.
+Sparsity is often just delayed completeness.
 
 
 
-Repair only happens when someone has already decided the system is worth believing again. Administrative clarity arrived after usefulness had departed.
+Repair only happens when someone has already decided the system is worth believing again.
 
 
 

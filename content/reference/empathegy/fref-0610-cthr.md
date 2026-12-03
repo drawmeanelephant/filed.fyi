@@ -114,27 +114,27 @@ It is to **prevent the archive from forgetting that reliance was there**.
 ## Continuity Theatre {#continuity-theatre-2}
 
 
-Surface coherence remains a primary success condition. Nothing was resolved. The record now looks official.
+Surface coherence remains a primary success condition.
 
 
 
-Appearance is the only metric the dashboard can reliably harvest. The form remained intact. The situation did not.
+Appearance is the only metric the dashboard can reliably harvest.
 
 
 
-A green band is an operational fact, regardless of the underlying cost. Meaning adjusted around the winning selector.
+A green band is an operational fact, regardless of the underlying cost.
 
 
 
-Representationally stable is operationally sufficient. Relief remained outside scope.
+Representationally stable is operationally sufficient.
 
 
 
-Continuity is achieved when the report no longer requires explanation. Relevance expired before processing resumed.
+Continuity is achieved when the report no longer requires explanation.
 
 
 
-The theatre of care prevents the reality of rupture. The system kept the ritual and misplaced the function.
+The theatre of care prevents the reality of rupture.
 
 
 
@@ -142,15 +142,15 @@ Trend coherence improving while reported content worsens. Silence entered the re
 
 
 
-Smooth emotional curves are the highest form of institutional maturity. Administrative clarity arrived after usefulness had departed.
+Smooth emotional curves are the highest form of institutional maturity.
 
 
 
-A calm dashboard is the organization's most valuable asset. Nothing was resolved. The record now looks official.
+A calm dashboard is the organization's most valuable asset.
 
 
 
-The system rewards the performance of health over the conditions of health. The form remained intact. The situation did not.
+The system rewards the performance of health over the conditions of health.
 
 
 
@@ -162,35 +162,35 @@ The representation gap has become necessary for leadership confidence, operation
 
 
 
-Silence is the most efficient form of stability maintenance. Relevance expired before processing resumed.
+Silence is the most efficient form of stability maintenance.
 
 
 
-Gratitude signals are the grease of representational continuity. The system kept the ritual and misplaced the function.
+Gratitude signals are the grease of representational continuity.
 
 
 
-The archive prefers a beautiful lie to a messy truth. Silence entered the record with full procedural honors.
+The archive prefers a beautiful lie to a messy truth.
 
 
 
-Continuity theatre is the prerequisite for leadership confidence. Administrative clarity arrived after usefulness had departed.
+Continuity theatre is the prerequisite for leadership confidence.
 
 
 
-Metrics are the stage on which the institution proves its goodness. Nothing was resolved. The record now looks official.
+Metrics are the stage on which the institution proves its goodness.
 
 
 
-A well-rendered interval is a governed interval. The form remained intact. The situation did not.
+A well-rendered interval is a governed interval.
 
 
 
-Divergence between the room and the report is a training opportunity. Meaning adjusted around the winning selector.
+Divergence between the room and the report is a training opportunity.
 
 
 
-Stability is the goal; relief is an optional byproduct. Relief remained outside scope.
+Stability is the goal; relief is an optional byproduct.
 
 ## Related Haikus
 

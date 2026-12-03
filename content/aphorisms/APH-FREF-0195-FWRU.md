@@ -9,15 +9,15 @@ tags: ["aphorisms", "emergency-change", "freeze-window", "recognizable-urgency",
 # Freeze Windows Aphorisms
 
 
-Emergency status should not be denied solely because the requesting team remained composed. Silence entered the record with full procedural honors.
+Emergency status should not be denied solely because the requesting team remained composed.
 
 
 
-Board confidence historically increases when operational distress is *externally legible*. Administrative clarity arrived after usefulness had departed.
+Board confidence historically increases when operational distress is *externally legible*.
 
 
 
-Freeze windows are scheduling conditions, not proof of heightened sanctity. Nothing was resolved. The record now looks official.
+Freeze windows are scheduling conditions, not proof of heightened sanctity.
 
 
 

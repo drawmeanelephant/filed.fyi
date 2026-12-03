@@ -9,15 +9,15 @@ tags: ["aphorisms", "banner-doctrine", "heritage-authority", "decorative-governa
 # Banner Doctrine Aphorisms
 
 
-The banner was displayed as heritage only... By adjournment, the phrase had already begun issuing instructions. Administrative clarity arrived after usefulness had departed.
+The banner was displayed as heritage only... By adjournment, the phrase had already begun issuing instructions.
 
 
 
-Decorative language acquires operational force through repeated ceremonial exposure. Nothing was resolved. The record now looks official.
+Decorative language acquires operational force through repeated ceremonial exposure.
 
 
 
-Heritage-active, authority disputed, influence undeniable. The form remained intact. The situation did not.
+Heritage-active, authority disputed, influence undeniable.
 
 
 

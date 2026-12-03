@@ -9,15 +9,15 @@ tags: ["aphorisms", "audit-optics", "classification-rot", "semantic-laundering",
 # Assurance Vocabulary Realignment Aphorisms
 
 
-The presence of well-phrased reassurance constituted sufficient evidence of improving conditions. Relief remained outside scope.
+The presence of well-phrased reassurance constituted sufficient evidence of improving conditions.
 
 
 
-Procedural weakness remains fully indexed but no longer arrives under any name eligible for corrective action. Relevance expired before processing resumed.
+Procedural weakness remains fully indexed but no longer arrives under any name eligible for corrective action.
 
 
 
-Dashboards of orchestrated calm. The system kept the ritual and misplaced the function.
+Dashboards of orchestrated calm.
 
 
 

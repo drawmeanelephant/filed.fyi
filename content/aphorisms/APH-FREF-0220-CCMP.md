@@ -9,11 +9,11 @@ tags: ["aphorisms", "civic-benevolence", "memorial-presence", "quorum", "chapter
 # Chapter Courtesy Aphorisms
 
 
-Membership should not be reduced too quickly to *bodies currently in the room*. Relevance expired before processing resumed.
+Membership should not be reduced too quickly to *bodies currently in the room*.
 
 
 
-Memorial standing may inform quorum descriptively but should not be used to pass new business unless no one insists on the distinction. The system kept the ritual and misplaced the function.
+Memorial standing may inform quorum descriptively but should not be used to pass new business unless no one insists on the distinction.
 
 
 

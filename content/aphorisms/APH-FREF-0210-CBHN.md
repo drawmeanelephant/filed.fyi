@@ -9,24 +9,24 @@ tags: ["aphorisms", "civic-benevolence", "memorial-quorum", "auxiliary-labor", "
 # Civic Benevolence Handling Aphorisms
 
 
-Memorial presence was treated as descriptive before it was numerically binding. Nothing was resolved. The record now looks official.
+Memorial presence was treated as descriptive before it was numerically binding.
 
 
 
-Auxiliary labor survived in *attribution* after it had functionally ceased. The form remained intact. The situation did not.
+Auxiliary labor survived in *attribution* after it had functionally ceased.
 
 
 
-Public gratitude was decoupled from fiscal authority to prevent luncheon optimism. Meaning adjusted around the winning selector.
+Public gratitude was decoupled from fiscal authority to prevent luncheon optimism.
 
 
 
-Ceremonial objects with multiple origin claims were logged via shared custody language. Relief remained outside scope.
+Ceremonial objects with multiple origin claims were logged via shared custody language.
 
 
 
-Restricted vocabulary was utilized to suppress traditions that shield against inquiry. Relevance expired before processing resumed.
+Restricted vocabulary was utilized to suppress traditions that shield against inquiry.
 
 
 
-Memory preservation was successfully *laundered* as institutional ambiguity. The system kept the ritual and misplaced the function.
+Memory preservation was successfully *laundered* as institutional ambiguity.

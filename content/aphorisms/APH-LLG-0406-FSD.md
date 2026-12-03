@@ -9,7 +9,7 @@ tags: ["aphorisms", "feelingseeder", "decommission-plan", "synthetic-feelings", 
 # FeelingSeeder Decommission Aphorisms
 
 
-The easiest way to retire a generator is to start treating its outputs like folklore. The form remained intact. The situation did not.
+The easiest way to retire a generator is to start treating its outputs like folklore.
 
 
 

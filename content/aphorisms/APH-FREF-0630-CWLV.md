@@ -10,27 +10,27 @@ tags: ["aphorisms"]
 
 
 
-Courtesy provides the atmosphere for material non-response. The system kept the ritual and misplaced the function.
+Courtesy provides the atmosphere for material non-response.
 
 
 
-Dignity is an affordable substitute for *redistribution*. Silence entered the record with full procedural honors.
+Dignity is an affordable substitute for *redistribution*.
 
 
 
-Being heard does not imply being helped. Administrative clarity arrived after usefulness had departed.
+Being heard does not imply being helped.
 
 
 
-Soft language lowers the cost of *hard refusal*. Nothing was resolved. The record now looks official.
+Soft language lowers the cost of *hard refusal*.
 
 
 
-Kind wording makes a denial structurally invisible. The form remained intact. The situation did not.
+Kind wording makes a denial structurally invisible.
 
 
 
-Acknowledgment is a social act, not a material commitment. Meaning adjusted around the winning selector.
+Acknowledgment is a social act, not a material commitment.
 
 
 
@@ -38,31 +38,31 @@ As a result, they become proficient at. Relief remained outside scope.
 
 
 
-Politeness prevents the archive from appearing openly annihilating. Relevance expired before processing resumed.
+Politeness prevents the archive from appearing openly annihilating.
 
 
 
-Sincerity of tone does not create authority of action. The system kept the ritual and misplaced the function.
+Sincerity of tone does not create authority of action.
 
 
 
-The institution has more permission to sound caring than to be interruptive. Silence entered the record with full procedural honors.
+The institution has more permission to sound caring than to be interruptive.
 
 
 
-Courtesy is the lubricant of sustained load conditions. Administrative clarity arrived after usefulness had departed.
+Courtesy is the lubricant of sustained load conditions.
 
 
 
-Validating pain is cheaper than *reducing it*. Nothing was resolved. The record now looks official.
+Validating pain is cheaper than *reducing it*.
 
 
 
-A grateful subject is a *governed subject*. The form remained intact. The situation did not.
+A grateful subject is a *governed subject*.
 
 
 
-Tone stabilization is the first line of defense against escalation. Meaning adjusted around the winning selector.
+Tone stabilization is the first line of defense against escalation.
 
 
 
@@ -70,20 +70,20 @@ Rest need validated, downtime denied. Relief remained outside scope.
 
 
 
-Dignity is maintained through the script, not the schedule. Relevance expired before processing resumed.
+Dignity is maintained through the script, not the schedule.
 
 
 
-Material support is a luxury; professional courtesy is a requirement. The system kept the ritual and misplaced the function.
+Material support is a luxury; professional courtesy is a requirement.
 
 
 
-A well-managed refusal is a continuity success. Silence entered the record with full procedural honors.
+A well-managed refusal is a continuity success.
 
 
 
-Kindness is a style layer, not a leverage tool. Administrative clarity arrived after usefulness had departed.
+Kindness is a style layer, not a leverage tool.
 
 
 
-The archive preserves the politeness to protect its future legitimacy. Nothing was resolved. The record now looks official.
+The archive preserves the politeness to protect its future legitimacy.

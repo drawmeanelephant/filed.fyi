@@ -438,7 +438,7 @@ Do NOT optimize for clarity. Optimize for persistence, mutation, and interpretiv
 
 
 
-All systems will eventually contradict themselves. File accordingly. Relevance expired before processing resumed.
+All systems will eventually contradict themselves. File accordingly.
 
 
 

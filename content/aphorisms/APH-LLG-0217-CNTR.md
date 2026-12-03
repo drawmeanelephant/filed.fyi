@@ -9,15 +9,15 @@ tags: ["aphorisms", "c-u-n-t-i-e-r", "optimization-failure", "metrics-theatre", 
 # Metric Inflation Aphorisms
 
 
-Average forms per completed action reinterpreted as forms per form. Silence entered the record with full procedural honors.
+Average forms per completed action reinterpreted as forms per form.
 
 
 
-Optimization fatigue: improving the process by making it impossible to perform. Administrative clarity arrived after usefulness had departed.
+Optimization fatigue: improving the process by making it impossible to perform.
 
 
 
-Restoring all charts to their prior comforting flatness without altering the actual number of forms involved. Nothing was resolved. The record now looks official.
+Restoring all charts to their prior comforting flatness without altering the actual number of forms involved.
 
 
 

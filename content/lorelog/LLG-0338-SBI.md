@@ -76,7 +76,7 @@ Visibility of silence does not imply evaluable state.
 
 ### Silence Burden Index
 
-A metric intended to quantify strain was immediately adopted as a performance target. Meaning adjusted around the winning selector.
+A metric intended to quantify strain was immediately adopted as a performance target.
 
 
 
@@ -84,7 +84,7 @@ Following several incidents in which quiet intervals were certified as both stab
 
 
 
-Quiet is not peace; it is a higher-resolution load. Relevance expired before processing resumed.
+Quiet is not peace; it is a higher-resolution load.
 
 
 

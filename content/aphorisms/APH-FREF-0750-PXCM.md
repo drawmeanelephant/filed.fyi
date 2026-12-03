@@ -9,15 +9,15 @@ tags: ["aphorisms", "proxy-compassion", "interface-warmth", "leverage", "tendern
 # Proxy Compassion Aphorisms
 
 
-Proxy Compassion is what an institution learns when it can afford *tenderness* faster than *redistribution*. Relevance expired before processing resumed.
+Proxy Compassion is what an institution learns when it can afford *tenderness* faster than *redistribution*.
 
 
 
-The institution often becomes more skilled at sounding kind than at reallocating constraint. The system kept the ritual and misplaced the function.
+The institution often becomes more skilled at sounding kind than at reallocating constraint.
 
 
 
-Decisive question: not whether the warmth was real, but whether the warmth had *leverage*. Silence entered the record with full procedural honors.
+Decisive question: not whether the warmth was real, but whether the warmth had *leverage*.
 
 
 

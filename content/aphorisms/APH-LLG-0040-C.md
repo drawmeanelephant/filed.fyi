@@ -9,11 +9,11 @@ tags: ["aphorisms", "consent-forms", "dependency-cycle", "interoffice-deadlock",
 # Form 40-C Consent Cascade Aphorisms
 
 
-Work may proceed informally, provided nobody admits that it has started. Meaning adjusted around the winning selector.
+Work may proceed informally, provided nobody admits that it has started.
 
 
 
-No one could be forced into collaboration without pre-agreeing to pre-agree. Relief remained outside scope.
+No one could be forced into collaboration without pre-agreeing to pre-agree.
 
 
 

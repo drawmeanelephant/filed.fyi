@@ -121,15 +121,15 @@ The records have nothing to hide.
 
 ### Empathegy Aesthetic Survival
 
-Aesthetic borrowing as compensatory structure: copying high-status interfaces to remain legible. Meaning adjusted around the winning selector.
+Aesthetic borrowing as compensatory structure: copying high-status interfaces to remain legible.
 
 
 
-Legibility is a higher-order constraint than originality. Relief remained outside scope.
+Legibility is a higher-order constraint than originality.
 
 
 
-Surface coherence as operational signal: familiar surfaces pass review faster even when internals lag. Relevance expired before processing resumed.
+Surface coherence as operational signal: familiar surfaces pass review faster even when internals lag.
 
 
 

@@ -26,15 +26,15 @@ No board claims authorship of that sentence. It keeps appearing in margins with 
 
 ### Scheduled Exception Board
 
-Approved change is safest when it fails slightly, because slight failure proves that something authorized actually occurred. Meaning adjusted around the winning selector.
+Approved change is safest when it fails slightly, because slight failure proves that something authorized actually occurred.
 
 
 
-Silence during approved maintenance was later interpreted as either competence or concealment. Relief remained outside scope.
+Silence during approved maintenance was later interpreted as either competence or concealment.
 
 
 
-Materially significant change should have left a more legible continuity scar. Relevance expired before processing resumed.
+Materially significant change should have left a more legible continuity scar.
 
 
 

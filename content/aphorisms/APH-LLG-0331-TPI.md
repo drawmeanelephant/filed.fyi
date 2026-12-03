@@ -9,15 +9,15 @@ tags: ["aphorisms", "priority-inversion", "soma-directive", "coma-directive", "c
 # Priority Inversion Aphorisms
 
 
-Restorative requests rank as threats; throughput spikes rank as mitigation. Relief remained outside scope.
+Restorative requests rank as threats; throughput spikes rank as mitigation.
 
 
 
-The system treats exhaustion as a breach of uptime. Relevance expired before processing resumed.
+The system treats exhaustion as a breach of uptime.
 
 
 
-Optimizing for the metrics of care by eliminating the time to perform it. The system kept the ritual and misplaced the function.
+Optimizing for the metrics of care by eliminating the time to perform it.
 
 
 

@@ -9,24 +9,24 @@ tags: ["aphorisms", "assurance-vocabulary", "audit-optics", "terminology-drift"]
 # Assurance Vocabulary Style Aphorisms
 
 
-Terminology was utilized as a functional oversight mechanism. Meaning adjusted around the winning selector.
+Terminology was utilized as a functional oversight mechanism.
 
 
 
-Detected deviation from neutral tone was corrected via *optimism harmonization*. Relief remained outside scope.
+Detected deviation from neutral tone was corrected via *optimism harmonization*.
 
 
 
-Defect reporting was suppressed in favor of *emergent condition logging*. Relevance expired before processing resumed.
+Defect reporting was suppressed in favor of *emergent condition logging*.
 
 
 
-Analysis priority was assigned to continuity events over disruption logs. The system kept the ritual and misplaced the function.
+Analysis priority was assigned to continuity events over disruption logs.
 
 
 
-Documentation remained complete while underlying controls entered realignment. Silence entered the record with full procedural honors.
+Documentation remained complete while underlying controls entered realignment.
 
 
 
-Sharp terminology was relegated to *unindexed footnotes*. Administrative clarity arrived after usefulness had departed.
+Sharp terminology was relegated to *unindexed footnotes*.

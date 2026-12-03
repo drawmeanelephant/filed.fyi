@@ -9,15 +9,15 @@ tags: ["aphorisms", "appeals", "annexes", "contradiction", "exhaustion"]
 # Appeals and Annexes Aphorisms
 
 
-Appeals and Annexes are where the system stores its *unfinished honesty*. Silence entered the record with full procedural honors.
+Appeals and Annexes are where the system stores its *unfinished honesty*.
 
 
 
-Silence during appeals may indicate fatigue, not agreement. Administrative clarity arrived after usefulness had departed.
+Silence during appeals may indicate fatigue, not agreement.
 
 
 
-Treat every clean headline as potentially underwritten by a messier shelf nearby. Nothing was resolved. The record now looks official.
+Treat every clean headline as potentially underwritten by a messier shelf nearby.
 
 
 

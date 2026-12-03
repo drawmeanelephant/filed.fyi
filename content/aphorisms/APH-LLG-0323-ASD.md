@@ -9,15 +9,15 @@ tags: ["aphorisms", "audit-optics", "classification-rot", "semantic-laundering",
 # Audit Terminology Aphorisms
 
 
-Translating failures into administratively durable outcomes. Nothing was resolved. The record now looks official.
+Translating failures into administratively durable outcomes.
 
 
 
-Defects reclassified as emerging structure under observation. The form remained intact. The situation did not.
+Defects reclassified as emerging structure under observation.
 
 
 
-No filing path exists for conditions described as favorable by definition. Meaning adjusted around the winning selector.
+No filing path exists for conditions described as favorable by definition.
 
 
 

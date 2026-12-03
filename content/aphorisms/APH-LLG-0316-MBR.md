@@ -9,15 +9,15 @@ tags: ["aphorisms", "manifest-backups", "snapshot-recency", "continuity-theatre"
 # Backup Recency Aphorisms
 
 
-Latest known valid reinterpreted to mean 'most recently trusted by habit'. Meaning adjusted around the winning selector.
+Latest known valid reinterpreted to mean 'most recently trusted by habit'.
 
 
 
-Backup freshness redefined as a confidence-based metric. Relief remained outside scope.
+Backup freshness redefined as a confidence-based metric.
 
 
 
-Staff briefly realized 'current' had become a mood. Relevance expired before processing resumed.
+Staff briefly realized 'current' had become a mood.
 
 
 

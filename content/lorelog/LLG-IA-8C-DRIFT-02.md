@@ -124,15 +124,15 @@ ICB-8C is to remain documented but not conclusively enforced; operators may thin
 
 ### Bin 8C Stabilization Attempt
 
-The cure is carefully isolated so that it can catch what it has. Relief remained outside scope.
+The cure is carefully isolated so that it can catch what it has.
 
 
 
-Stabilization Protocol Deferred Pending Stable Interpretation Conditions. Relevance expired before processing resumed.
+Stabilization Protocol Deferred Pending Stable Interpretation Conditions.
 
 
 
-None of the documents in this cluster is authorized to declare the bin stable; they may only record that stability is indistinguishable from drift. The system kept the ritual and misplaced the function.
+None of the documents in this cluster is authorized to declare the bin stable; they may only record that stability is indistinguishable from drift.
 
 
 

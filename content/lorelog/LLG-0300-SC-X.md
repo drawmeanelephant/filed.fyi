@@ -54,15 +54,15 @@ Cross-reference requests involving these windows increased 440% over the followi
 
 ### SOMA–COMA Conflict
 
-Directive conflicts do not require conceptual resolution if filing completion can be demonstrated independently. The form remained intact. The situation did not.
+Directive conflicts do not require conceptual resolution if filing completion can be demonstrated independently.
 
 
 
-Exhaustion formalized into a dual-compliance workflow with no shared semantic base. Meaning adjusted around the winning selector.
+Exhaustion formalized into a dual-compliance workflow with no shared semantic base.
 
 
 
-Inbox ordering quietly determines reality precedence under load conditions. Relief remained outside scope.
+Inbox ordering quietly determines reality precedence under load conditions.
 
 
 

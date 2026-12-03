@@ -16,11 +16,11 @@ An instrumentation policy revision declared that optimization visibility must pe
 
 ### Measurement Expansion
 
-Newly required measurement intervals expanded into scheduled recovery periods. The form remained intact. The situation did not.
+Newly required measurement intervals expanded into scheduled recovery periods.
 
 
 
-Optimization capture consumes previously protected rest time. Meaning adjusted around the winning selector.
+Optimization capture consumes previously protected rest time.
 
 
 

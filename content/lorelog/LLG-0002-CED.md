@@ -22,23 +22,23 @@ The appeal is ongoing. No `stale-while-revalidate` directive has been issued pen
 
 ### Contested Cache Expiry — ETag Contradiction Incident {#contested-cache-expiry-etag-contradiction-incident-2}
 
-Simultaneous claims of freshness and staleness were recorded for a single asset. The system kept the ritual and misplaced the function.
+Simultaneous claims of freshness and staleness were recorded for a single asset.
 
 
 
-Header arbitration failed to resolve conflicting ETag signatures. Silence entered the record with full procedural honors.
+Header arbitration failed to resolve conflicting ETag signatures.
 
 
 
-User sessions reported content correctness despite bifurcated cache states. Administrative clarity arrived after usefulness had departed.
+User sessions reported content correctness despite bifurcated cache states.
 
 
 
-Resource status was defined as valid ambiguity pending appeal. Nothing was resolved. The record now looks official.
+Resource status was defined as valid ambiguity pending appeal.
 
 
 
-Freshness was classified as a subjective state rather than a temporal metric. The form remained intact. The situation did not.
+Freshness was classified as a subjective state rather than a temporal metric.
 
 ## Related Haikus
 

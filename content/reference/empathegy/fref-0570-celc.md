@@ -323,63 +323,63 @@ SI-9 keeps ambiguous silence on the record. False Rest Lantern is the act of cal
 ## Care Event Lifecycle {#care-event-lifecycle-2}
 
 
-Care is an interaction plus its survivability. Relevance expired before processing resumed.
+Care is an interaction plus its survivability.
 
 
 
-Many care events die before they are ever admissible. The system kept the ritual and misplaced the function.
+Many care events die before they are ever admissible.
 
 
 
-Validation can reduce erasure, but it does not guarantee support. Silence entered the record with full procedural honors.
+Validation can reduce erasure, but it does not guarantee support.
 
 
 
-Action is the first material stage; many care events never reach it. Administrative clarity arrived after usefulness had departed.
+Action is the first material stage; many care events never reach it.
 
 
 
-Retention chooses which care becomes history. Nothing was resolved. The record now looks official.
+Retention chooses which care becomes history.
 
 
 
-Laundered care survives, but its burden meaning thins. The form remained intact. The situation did not.
+Laundered care survives, but its burden meaning thins.
 
 
 
-Theatricalized care is cited as proof of system goodness beyond its actual effect. Meaning adjusted around the winning selector.
+Theatricalized care is cited as proof of system goodness beyond its actual effect.
 
 
 
-Acknowledgment without action merely stops the clock. Relief remained outside scope.
+Acknowledgment without action merely stops the clock.
 
 
 
-Validation without leverage admits the problem while changing nothing. Relevance expired before processing resumed.
+Validation without leverage admits the problem while changing nothing.
 
 
 
-Relief is often overcredited when assumed from silence. The system kept the ritual and misplaced the function.
+Relief is often overcredited when assumed from silence.
 
 
 
-Politeness is routinely misread as proof of effective support. Silence entered the record with full procedural honors.
+Politeness is routinely misread as proof of effective support.
 
 
 
-Complex support is flattened into a single acknowledgment count. Administrative clarity arrived after usefulness had departed.
+Complex support is flattened into a single acknowledgment count.
 
 
 
-Care survives best when it is simple, singular, and continuity-compatible. Nothing was resolved. The record now looks official.
+Care survives best when it is simple, singular, and continuity-compatible.
 
 
 
-The system explicitly notices the issue, which is often mistaken for completing the care. The form remained intact. The situation did not.
+The system explicitly notices the issue, which is often mistaken for completing the care.
 
 
 
-Relief assessment is vulnerable to substitution by gratitude. Meaning adjusted around the winning selector.
+Relief assessment is vulnerable to substitution by gratitude.
 
 ## Related Haikus
 

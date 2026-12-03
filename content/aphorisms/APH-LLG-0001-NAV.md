@@ -9,20 +9,20 @@ tags: ["aphorisms", "broken-navigation", "breadcrumb-failure", "anchor-loop", "r
 # Navigation Collapse Event Aphorisms
 
 
-Routing redundancy failed to generate unique outcome states. The form remained intact. The situation did not.
+Routing redundancy failed to generate unique outcome states.
 
 
 
-User perception of proximity was recorded without data retrieval event. Meaning adjusted around the winning selector.
+User perception of proximity was recorded without data retrieval event.
 
 
 
-Breadcrumb stratum dissolved without triggering debris alerts. Relief remained outside scope.
+Breadcrumb stratum dissolved without triggering debris alerts.
 
 
 
-System restoration was deferred pending jurisdictional authorization. Relevance expired before processing resumed.
+System restoration was deferred pending jurisdictional authorization.
 
 
 
-Event classification was contested on the grounds of intentionality. The system kept the ritual and misplaced the function.
+Event classification was contested on the grounds of intentionality.

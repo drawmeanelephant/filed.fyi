@@ -70,15 +70,15 @@ It is, however, highly fileable.
 
 ### Commemorative Ribbon Custody
 
-Artifact continuity is not artifact identity. The form remained intact. The situation did not.
+Artifact continuity is not artifact identity.
 
 
 
-Preserve the disagreement without forcing somebody's grandmother to become wrong in public. Meaning adjusted around the winning selector.
+Preserve the disagreement without forcing somebody's grandmother to become wrong in public.
 
 
 
-Fabric should not be asked to carry more certainty than the town can supply. Relief remained outside scope.
+Fabric should not be asked to carry more certainty than the town can supply.
 
 
 

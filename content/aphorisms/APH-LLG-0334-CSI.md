@@ -9,15 +9,15 @@ tags: ["aphorisms", "silent-interval", "continuity-interpretation", "soma-direct
 # Silent Interval Aphorisms
 
 
-Healthy continuity according to COMA; unattended emotional accumulation according to SOMA. The form remained intact. The situation did not.
+Healthy continuity according to COMA; unattended emotional accumulation according to SOMA.
 
 
 
-Silence is not rest; it is just uninstrumented load. Meaning adjusted around the winning selector.
+Silence is not rest; it is just uninstrumented load.
 
 
 
-The chart says it's quiet. The logs say it's heavy. Relief remained outside scope.
+The chart says it's quiet. The logs say it's heavy.
 
 
 

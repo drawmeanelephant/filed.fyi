@@ -32,15 +32,15 @@ Under Managed Absence Protocol ([[lorelog/LLG-0324-MAP|LLG-0324-MAP]]), legacy e
 
 ### Form Template Drift
 
-The form looked incomplete without the questions nobody meant to ask. The form remained intact. The situation did not.
+The form looked incomplete without the questions nobody meant to ask.
 
 
 
-Legacy empty boxes are treated as stabilized absence artifacts rather than missing data. Meaning adjusted around the winning selector.
+Legacy empty boxes are treated as stabilized absence artifacts rather than missing data.
 
 
 
-Reviewers are unwilling to let a blank space go unjudged. Relief remained outside scope.
+Reviewers are unwilling to let a blank space go unjudged.
 
 
 

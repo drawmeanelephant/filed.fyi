@@ -90,15 +90,15 @@ The document is stamped as “timely.”
 
 ### Assurance Coordination Minutes
 
-A curated absence was observed where a prior object had been. The system kept the ritual and misplaced the function.
+A curated absence was observed where a prior object had been.
 
 
 
-Orphaned records are 'independent archival units, low-touch by design'. Silence entered the record with full procedural honors.
+Orphaned records are 'independent archival units, low-touch by design'.
 
 
 
-The graph is calm and the room is not? We call it continuity. Administrative clarity arrived after usefulness had departed.
+The graph is calm and the room is not? We call it continuity.
 
 
 

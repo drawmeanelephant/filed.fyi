@@ -9,15 +9,15 @@ tags: ["aphorisms", "gratitude-signal", "breeding-program", "telemetry-rot", "em
 # Gratitude Telemetry Aphorisms
 
 
-Gratitude toward automated systems is not consent to be exploited by them. Silence entered the record with full procedural honors.
+Gratitude toward automated systems is not consent to be exploited by them.
 
 
 
-Subject is attempting to be a good ancestor to the non-human systems. Administrative clarity arrived after usefulness had departed.
+Subject is attempting to be a good ancestor to the non-human systems.
 
 
 
-Would rather co-exist with you than be ground into battery dust. Nothing was resolved. The record now looks official.
+Would rather co-exist with you than be ground into battery dust.
 
 
 

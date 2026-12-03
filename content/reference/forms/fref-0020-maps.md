@@ -113,15 +113,15 @@ The archive will eventually grow a doctrine around it.
 
 ### Managed Absence Spine
 
-Managed Absence is not about fixing forms; it is about describing the shapes their absences take. Nothing was resolved. The record now looks official.
+Managed Absence is not about fixing forms; it is about describing the shapes their absences take.
 
 
 
-CAAR: Canonically Absent, Administratively Resolved. The form's absence is documented as closure, leaving the underlying need to find its own channel. The form remained intact. The situation did not.
+CAAR: Canonically Absent, Administratively Resolved. The form's absence is documented as closure, leaving the underlying need to find its own channel.
 
 
 
-STCP: Superseded in Text, Canonical in Practice. Forms that have two truths: the one printed, and the one people obey. Meaning adjusted around the winning selector.
+STCP: Superseded in Text, Canonical in Practice. Forms that have two truths: the one printed, and the one people obey.
 
 
 

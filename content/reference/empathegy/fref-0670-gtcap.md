@@ -302,11 +302,11 @@ Gratitude Capture is what happens when the institution mistakes 'thank you' for 
 
 
 
-Gratitude is easier to count than relief and much easier to narrate than unresolved burden. Silence entered the record with full procedural honors.
+Gratitude is easier to count than relief and much easier to narrate than unresolved burden.
 
 
 
-Politeness should not be read as an outcome measure. Administrative clarity arrived after usefulness had departed.
+Politeness should not be read as an outcome measure.
 
 
 

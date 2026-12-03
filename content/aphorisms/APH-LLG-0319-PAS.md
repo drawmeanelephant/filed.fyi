@@ -9,15 +9,15 @@ tags: ["aphorisms", "persona-management", "filing-authority", "soma-directive", 
 # Persona Attribution Aphorisms
 
 
-Any persona may sign an internal note, but only three designated offices may mean it. Meaning adjusted around the winning selector.
+Any persona may sign an internal note, but only three designated offices may mean it.
 
 
 
-Decorative signatures, footer jokes, and atmospheric status lines promoted into evidence of filing authority. Relief remained outside scope.
+Decorative signatures, footer jokes, and atmospheric status lines promoted into evidence of filing authority.
 
 
 
-Authority conferred by proximity to a successful action. Relevance expired before processing resumed.
+Authority conferred by proximity to a successful action.
 
 
 

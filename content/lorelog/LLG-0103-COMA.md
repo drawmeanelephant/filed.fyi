@@ -26,15 +26,15 @@ Related directive notes in [[lorelog/LLG-0072-SOMA|LLG-0072-SOMA]] and [[lorelog
 
 ### COMA Continuity Breach
 
-Looking idle constitutes a crime under COMA. Meaning adjusted around the winning selector.
+Looking idle constitutes a crime under COMA.
 
 
 
-The Continuity Board requested SOMA to confirm whether the dashboards experienced 'feelings of abandonment' during the window. Relief remained outside scope.
+The Continuity Board requested SOMA to confirm whether the dashboards experienced 'feelings of abandonment' during the window.
 
 
 
-The only actual harm was to the appearance of uninterrupted activity. Relevance expired before processing resumed.
+The only actual harm was to the appearance of uninterrupted activity.
 
 
 

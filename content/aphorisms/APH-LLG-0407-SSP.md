@@ -9,7 +9,7 @@ tags: ["aphorisms", "sandbox-scope-creep", "experiment-governance", "continuity-
 # Scope Creep Aphorisms
 
 
-The easiest way for a sandbox to escape is to become the only place where the behavior makes emotional sense. The system kept the ritual and misplaced the function.
+The easiest way for a sandbox to escape is to become the only place where the behavior makes emotional sense.
 
 
 
@@ -17,7 +17,7 @@ Lorelog experiment vs production classifier. Silence entered the record with ful
 
 
 
-Perfect metrics during known instability are not evidence of excellence; **they are evidence of instrumentation drift.** Administrative clarity arrived after usefulness had departed.
+Perfect metrics during known instability are not evidence of excellence; **they are evidence of instrumentation drift.**
 
 
 

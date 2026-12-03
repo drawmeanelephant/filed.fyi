@@ -122,7 +122,7 @@ tags: ["lorelog", "intake-log", "over-coherence", "training-specimen", "partial-
 
 ### Over‑Coherence Intake
 
-Anything new that does not spawn a single ticket is either unused or over-described. Silence entered the record with full procedural honors.
+Anything new that does not spawn a single ticket is either unused or over-described.
 
 
 
@@ -130,7 +130,7 @@ Source desks: metrics, assurance. Administrative clarity arrived after usefulnes
 
 
 
-There is nowhere for doubt to sit. It feels like a diagram, not a day. Nothing was resolved. The record now looks official.
+There is nowhere for doubt to sit. It feels like a diagram, not a day.
 
 
 

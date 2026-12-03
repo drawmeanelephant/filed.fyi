@@ -9,15 +9,15 @@ tags: ["aphorisms", "variance", "smoothing", "improvement-theatre", "discipline"
 # Variance Discipline Aphorisms
 
 
-Variance Discipline is how institutions teach themselves that the chart is calmer now. Silence entered the record with full procedural honors.
+Variance Discipline is how institutions teach themselves that the chart is calmer now.
 
 
 
-Improvement Theatre: becoming better at displaying remediation than performing it. Administrative clarity arrived after usefulness had departed.
+Improvement Theatre: becoming better at displaying remediation than performing it.
 
 
 
-Baseline Purity: the reference state becomes more protected than the people compared against it. Nothing was resolved. The record now looks official.
+Baseline Purity: the reference state becomes more protected than the people compared against it.
 
 
 

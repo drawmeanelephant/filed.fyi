@@ -108,7 +108,7 @@ How to Read These Bands. Silence entered the record with full procedural honors.
 
 
 
-Dashboards are not accusing anyone of bad faith. They are recording where belonging, procedure, gratitude, and optimism parted ways. Administrative clarity arrived after usefulness had departed.
+Dashboards are not accusing anyone of bad faith. They are recording where belonging, procedure, gratitude, and optimism parted ways.
 
 
 

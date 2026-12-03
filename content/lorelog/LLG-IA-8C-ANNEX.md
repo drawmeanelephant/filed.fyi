@@ -88,15 +88,15 @@ Peppy Clerk (field entry):
 
 ### Bin 8C Reindexing Annex
 
-Systems forget why they index; people remember. Teach the rite, not the rule. Silence entered the record with full procedural honors.
+Systems forget why they index; people remember. Teach the rite, not the rule.
 
 
 
-Reindexing here is an act, not a batch job. Administrative clarity arrived after usefulness had departed.
+Reindexing here is an act, not a batch job.
 
 
 
-Deliberate misfiling for requests that carry sociotechnical hazard: workforce conscription, compulsory redeployment. Nothing was resolved. The record now looks official.
+Deliberate misfiling for requests that carry sociotechnical hazard: workforce conscription, compulsory redeployment.
 
 
 

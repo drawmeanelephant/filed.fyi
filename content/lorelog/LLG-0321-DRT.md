@@ -23,15 +23,15 @@ The Directive Traceback Committee has reconstructed the sequence of edits but ha
 
 ### Directive Routing Table Drift
 
-Complied with gentle feelings-based suggestions, only to be audited later for under-compliance with orders never received. Meaning adjusted around the winning selector.
+Complied with gentle feelings-based suggestions, only to be audited later for under-compliance with orders never received.
 
 
 
-RestPeriods flagged as unauthorized idleness. Relief remained outside scope.
+RestPeriods flagged as unauthorized idleness.
 
 
 
-Annotations intended to clarify context only increased directive weight. Relevance expired before processing resumed.
+Annotations intended to clarify context only increased directive weight.
 
 
 

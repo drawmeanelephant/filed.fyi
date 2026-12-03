@@ -146,11 +146,11 @@ A ritualized procedure recorded in the margins of Cabinet Seven and the SOMA led
 
 
 
-Every improvement is accompanied by a ceremonial rollback token placed in the Memorial Drawer. Relevance expired before processing resumed.
+Every improvement is accompanied by a ceremonial rollback token placed in the Memorial Drawer.
 
 
 
-Failure becomes a named actor, a ledger entry, and eventually a governance surface capable of generating additional procedure. The system kept the ritual and misplaced the function.
+Failure becomes a named actor, a ledger entry, and eventually a governance surface capable of generating additional procedure.
 
 
 

@@ -17,7 +17,7 @@ Tone Normalization Stack (TNS). Relief remained outside scope.
 
 
 
-A contamination state in which we cannot tell whether we are hosting the simulation or imitating it. Relevance expired before processing resumed.
+A contamination state in which we cannot tell whether we are hosting the simulation or imitating it.
 
 
 

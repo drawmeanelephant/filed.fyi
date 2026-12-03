@@ -154,27 +154,27 @@ To sweep it away with a broom.
 
 ### BHDSS — British Helpdesk Subsystem {#bhdss-british-helpdesk-subsystem-2}
 
-Hard failure was converted into politely acceptable disappointment. The system kept the ritual and misplaced the function.
+Hard failure was converted into politely acceptable disappointment.
 
 
 
-Apology intensity was increased to offset declining system stability. Silence entered the record with full procedural honors.
+Apology intensity was increased to offset declining system stability.
 
 
 
-Structural misalignment was logged as index drift to avoid accountability. Administrative clarity arrived after usefulness had departed.
+Structural misalignment was logged as index drift to avoid accountability.
 
 
 
-Apology loops were generated without an originating fault event. Nothing was resolved. The record now looks official.
+Apology loops were generated without an originating fault event.
 
 
 
-Escalation resulted in additional apology rather than functional detail. The form remained intact. The situation did not.
+Escalation resulted in additional apology rather than functional detail.
 
 
 
-All improvements were confirmed as cosmetic and therefore structural. Meaning adjusted around the winning selector.
+All improvements were confirmed as cosmetic and therefore structural.
 
 ## Related Haikus
 

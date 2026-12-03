@@ -276,63 +276,63 @@ The cluster is assigned when lived burden is converted into graphable reassuranc
 ## Metrics of Care {#metrics-of-care-2}
 
 
-Quantifying care is not identical to quantifying relief. Meaning adjusted around the winning selector.
+Quantifying care is not identical to quantifying relief.
 
 
 
-Care signaled is measurable; care felt remains inferential. Relief remained outside scope.
+Care signaled is measurable; care felt remains inferential.
 
 
 
-Coverage means the system reached the subject, not that the subject was helped. Relevance expired before processing resumed.
+Coverage means the system reached the subject, not that the subject was helped.
 
 
 
-Fast responses may conceal low-leverage action. The system kept the ritual and misplaced the function.
+Fast responses may conceal low-leverage action.
 
 
 
-Legibility gains are frequently misread as care gains. Silence entered the record with full procedural honors.
+Legibility gains are frequently misread as care gains.
 
 
 
-Acknowledgment substitutes for relief. Administrative clarity arrived after usefulness had departed.
+Acknowledgment substitutes for relief.
 
 
 
-Witnessing substitutes for intervention. Nothing was resolved. The record now looks official.
+Witnessing substitutes for intervention.
 
 
 
-Gratitude substitutes for outcome. The form remained intact. The situation did not.
+Gratitude substitutes for outcome.
 
 
 
-Dashboard completeness substitutes for situational understanding. Meaning adjusted around the winning selector.
+Dashboard completeness substitutes for situational understanding.
 
 
 
-Metrics of Care redistribute attention toward care events most easily evidenced. Relief remained outside scope.
+Metrics of Care redistribute attention toward care events most easily evidenced.
 
 
 
-Support drifts toward what can be counted cleanly. Relevance expired before processing resumed.
+Support drifts toward what can be counted cleanly.
 
 
 
-The system assumes care happened because the subject remained operational. The system kept the ritual and misplaced the function.
+The system assumes care happened because the subject remained operational.
 
 
 
-Any gratitude surge lacking mitigation movement should trigger interpretive caution. Silence entered the record with full procedural honors.
+Any gratitude surge lacking mitigation movement should trigger interpretive caution.
 
 
 
-A quiet lane may indicate recovery, or it may indicate filing avoidance. Administrative clarity arrived after usefulness had departed.
+A quiet lane may indicate recovery, or it may indicate filing avoidance.
 
 
 
-The strongest signal of a care metric is the preference for measurable kindness over costly change. Nothing was resolved. The record now looks official.
+The strongest signal of a care metric is the preference for measurable kindness over costly change.
 
 ## Related Haikus
 

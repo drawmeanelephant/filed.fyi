@@ -9,15 +9,15 @@ tags: ["aphorisms", "parade-committee", "regalia-custody", "office-drift", "here
 # Marshal Sash Aphorisms
 
 
-Repeated artifact custody had begun generating office continuity without election. The system kept the ritual and misplaced the function.
+Repeated artifact custody had begun generating office continuity without election.
 
 
 
-Excellence is the local solvent most likely to dissolve governance boundaries without anyone noticing. Silence entered the record with full procedural honors.
+Excellence is the local solvent most likely to dissolve governance boundaries without anyone noticing.
 
 
 
-The sash was not merely held. It had started choosing. Administrative clarity arrived after usefulness had departed.
+The sash was not merely held. It had started choosing.
 
 
 

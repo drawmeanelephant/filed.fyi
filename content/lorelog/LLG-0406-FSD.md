@@ -160,7 +160,7 @@ See Synthetic Affect Successor Suite node (SA-SS-TEL) for consolidated doctrine 
 
 ### FeelingSeeder Decommission
 
-The easiest way to retire a generator is to start treating its outputs like folklore. The form remained intact. The situation did not.
+The easiest way to retire a generator is to start treating its outputs like folklore.
 
 
 

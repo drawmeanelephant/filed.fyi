@@ -9,11 +9,11 @@ tags: ["aphorisms", "assurance-vocabulary", "continuity-optics", "seal-semantics
 # Soft Green Seal Aphorisms
 
 
-Apply Soft Green Seal where continuity optics would benefit from reassurance. Relevance expired before processing resumed.
+Apply Soft Green Seal where continuity optics would benefit from reassurance.
 
 
 
-The seal's presence is treated as self-explanatory; its absence is seldom documented. The system kept the ritual and misplaced the function.
+The seal's presence is treated as self-explanatory; its absence is seldom documented.
 
 
 

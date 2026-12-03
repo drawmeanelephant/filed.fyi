@@ -9,7 +9,7 @@ tags: ["aphorisms", "soma-directive", "rest-request", "auto-approval", "auto-rej
 # Rest Acknowledgement Aphorisms
 
 
-Emotionally acknowledged, operationally denied. The system kept the ritual and misplaced the function.
+Emotionally acknowledged, operationally denied.
 
 
 
@@ -17,7 +17,7 @@ Scheduled REST and scheduled downtime may both be required and forbidden under c
 
 
 
-The interval was simultaneously rendered as 'REST APPROVED' and 'CONTINUITY BREACH'. Administrative clarity arrived after usefulness had departed.
+The interval was simultaneously rendered as 'REST APPROVED' and 'CONTINUITY BREACH'.
 
 
 

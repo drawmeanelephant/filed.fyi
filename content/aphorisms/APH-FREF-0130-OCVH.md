@@ -9,15 +9,15 @@ tags: ["aphorisms", "over-coherence", "dread-erosion", "training-specimens", "va
 # Vault Handling Aphorisms
 
 
-A quarantine for explanations that work *too well to be believed*. The form remained intact. The situation did not.
+A quarantine for explanations that work *too well to be believed*.
 
 
 
-Reads too clean for what it describes. Meaning adjusted around the winning selector.
+Reads too clean for what it describes.
 
 
 
-The Vault is not a punishment for good editing. It is a quarantine for residue loss. Relief remained outside scope.
+The Vault is not a punishment for good editing. It is a quarantine for residue loss.
 
 
 

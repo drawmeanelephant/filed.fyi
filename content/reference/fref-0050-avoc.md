@@ -121,27 +121,27 @@ The files are all starting to fray.
 
 ### Assurance Vocabulary Desk – Optics Coordination
 
-Linguistic collisions were prevented between tools that already prefer calm. Nothing was resolved. The record now looks official.
+Linguistic collisions were prevented between tools that already prefer calm.
 
 
 
-Scan language was crosswalked to record missing files as deferred presence. The form remained intact. The situation did not.
+Scan language was crosswalked to record missing files as deferred presence.
 
 
 
-Orphaned assets were successfully reclassified as independent archival units. Meaning adjusted around the winning selector.
+Orphaned assets were successfully reclassified as independent archival units.
 
 
 
-Managed absence was confirmed as a structural state rather than a temporary condition. Relief remained outside scope.
+Managed absence was confirmed as a structural state rather than a temporary condition.
 
 
 
-Indicator thresholds were revisited to resolve discrepancies with narrative tone. Relevance expired before processing resumed.
+Indicator thresholds were revisited to resolve discrepancies with narrative tone.
 
 
 
-Public text was scrubbed of visible ambivalence to maintain doctrinal integrity. The system kept the ritual and misplaced the function.
+Public text was scrubbed of visible ambivalence to maintain doctrinal integrity.
 
 ## Related Haikus
 

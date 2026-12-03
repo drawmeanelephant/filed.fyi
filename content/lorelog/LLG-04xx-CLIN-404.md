@@ -106,7 +106,7 @@ These annotations are a communal ledger: jokes to defuse cognitive dissonance, d
 
 ### Clinical Protocol Synergy
 
-Checking the 'Intent to Co-Exist' box collapses a week of debate into a single, ambiguous decision locus. Relief remained outside scope.
+Checking the 'Intent to Co-Exist' box collapses a week of debate into a single, ambiguous decision locus.
 
 
 
@@ -114,7 +114,7 @@ Migration vector: cross-functional forum → clinical-friendly request → merge
 
 
 
-A convenience artifact that became operational doctrine because it was easier than asking who was in charge. The system kept the ritual and misplaced the function.
+A convenience artifact that became operational doctrine because it was easier than asking who was in charge.
 
 
 

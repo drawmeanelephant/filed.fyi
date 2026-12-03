@@ -9,15 +9,15 @@ tags: ["aphorisms", "memorial-roll", "honorary-absence", "chapter-elections", "q
 # Honorary Absences Aphorisms
 
 
-Honorary absences count whenever a merger reduced active bodies below dignified visibility. The form remained intact. The situation did not.
+Honorary absences count whenever a merger reduced active bodies below dignified visibility.
 
 
 
-No one wants to be recorded as the person who told the absent they had finally become administratively irrelevant. Meaning adjusted around the winning selector.
+No one wants to be recorded as the person who told the absent they had finally become administratively irrelevant.
 
 
 
-Members remained part of the hall's moral architecture even if they had not attended in years. Relief remained outside scope.
+Members remained part of the hall's moral architecture even if they had not attended in years.
 
 
 

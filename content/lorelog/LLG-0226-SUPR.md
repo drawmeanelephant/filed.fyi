@@ -50,15 +50,15 @@ The adjudication left the loop active in the supersession graph, establishing th
 
 ### Supersession Reflection Loop
 
-Both versions are clearly not the old form, which may be the only point of agreement. The form remained intact. The situation did not.
+Both versions are clearly not the old form, which may be the only point of agreement.
 
 
 
-The loop remains in the graph, but everyone now speaks of it as if it were a deliberate braid. Meaning adjusted around the winning selector.
+The loop remains in the graph, but everyone now speaks of it as if it were a deliberate braid.
 
 
 
-Submitting both versions continues to feel correct, if increasingly heavy. Relief remained outside scope.
+Submitting both versions continues to feel correct, if increasingly heavy.
 
 
 

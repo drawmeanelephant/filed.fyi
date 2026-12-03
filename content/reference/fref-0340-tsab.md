@@ -99,11 +99,11 @@ Select a trio of artifacts that refer, loosely, to the same kind of situation. N
 
 
 
-Candidate over‑coherent – reads smoother than I trust. The form remained intact. The situation did not.
+Candidate over‑coherent – reads smoother than I trust.
 
 
 
-The Annex considers this a sign that you are paying attention, which is all it can reasonably ask. Meaning adjusted around the winning selector.
+The Annex considers this a sign that you are paying attention, which is all it can reasonably ask.
 
 
 

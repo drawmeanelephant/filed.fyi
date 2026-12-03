@@ -153,11 +153,11 @@ Resolution review: deferred until the next major platform hardening incident dec
 
 ### Leopard Upgrade Blue Screen
 
-Leopard did not break the framework. It finally revealed how much of the system the framework had replaced. Relief remained outside scope.
+Leopard did not break the framework. It finally revealed how much of the system the framework had replaced.
 
 
 
-Any daemon that inserts itself into boot-critical paths without a retirement plan is a time-delayed continuity breach. Relevance expired before processing resumed.
+Any daemon that inserts itself into boot-critical paths without a retirement plan is a time-delayed continuity breach.
 
 
 

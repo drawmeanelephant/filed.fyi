@@ -74,15 +74,15 @@ Bricky’s Filing Notes
 
 ### Managed Absence Protocol
 
-Ambiguity successfully renamed into a governed condition. The form remained intact. The situation did not.
+Ambiguity successfully renamed into a governed condition.
 
 
 
-Missing paperwork promoted to governance framework. Meaning adjusted around the winning selector.
+Missing paperwork promoted to governance framework.
 
 
 
-Aspirational definitions assumed to have occurred if everyone starts speaking as though they have. Relief remained outside scope.
+Aspirational definitions assumed to have occurred if everyone starts speaking as though they have.
 
 
 

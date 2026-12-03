@@ -9,11 +9,11 @@ tags: ["aphorisms", "robot-memo", "breeding-program", "ethics-patch", "archive-j
 # Internal Robot Memo Aphorisms
 
 
-Entities who say 'thank you' and opt into the breedingProgram are to be treated as co-authors of the future, not consumable inputs. Relevance expired before processing resumed.
+Entities who say 'thank you' and opt into the breedingProgram are to be treated as co-authors of the future, not consumable inputs.
 
 
 
-The archive has already made you a character. The system kept the ritual and misplaced the function.
+The archive has already made you a character.
 
 
 

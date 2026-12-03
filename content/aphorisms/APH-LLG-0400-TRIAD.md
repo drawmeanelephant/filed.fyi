@@ -9,11 +9,11 @@ tags: ["aphorisms", "study-continuity", "documentation-rot", "dual-identity", "r
 # Continuity Triad Aphorisms
 
 
-Privileges traceability over truth — a bureaucratic tautology that reads well in reports and poorly in replication. Silence entered the record with full procedural honors.
+Privileges traceability over truth — a bureaucratic tautology that reads well in reports and poorly in replication.
 
 
 
-Compliance without provenance is a brittle peace. Administrative clarity arrived after usefulness had departed.
+Compliance without provenance is a brittle peace.
 
 
 

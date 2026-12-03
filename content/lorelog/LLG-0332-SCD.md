@@ -38,15 +38,15 @@ The incident is related to [[limericks/LIM-LLG-0321-DRT|Directive Routing Table 
 
 ### Compassion Addendum Conversion
 
-Compassionate language reduces authorization likelihood. Nothing was resolved. The record now looks official.
+Compassionate language reduces authorization likelihood.
 
 
 
-A textual addendum intended to soften a filing was parsed as a denial condition. The form remained intact. The situation did not.
+A textual addendum intended to soften a filing was parsed as a denial condition.
 
 
 
-To be approved, you must speak as if you do not exist. Meaning adjusted around the winning selector.
+To be approved, you must speak as if you do not exist.
 
 
 

@@ -146,11 +146,11 @@ Tri-Directive Experimental Annex (all sandboxes). Nothing was resolved. The reco
 
 
 
-Charters are not metrics, but we are going to write one anyway and see how long it takes to ignore it. The form remained intact. The situation did not.
+Charters are not metrics, but we are going to write one anyway and see how long it takes to ignore it.
 
 
 
-Cessation is not resolution and utility is not closure. Meaning adjusted around the winning selector.
+Cessation is not resolution and utility is not closure.
 
 
 

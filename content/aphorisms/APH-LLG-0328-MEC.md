@@ -9,15 +9,15 @@ tags: ["aphorisms", "manifest-variance", "exception-circularity", "kindy", "audi
 # Manifest Exception Aphorisms
 
 
-Exception documents elevated to primary evidence, outliving the conditions they were supposed to contextualize. Nothing was resolved. The record now looks official.
+Exception documents elevated to primary evidence, outliving the conditions they were supposed to contextualize.
 
 
 
-The explanation is now the asset; the asset is now the explanation. The form remained intact. The situation did not.
+The explanation is now the asset; the asset is now the explanation.
 
 
 
-Circularity is just continuity with a shorter memory. Meaning adjusted around the winning selector.
+Circularity is just continuity with a shorter memory.
 
 
 

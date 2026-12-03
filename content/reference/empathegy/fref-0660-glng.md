@@ -116,15 +116,15 @@ It is truth after passing through an institution that cannot act on everything i
 
 ### Governance Language
 
-Governance language is truth after passing through an institution that cannot act on everything it can describe. Silence entered the record with full procedural honors.
+Governance language is truth after passing through an institution that cannot act on everything it can describe.
 
 
 
-Burnout → throughput degradation risk. Administrative clarity arrived after usefulness had departed.
+Burnout → throughput degradation risk.
 
 
 
-The goal of governance language is not concealment; it is representational continuity. Nothing was resolved. The record now looks official.
+The goal of governance language is not concealment; it is representational continuity.
 
 
 

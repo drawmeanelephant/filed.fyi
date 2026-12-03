@@ -9,15 +9,15 @@ tags: ["aphorisms", "interpretation", "boundary", "admissibility", "residue"]
 # Interpretation Boundary Aphorisms
 
 
-Residue is not error; residue is what remains after the system has finished *preparing reality for itself*. The system kept the ritual and misplaced the function.
+Residue is not error; residue is what remains after the system has finished *preparing reality for itself*.
 
 
 
-The boundary layer determines not whether a feeling is true, but whether it is process-compatible. Silence entered the record with full procedural honors.
+The boundary layer determines not whether a feeling is true, but whether it is process-compatible.
 
 
 
-Systems that tighten admissibility too aggressively do not reduce emotional variance; they reduce what counts as visible. Administrative clarity arrived after usefulness had departed.
+Systems that tighten admissibility too aggressively do not reduce emotional variance; they reduce what counts as visible.
 
 
 

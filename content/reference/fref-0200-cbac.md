@@ -42,23 +42,23 @@ Continuity in this ecosystem is maintained by three main device types:
 
 ### Civic Benevolence Annex & Chamber Legitimacy
 
-Legitimacy emerged from a residue of memorial rolls and casserole credits. Relief remained outside scope.
+Legitimacy emerged from a residue of memorial rolls and casserole credits.
 
 
 
-Numerical quorum was achieved by counting members who have not been present for years. Relevance expired before processing resumed.
+Numerical quorum was achieved by counting members who have not been present for years.
 
 
 
-Memorial additions successfully diluted responsibility without affecting recorded headcount. The system kept the ritual and misplaced the function.
+Memorial additions successfully diluted responsibility without affecting recorded headcount.
 
 
 
-Custody disputes over ceremonial gavels anchored entire chains of legitimacy. Silence entered the record with full procedural honors.
+Custody disputes over ceremonial gavels anchored entire chains of legitimacy.
 
 
 
-Procedural weight was successfully transferred from officers to founding plaques. Administrative clarity arrived after usefulness had departed.
+Procedural weight was successfully transferred from officers to founding plaques.
 
 ## Related Haikus
 

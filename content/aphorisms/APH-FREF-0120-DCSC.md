@@ -9,7 +9,7 @@ tags: ["aphorisms", "success-classes", "consolidation", "optics", "dashboard-ali
 # Success Class Aphorisms
 
 
-Do not change the data. Change *what counts as the same*. Meaning adjusted around the winning selector.
+Do not change the data. Change *what counts as the same*.
 
 
 
@@ -17,7 +17,7 @@ Change what counts as the same. Relief remained outside scope.
 
 
 
-Processed: item advanced through the pipeline without blocking continuity. Relevance expired before processing resumed.
+Processed: item advanced through the pipeline without blocking continuity.
 
 
 

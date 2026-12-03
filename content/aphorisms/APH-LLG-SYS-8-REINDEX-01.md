@@ -9,15 +9,15 @@ tags: ["aphorisms", "reindexing", "cluster-identity", "bin-8c", "retroactive-ide
 # Cluster Re-Indexing Aphorisms
 
 
-The cluster is hereby informed that it has always been a cluster. Administrative clarity arrived after usefulness had departed.
+The cluster is hereby informed that it has always been a cluster.
 
 
 
-Retroactive structural identity: the system declines to choose between versions and treats conflict as a stable feature. Nothing was resolved. The record now looks official.
+Retroactive structural identity: the system declines to choose between versions and treats conflict as a stable feature.
 
 
 
-Any finer distinction between 'when' and 'since when' the cluster exists is left to the drift reports. The form remained intact. The situation did not.
+Any finer distinction between 'when' and 'since when' the cluster exists is left to the drift reports.
 
 
 

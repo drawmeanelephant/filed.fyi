@@ -9,16 +9,16 @@ tags: ["aphorisms", "coma-directive", "phantom-uptime", "negative-evidence", "au
 # COMA-07 Phantom Uptime Aphorisms
 
 
-Silence was successfully interpreted as implicit proof of mandated activity. Meaning adjusted around the winning selector.
+Silence was successfully interpreted as implicit proof of mandated activity.
 
 
 
-Uptime was certified based on the absence of unsuppressed error reports. Relief remained outside scope.
+Uptime was certified based on the absence of unsuppressed error reports.
 
 
 
-Continuity audit was flagged as operationally unobservable and outside jurisdiction. Relevance expired before processing resumed.
+Continuity audit was flagged as operationally unobservable and outside jurisdiction.
 
 
 
-Uptime metrics were maintained to preserve celebratory continuity statistics. Silence entered the record with full procedural honors.
+Uptime metrics were maintained to preserve celebratory continuity statistics.

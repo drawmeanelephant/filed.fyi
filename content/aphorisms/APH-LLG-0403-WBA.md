@@ -9,15 +9,15 @@ tags: ["aphorisms", "wba", "glp", "cryosection-rot", "dual-identity-record"]
 # WBA Continuity Aphorisms
 
 
-Both sets of documentation are complete. **Neither set is authoritative.** Nothing was resolved. The record now looks official.
+Both sets of documentation are complete. **Neither set is authoritative.**
 
 
 
-Identity has been forked; paper trails cannot substitute for missing raw traces. The form remained intact. The situation did not.
+Identity has been forked; paper trails cannot substitute for missing raw traces.
 
 
 
-Regulatory completeness masks epistemic failure. Meaning adjusted around the winning selector.
+Regulatory completeness masks epistemic failure.
 
 
 

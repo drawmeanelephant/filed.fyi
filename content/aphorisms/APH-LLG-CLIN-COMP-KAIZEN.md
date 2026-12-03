@@ -13,7 +13,7 @@ Ward C Protocol Index. The form remained intact. The situation did not.
 
 
 
-Incidents become named, corrected, and ritualized until the hospital remembers its own mistakes. Relief remained outside scope.
+Incidents become named, corrected, and ritualized until the hospital remembers its own mistakes.
 
 
 

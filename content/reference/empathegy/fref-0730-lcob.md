@@ -291,15 +291,15 @@ Low-Confidence classification is how Empathegy admits that fact without cleaning
 
 ### Low-Confidence Objects {#low-confidence-objects-2}
 
-Low-Confidence Objects are more believed in than seen. Relevance expired before processing resumed.
+Low-Confidence Objects are more believed in than seen.
 
 
 
-Object influence exceeds definitional stability. The system kept the ritual and misplaced the function.
+Object influence exceeds definitional stability.
 
 
 
-Some objects survive not because they are clear, but because they are useful to remain unclear. Silence entered the record with full procedural honors.
+Some objects survive not because they are clear, but because they are useful to remain unclear.
 
 
 

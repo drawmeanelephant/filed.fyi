@@ -9,15 +9,15 @@ tags: ["aphorisms", "soma-directive", "coma-directive", "c-u-n-t-i-e-r", "direct
 # Directive Cross-Section Aphorisms
 
 
-Agreement only appears after translation layers have already erased disagreement. Relevance expired before processing resumed.
+Agreement only appears after translation layers have already erased disagreement.
 
 
 
-SOMA fails by over-recording harm, COMA fails by preserving continuity at the cost of truth, and C.U.N.T.I.E.R. fails by mistaking measurement for resolution. The system kept the ritual and misplaced the function.
+SOMA fails by over-recording harm, COMA fails by preserving continuity at the cost of truth, and C.U.N.T.I.E.R. fails by mistaking measurement for resolution.
 
 
 
-The system does not resolve this because resolution would require agreeing on what was real. Silence entered the record with full procedural honors.
+The system does not resolve this because resolution would require agreeing on what was real.
 
 
 

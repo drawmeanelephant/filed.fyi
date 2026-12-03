@@ -20,23 +20,23 @@ No fix has been approved. The Tribunal has twice declined to issue a canonical r
 
 ### Navigation Collapse Event — Breadcrumb Stratum Failure {#navigation-collapse-event-breadcrumb-stratum-failure-2}
 
-Routing redundancy failed to generate unique outcome states. The form remained intact. The situation did not.
+Routing redundancy failed to generate unique outcome states.
 
 
 
-User perception of proximity was recorded without data retrieval event. Meaning adjusted around the winning selector.
+User perception of proximity was recorded without data retrieval event.
 
 
 
-Breadcrumb stratum dissolved without triggering debris alerts. Relief remained outside scope.
+Breadcrumb stratum dissolved without triggering debris alerts.
 
 
 
-System restoration was deferred pending jurisdictional authorization. Relevance expired before processing resumed.
+System restoration was deferred pending jurisdictional authorization.
 
 
 
-Event classification was contested on the grounds of intentionality. The system kept the ritual and misplaced the function.
+Event classification was contested on the grounds of intentionality.
 
 ## Related Haikus
 

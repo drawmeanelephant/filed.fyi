@@ -33,15 +33,15 @@ The case remains pending because the old route photographs exceptionally well, a
 
 ### Parade Route Sanctification
 
-Once the route was called traditional, deviations began reading like insults. The system kept the ritual and misplaced the function.
+Once the route was called traditional, deviations began reading like insults.
 
 
 
-No committee wishes to be remembered as the year the parade looked practical. Silence entered the record with full procedural honors.
+No committee wishes to be remembered as the year the parade looked practical.
 
 
 
-Route selection had crossed from logistics into sanctified custom. Administrative clarity arrived after usefulness had departed.
+Route selection had crossed from logistics into sanctified custom.
 
 
 

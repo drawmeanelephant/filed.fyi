@@ -304,7 +304,7 @@ Empathegy files the period and keeps the wound in the margin.
 
 ### Symbolic Completion {#symbolic-completion-2}
 
-Symbolic Completion is how institutions end a sentence when they cannot end the condition. The system kept the ritual and misplaced the function.
+Symbolic Completion is how institutions end a sentence when they cannot end the condition.
 
 
 
@@ -312,7 +312,7 @@ What matters is not whether the event ended; what matters is whether the system 
 
 
 
-Institutions often close loops by sign before they close them by change. Administrative clarity arrived after usefulness had departed.
+Institutions often close loops by sign before they close them by change.
 
 
 

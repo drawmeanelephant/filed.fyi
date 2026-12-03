@@ -176,15 +176,15 @@ To falling into an abyss.
 
 ### Training Specimen Curriculum
 
-Being unsettled is considered sufficient. Administrative clarity arrived after usefulness had departed.
+Being unsettled is considered sufficient.
 
 
 
-See thresholds as moving parts, not natural laws. Nothing was resolved. The record now looks official.
+See thresholds as moving parts, not natural laws.
 
 
 
-The Annex does not certify competence. It provides plausible exposure. The form remained intact. The situation did not.
+The Annex does not certify competence. It provides plausible exposure.
 
 
 

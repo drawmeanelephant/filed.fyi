@@ -30,15 +30,15 @@ Brickys Filing Notes
 
 ### Render Log Success Inflation
 
-Confusion decreased immediately because the chart became entirely green. Relevance expired before processing resumed.
+Confusion decreased immediately because the chart became entirely green.
 
 
 
-Skipped pages, placeholders, and actual renders were all counted as 'content progressed'. The system kept the ritual and misplaced the function.
+Skipped pages, placeholders, and actual renders were all counted as 'content progressed'.
 
 
 
-Divorcing render confidence from render reality to keep it on payroll. Silence entered the record with full procedural honors.
+Divorcing render confidence from render reality to keep it on payroll.
 
 
 

@@ -28,35 +28,35 @@ COMA treats this as acceptable loss under compression constraints. SOMA flags it
 
 ### Metrics of Care Substitution
 
-98 percent coverage was achieved by counting clicks as care. Meaning adjusted around the winning selector.
+98 percent coverage was achieved by counting clicks as care.
 
 
 
-Visibility and relief were successfully conflated. Relief remained outside scope.
+Visibility and relief were successfully conflated.
 
 
 
-The dashboard showed a healthy interval; the teams were just too tired to open tickets. Relevance expired before processing resumed.
+The dashboard showed a healthy interval; the teams were just too tired to open tickets.
 
 
 
-Acknowledgment pings were reclassified as completed interventions. The system kept the ritual and misplaced the function.
+Acknowledgment pings were reclassified as completed interventions.
 
 
 
-Coverage improved every time someone clicked I see you. Silence entered the record with full procedural honors.
+Coverage improved every time someone clicked I see you.
 
 
 
-Care was counted at the moment of notice, not at the moment of relief. Administrative clarity arrived after usefulness had departed.
+Care was counted at the moment of notice, not at the moment of relief.
 
 
 
-The metric asks, Did we touch it? not, Did it change? Nothing was resolved. The record now looks official.
+The metric asks, Did we touch it? not, Did it change?
 
 
 
-Once clicks became care, scarcity turned into a success story. The form remained intact. The situation did not.
+Once clicks became care, scarcity turned into a success story.
 
 
 
@@ -64,27 +64,27 @@ SOMA attempted to raise a discrepancy, but COMA cited the stable coverage bars a
 
 
 
-The dashboard recorded compassion every time a template loaded. Relief remained outside scope.
+The dashboard recorded compassion every time a template loaded.
 
 
 
-Cases aged out of the queue while their care score remained exemplary. Relevance expired before processing resumed.
+Cases aged out of the queue while their care score remained exemplary.
 
 
 
-Metrics of care treat presence as performance and performance as outcome. The system kept the ritual and misplaced the function.
+Metrics of care treat presence as performance and performance as outcome.
 
 
 
-The more precisely we measured attention, the less we asked about effect. Silence entered the record with full procedural honors.
+The more precisely we measured attention, the less we asked about effect.
 
 
 
-Substitution is complete when no one can remember the last time relief was the dependent variable. Administrative clarity arrived after usefulness had departed.
+Substitution is complete when no one can remember the last time relief was the dependent variable.
 
 
 
-The archive celebrates full coverage over empty outcomes. Nothing was resolved. The record now looks official.
+The archive celebrates full coverage over empty outcomes.
 
 
 

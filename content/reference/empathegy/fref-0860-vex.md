@@ -287,15 +287,15 @@ Visibility Exclusion is what happens when the system mistakes rememberability fo
 
 ### Visibility Exclusion {#visibility-exclusion-2}
 
-Visibility Exclusion is what happens when the system mistakes rememberability for importance. Nothing was resolved. The record now looks official.
+Visibility Exclusion is what happens when the system mistakes rememberability for importance.
 
 
 
-The state was not solved; it merely failed to survive formatting. The form remained intact. The situation did not.
+The state was not solved; it merely failed to survive formatting.
 
 
 
-Visibility layers reward what is easy to preserve; exclusion is the shadow cast by that reward structure. Meaning adjusted around the winning selector.
+Visibility layers reward what is easy to preserve; exclusion is the shadow cast by that reward structure.
 
 
 

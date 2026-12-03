@@ -9,15 +9,15 @@ tags: ["aphorisms", "surveillance-audit", "witness-visit", "scope-attestation", 
 # Surveillance Visit Aphorisms
 
 
-Competence was inferred from record order, meeting posture, and the mature handling of evidence concerning prior competence. Relief remained outside scope.
+Competence was inferred from record order, meeting posture, and the mature handling of evidence concerning prior competence.
 
 
 
-Has certification become confidence in the handling of proof rather than confidence in the underlying work? Relevance expired before processing resumed.
+Has certification become confidence in the handling of proof rather than confidence in the underlying work?
 
 
 
-Indicators of a mature system under conditions of temporary non-demonstration. The system kept the ritual and misplaced the function.
+Indicators of a mature system under conditions of temporary non-demonstration.
 
 
 

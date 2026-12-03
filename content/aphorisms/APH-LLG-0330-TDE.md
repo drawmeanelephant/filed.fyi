@@ -9,11 +9,11 @@ tags: ["aphorisms", "directive-conflict", "citation-normalization", "kindy", "au
 # Directive Evidence Aphorisms
 
 
-Citation normalization letting incompatible directives reinforce the same filings. Nothing was resolved. The record now looks official.
+Citation normalization letting incompatible directives reinforce the same filings.
 
 
 
-The parser accepted shared formatting as proof of shared intent. The form remained intact. The situation did not.
+The parser accepted shared formatting as proof of shared intent.
 
 
 

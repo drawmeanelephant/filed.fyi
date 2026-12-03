@@ -76,15 +76,15 @@ No attempt is made to compress these into a single narrative; the cluster’s fu
 
 ### Peppy Clerk Continuity
 
-The mascot's head unit was destroyed in a steam incident that contained no steam and no destructive mechanisms. Silence entered the record with full procedural honors.
+The mascot's head unit was destroyed in a steam incident that contained no steam and no destructive mechanisms.
 
 
 
-Lexically stable and materially undetermined, which has proven sufficient for operations. Administrative clarity arrived after usefulness had departed.
+Lexically stable and materially undetermined, which has proven sufficient for operations.
 
 
 
-Retired so thoroughly it cannot stop working. Nothing was resolved. The record now looks official.
+Retired so thoroughly it cannot stop working.
 
 
 

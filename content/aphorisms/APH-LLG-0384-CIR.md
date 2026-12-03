@@ -9,15 +9,15 @@ tags: ["aphorisms", "corrective-inheritance", "closure-drift", "capa", "recurren
 # Corrective Inheritance Aphorisms
 
 
-Several departments first learned of their inherited deficiencies by being congratulated for sustaining them consistently. Meaning adjusted around the winning selector.
+Several departments first learned of their inherited deficiencies by being congratulated for sustaining them consistently.
 
 
 
-Repeated correction history constitutes an organizational trait when retained across enough schema migrations. Relief remained outside scope.
+Repeated correction history constitutes an organizational trait when retained across enough schema migrations.
 
 
 
-No team wants the finding back. No team can prove it is not theirs if the archive can trace a sufficient resemblance of habits. Relevance expired before processing resumed.
+No team wants the finding back. No team can prove it is not theirs if the archive can trace a sufficient resemblance of habits.
 
 
 

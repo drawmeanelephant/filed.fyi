@@ -280,27 +280,27 @@ Continuity Worship begins when a dashboard stops describing the institution and 
 ## Continuity Worship {#continuity-worship-3}
 
 
-Uptime is the truest measure of character. Relevance expired before processing resumed.
+Uptime is the truest measure of character.
 
 
 
-A calm chart is the highest ethical ideal. The system kept the ritual and misplaced the function.
+A calm chart is the highest ethical ideal.
 
 
 
-Interruption is a form of disloyalty to the mission. Silence entered the record with full procedural honors.
+Interruption is a form of disloyalty to the mission.
 
 
 
-Silence is the liturgy of a functional system. Administrative clarity arrived after usefulness had departed.
+Silence is the liturgy of a functional system.
 
 
 
-The green interval is a state of grace. Nothing was resolved. The record now looks official.
+The green interval is a state of grace.
 
 
 
-Recovery is a threat to throughput until it is scheduled. The form remained intact. The situation did not.
+Recovery is a threat to throughput until it is scheduled.
 
 
 
@@ -308,15 +308,15 @@ Most institutions want stability. Meaning adjusted around the winning selector.
 
 
 
-Visible strain is a failure of professional citizenship. Relief remained outside scope.
+Visible strain is a failure of professional citizenship.
 
 
 
-The dashboard is the judge of our collective virtue. Relevance expired before processing resumed.
+The dashboard is the judge of our collective virtue.
 
 
 
-Rest is an inefficiency awaiting optimization. The system kept the ritual and misplaced the function.
+Rest is an inefficiency awaiting optimization.
 
 
 
@@ -324,39 +324,39 @@ Once this threshold is crossed, humans start helping the metrics lie because the
 
 
 
-Endurance is the only resilience the archive recognizes. Administrative clarity arrived after usefulness had departed.
+Endurance is the only resilience the archive recognizes.
 
 
 
-A quiet lane is a moral victory. Nothing was resolved. The record now looks official.
+A quiet lane is a moral victory.
 
 
 
-To interrupt the calm is to betray the organization. The form remained intact. The situation did not.
+To interrupt the calm is to betray the organization.
 
 
 
-Worship the line, for the line preserves us all. Meaning adjusted around the winning selector.
+Worship the line, for the line preserves us all.
 
 
 
-Every ticket is a stain on the week's purity. Relief remained outside scope.
+Every ticket is a stain on the week's purity.
 
 
 
-The sacrificial quiet of the team is the strength of the institution. Relevance expired before processing resumed.
+The sacrificial quiet of the team is the strength of the institution.
 
 
 
-Praise the team that delivers more while asking for less. The system kept the ritual and misplaced the function.
+Praise the team that delivers more while asking for less.
 
 
 
-Character is built in the silence between incidents. Silence entered the record with full procedural honors.
+Character is built in the silence between incidents.
 
 
 
-Continuity is the only value system that survives review. Administrative clarity arrived after usefulness had departed.
+Continuity is the only value system that survives review.
 
 ## Related Haikus
 

@@ -9,15 +9,15 @@ tags: ["aphorisms", "empathegy", "ritual", "lodge", "witness", "warmth-launderin
 # Ritual Lodge Interface Aphorisms
 
 
-Institutions often need a room before they can admit they lack a remedy. Relevance expired before processing resumed.
+Institutions often need a room before they can admit they lack a remedy.
 
 
 
-*Warmth laundering*: a room feels caring enough that no one asks whether relief occurred. The system kept the ritual and misplaced the function.
+*Warmth laundering*: a room feels caring enough that no one asks whether relief occurred.
 
 
 
-Witnessing transforms private burden into institutional presence, but does not guarantee leverage. Silence entered the record with full procedural honors.
+Witnessing transforms private burden into institutional presence, but does not guarantee leverage.
 
 
 

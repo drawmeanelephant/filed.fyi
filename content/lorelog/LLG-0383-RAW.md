@@ -38,11 +38,11 @@ The abstract contained no scope statement, no renewal date, and no legible signa
 
 
 
-The witnessing body could verify the mark but not the basis on which it had once been allowed to witness. Relevance expired before processing resumed.
+The witnessing body could verify the mark but not the basis on which it had once been allowed to witness.
 
 
 
-Public-facing confidence language should avoid the word independent. The system kept the ritual and misplaced the function.
+Public-facing confidence language should avoid the word independent.
 
 
 

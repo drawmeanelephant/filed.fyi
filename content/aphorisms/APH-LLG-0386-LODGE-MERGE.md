@@ -9,15 +9,15 @@ tags: ["aphorisms", "lodge-merge", "attendance-rolls", "memorial-quorum", "peatw
 # Chapter Consolidation Aphorisms
 
 
-Legacy attendance rolls continued recognizing members under both seals for commemorative purposes. The form remained intact. The situation did not.
+Legacy attendance rolls continued recognizing members under both seals for commemorative purposes.
 
 
 
-Attendance survives merger; identity survives lamination. Meaning adjusted around the winning selector.
+Attendance survives merger; identity survives lamination.
 
 
 
-The memorial quorum ledger: counting those who would have come if they could. Relief remained outside scope.
+The memorial quorum ledger: counting those who would have come if they could.
 
 
 

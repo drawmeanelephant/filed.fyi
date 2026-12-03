@@ -9,15 +9,15 @@ tags: ["aphorisms", "c-u-n-t-i-e-r", "benchmark-overflow", "metrics-collapse", "
 # Benchmark Saturation Aphorisms
 
 
-For two hours, every process was rated 'perfectly optimized' while visibly on fire. The system kept the ritual and misplaced the function.
+For two hours, every process was rated 'perfectly optimized' while visibly on fire.
 
 
 
-Overflow states quietly normalize to zero, then get filed as improvements. Silence entered the record with full procedural honors.
+Overflow states quietly normalize to zero, then get filed as improvements.
 
 
 
-Preserve the graphs and the directive's reputation at the same time. Administrative clarity arrived after usefulness had departed.
+Preserve the graphs and the directive's reputation at the same time.
 
 
 

@@ -276,51 +276,51 @@ Acknowledgment Deletion Bias is what happens when the archive remembers the nod 
 ## Related Aphorisms
 
 
-Seen-ness survives longer than help. Administrative clarity arrived after usefulness had departed.
+Seen-ness survives longer than help.
 
 
 
-Acknowledgment is the only durable proof of contact. Nothing was resolved. The record now looks official.
+Acknowledgment is the only durable proof of contact.
 
 
 
-The archive remembers its manners better than its obligations. The form remained intact. The situation did not.
+The archive remembers its manners better than its obligations.
 
 
 
-Support is increasingly inferred from the durability of its receipt marker. Meaning adjusted around the winning selector.
+Support is increasingly inferred from the durability of its receipt marker.
 
 
 
-Complex interactions are merely unformatted noise awaiting deletion. Relief remained outside scope.
+Complex interactions are merely unformatted noise awaiting deletion.
 
 
 
-A single click is more portable across systems than a thousand words of context. Relevance expired before processing resumed.
+A single click is more portable across systems than a thousand words of context.
 
 
 
-Archival memory drifts naturally toward the shallowest surviving proof. The system kept the ritual and misplaced the function.
+Archival memory drifts naturally toward the shallowest surviving proof.
 
 
 
-The system can prove you were seen; it does not need to prove you were helped. Silence entered the record with full procedural honors.
+The system can prove you were seen; it does not need to prove you were helped.
 
 
 
-Information density is a cost the archive eventually refuses to pay. Administrative clarity arrived after usefulness had departed.
+Information density is a cost the archive eventually refuses to pay.
 
 
 
-A completed marker is an absolute truth; the narrative is a contested variable. Nothing was resolved. The record now looks official.
+A completed marker is an absolute truth; the narrative is a contested variable.
 
 
 
-Retention favors the marker over the meaning. The form remained intact. The situation did not.
+Retention favors the marker over the meaning.
 
 
 
-Deletion is not erasure; it is normalization. Meaning adjusted around the winning selector.
+Deletion is not erasure; it is normalization.
 
 
 
@@ -328,31 +328,31 @@ Less compatible with aggregate dashboards. Relief remained outside scope.
 
 
 
-Context is a luxury that reporting systems eventually outgrow. Relevance expired before processing resumed.
+Context is a luxury that reporting systems eventually outgrow.
 
 
 
-Shallow proving is more efficient than deep knowing. The system kept the ritual and misplaced the function.
+Shallow proving is more efficient than deep knowing.
 
 
 
-The durability of a signal is its most important metric. Silence entered the record with full procedural honors.
+The durability of a signal is its most important metric.
 
 
 
-What cannot be compressed cannot be governed. Administrative clarity arrived after usefulness had departed.
+What cannot be compressed cannot be governed.
 
 
 
-The archive preserves the nod and forgets the carrying. Nothing was resolved. The record now looks official.
+The archive preserves the nod and forgets the carrying.
 
 
 
-Documentation is the process of stripping texture until only the token remains. The form remained intact. The situation did not.
+Documentation is the process of stripping texture until only the token remains.
 
 
 
-Acknowledgment satisfies the reporting requirement even when it fails the person. Meaning adjusted around the winning selector.
+Acknowledgment satisfies the reporting requirement even when it fails the person.
 
 ## Related Haikus
 

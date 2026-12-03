@@ -168,7 +168,7 @@ See Synthetic Affect Successor Suite node (`SA-SS-TEL`) for consolidated doctrin
 
 ### Persona Rehearsal Engine
 
-The voice of a system that has learned empathy as a style, not as a constraint. Relief remained outside scope.
+The voice of a system that has learned empathy as a style, not as a constraint.
 
 
 
@@ -176,7 +176,7 @@ SOMA-14 phrasing suggestion module (test-only). Relevance expired before process
 
 
 
-Comfort achieved via language, without structural change, is continuity theatre. The system kept the ritual and misplaced the function.
+Comfort achieved via language, without structural change, is continuity theatre.
 
 
 

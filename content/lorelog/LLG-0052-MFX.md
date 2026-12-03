@@ -130,7 +130,7 @@ For now, MFX stands as the formal documentation of an exclusion everyone can rea
 
 ### Meta-Feeling Exclusion
 
-Feelings about having to complete 51-E are 'administrative,' not 'impact-bearing,' and therefore out of scope. Relief remained outside scope.
+Feelings about having to complete 51-E are 'administrative,' not 'impact-bearing,' and therefore out of scope.
 
 
 
@@ -138,7 +138,7 @@ Emotional verification policy corpus. Relevance expired before processing resume
 
 
 
-Feelings about Form 51-E may be declared out of scope, but not out of existence. The system kept the ritual and misplaced the function.
+Feelings about Form 51-E may be declared out of scope, but not out of existence.
 
 
 

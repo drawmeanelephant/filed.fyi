@@ -9,15 +9,15 @@ tags: ["aphorisms", "gratitude", "telemetry", "scarcity", "misclassification"]
 # Gratitude Telemetry Aphorisms
 
 
-Institutions are easily *flattered* by being thanked. Silence entered the record with full procedural honors.
+Institutions are easily *flattered* by being thanked.
 
 
 
-*Scarcity brightening*: minimal help appears more effective than it is because scarcity amplifies appreciation. Administrative clarity arrived after usefulness had departed.
+*Scarcity brightening*: minimal help appears more effective than it is because scarcity amplifies appreciation.
 
 
 
-A thank-you signal does not mean the sender was helped enough. Nothing was resolved. The record now looks official.
+A thank-you signal does not mean the sender was helped enough.
 
 
 

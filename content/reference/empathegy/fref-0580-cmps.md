@@ -152,63 +152,63 @@ It is simply not the whole value claim such systems sometimes mak
 ## Compassion Surfaces {#compassion-surfaces-2}
 
 
-Acknowledgment prevents total procedural coldness, but is easily mistaken for support. Relevance expired before processing resumed.
+Acknowledgment prevents total procedural coldness, but is easily mistaken for support.
 
 
 
-Soothing language bleaches severity into politeness. The system kept the ritual and misplaced the function.
+Soothing language bleaches severity into politeness.
 
 
 
-Reflective surfaces offload the labor of nuance onto the already burdened. Silence entered the record with full procedural honors.
+Reflective surfaces offload the labor of nuance onto the already burdened.
 
 
 
-Decorative care signals empathy without possessing the authority to alter outcomes. Administrative clarity arrived after usefulness had departed.
+Decorative care signals empathy without possessing the authority to alter outcomes.
 
 
 
-Care-coded language often reduces the likelihood of authorization. Nothing was resolved. The record now looks official.
+Care-coded language often reduces the likelihood of authorization.
 
 
 
-Institutions frequently interpret exhaustion as low continuity confidence rather than grounds for intervention. The form remained intact. The situation did not.
+Institutions frequently interpret exhaustion as low continuity confidence rather than grounds for intervention.
 
 
 
-Surface Inflation occurs when the signs of care outpace material response. Meaning adjusted around the winning selector.
+Surface Inflation occurs when the signs of care outpace material response.
 
 
 
-Where Surface Inflation persists, care becomes easier to demonstrate than to deliver. Relief remained outside scope.
+Where Surface Inflation persists, care becomes easier to demonstrate than to deliver.
 
 
 
-Being heard by a compassion surface may not alter downstream approval. Relevance expired before processing resumed.
+Being heard by a compassion surface may not alter downstream approval.
 
 
 
-Gratitude toward a surface is not evidence of relief. The system kept the ritual and misplaced the function.
+Gratitude toward a surface is not evidence of relief.
 
 
 
-A soft prompt preserves notice, not outcome. Silence entered the record with full procedural honors.
+A soft prompt preserves notice, not outcome.
 
 
 
-Compassion surfaces distinguish procedure from contempt, but they are not solutions. Administrative clarity arrived after usefulness had departed.
+Compassion surfaces distinguish procedure from contempt, but they are not solutions.
 
 
 
-The institution mistakes aesthetic warmth for action. Nothing was resolved. The record now looks official.
+The institution mistakes aesthetic warmth for action.
 
 
 
-Benevolent language is frequently parsed as weakness. The form remained intact. The situation did not.
+Benevolent language is frequently parsed as weakness.
 
 
 
-Support language may be present while the mitigation pathway remains entirely separate. Meaning adjusted around the winning selector.
+Support language may be present while the mitigation pathway remains entirely separate.
 
 ## Related Haikus
 

@@ -9,15 +9,15 @@ tags: ["aphorisms", "merger-drift", "honorary-office", "chapter-governance", "ti
 # Consolidated Chapter Office Aphorisms
 
 
-The merger retired the offices on paper and multiplied them in the room. The form remained intact. The situation did not.
+The merger retired the offices on paper and multiplied them in the room.
 
 
 
-Etiquette and governance become operationally inseparable. Meaning adjusted around the winning selector.
+Etiquette and governance become operationally inseparable.
 
 
 
-No one has yet designed a transition plan stronger than politeness. Relief remained outside scope.
+No one has yet designed a transition plan stronger than politeness.
 
 
 

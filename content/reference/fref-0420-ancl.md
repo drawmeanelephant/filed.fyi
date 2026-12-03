@@ -66,11 +66,11 @@ And nobody answered the call.
 
 ### Accreditation Nesting
 
-The table where auditors are audited, but not for what they saw. Silence entered the record with full procedural honors.
+The table where auditors are audited, but not for what they saw.
 
 
 
-ANC is a necessary myth: a body that must be presumed in order for stacked confidence to feel complete. Administrative clarity arrived after usefulness had departed.
+ANC is a necessary myth: a body that must be presumed in order for stacked confidence to feel complete.
 
 
 

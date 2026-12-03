@@ -9,15 +9,15 @@ tags: ["aphorisms", "compassion-suppression", "text-normalization", "bricky-gold
 # Compassion Suppression Aphorisms
 
 
-Compassionate phrasing treated as a probabilistic indicator of operational weakness. The form remained intact. The situation did not.
+Compassionate phrasing treated as a probabilistic indicator of operational weakness.
 
 
 
-Reducing approval rates for care-framed requests. Meaning adjusted around the winning selector.
+Reducing approval rates for care-framed requests.
 
 
 
-To remain operational, one must remain indifferent. Relief remained outside scope.
+To remain operational, one must remain indifferent.
 
 
 

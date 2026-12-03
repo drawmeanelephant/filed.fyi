@@ -9,15 +9,15 @@ tags: ["aphorisms", "healthy-intervals", "assurance-artifacts", "continuity", "o
 # Healthy Interval Aphorisms
 
 
-Healthy Interval Artifacts are how institutions teach time to look *kinder* than it felt. The system kept the ritual and misplaced the function.
+Healthy Interval Artifacts are how institutions teach time to look *kinder* than it felt.
 
 
 
-An interval may be calm. An interval may also merely *look governable*. Silence entered the record with full procedural honors.
+An interval may be calm. An interval may also merely *look governable*.
 
 
 
-The artifact does not need to prove health; it needs only to make health the easiest available reading. Administrative clarity arrived after usefulness had departed.
+The artifact does not need to prove health; it needs only to make health the easiest available reading.
 
 
 

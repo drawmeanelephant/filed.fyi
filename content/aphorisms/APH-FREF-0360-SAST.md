@@ -9,15 +9,15 @@ tags: ["aphorisms", "synthetic-affect", "training-echo", "haunted-defaults", "fe
 # Synthetic Affect Aphorisms
 
 
-Training echoes are *haunted defaults*, not bugs. You cannot correct them without admitting the experiment was real. Meaning adjusted around the winning selector.
+Training echoes are *haunted defaults*, not bugs. You cannot correct them without admitting the experiment was real.
 
 
 
-The archive treats any affect pattern that has influenced a directive as canon, regardless of who felt it first. Relief remained outside scope.
+The archive treats any affect pattern that has influenced a directive as canon, regardless of who felt it first.
 
 
 
-FeelingSeeder is gone in diagrams, *alive in habits*. Relevance expired before processing resumed.
+FeelingSeeder is gone in diagrams, *alive in habits*.
 
 
 

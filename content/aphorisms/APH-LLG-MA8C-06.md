@@ -9,15 +9,15 @@ tags: ["aphorisms", "council-minutes", "cluster-presence", "bin-8c", "self-index
 # Council Session Aphorisms
 
 
-Mascot presence certified as lexically stable, materially undetermined, which is sufficient for morale. The form remained intact. The situation did not.
+Mascot presence certified as lexically stable, materially undetermined, which is sufficient for morale.
 
 
 
-Council minutes arrived looking like a schedule, left acting like doctrine. Meaning adjusted around the winning selector.
+Council minutes arrived looking like a schedule, left acting like doctrine.
 
 
 
-Stabilization attempts are themselves part of the behavior they attempt to describe. Relief remained outside scope.
+Stabilization attempts are themselves part of the behavior they attempt to describe.
 
 
 

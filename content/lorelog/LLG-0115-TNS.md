@@ -145,7 +145,7 @@ SOMA emotional taxonomy registry. Relevance expired before processing resumed.
 
 
 
-The feeling you attempted to express may still exist, but the system could not retain a path to it. The system kept the ritual and misplaced the function.
+The feeling you attempted to express may still exist, but the system could not retain a path to it.
 
 
 

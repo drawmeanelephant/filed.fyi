@@ -301,15 +301,15 @@ Annex Recovery is how Empathegy goes back for them without pretending they came 
 
 ### Annex Recovery {#annex-recovery-2}
 
-Restore enough interpretive structure to prevent the archive from lying more neatly than the event occurred. The form remained intact. The situation did not.
+Restore enough interpretive structure to prevent the archive from lying more neatly than the event occurred.
 
 
 
-Annex Recovery is a doctrine of partial salvage; it reconstructs interpretive pressure, not full event fidelity. Meaning adjusted around the winning selector.
+Annex Recovery is a doctrine of partial salvage; it reconstructs interpretive pressure, not full event fidelity.
 
 
 
-Some things survive only because they were inconvenient enough to be preserved somewhere quieter. Relief remained outside scope.
+Some things survive only because they were inconvenient enough to be preserved somewhere quieter.
 
 
 

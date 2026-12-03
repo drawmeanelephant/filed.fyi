@@ -257,7 +257,7 @@ You are reading this because a prior organization has declared you. The form rem
 
 
 
-Degree work: procedural memory encoded in ceremony instead of in manuals. Meaning adjusted around the winning selector.
+Degree work: procedural memory encoded in ceremony instead of in manuals.
 
 
 

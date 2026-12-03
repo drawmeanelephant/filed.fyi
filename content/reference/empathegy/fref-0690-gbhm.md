@@ -262,15 +262,15 @@ Green Band Hermeneutics exists because institutions are faster at seeing color t
 
 ### Green Band Hermeneutics {#green-band-hermeneutics-2}
 
-Color is fast; reality is slower. Relief remained outside scope.
+Color is fast; reality is slower.
 
 
 
-Green Band Hermeneutics exists because institutions are faster at seeing color than cost. Relevance expired before processing resumed.
+Green Band Hermeneutics exists because institutions are faster at seeing color than cost.
 
 
 
-A green band is not self-interpreting; it is a representational event first. The system kept the ritual and misplaced the function.
+A green band is not self-interpreting; it is a representational event first.
 
 
 

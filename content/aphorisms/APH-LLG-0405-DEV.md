@@ -9,15 +9,15 @@ tags: ["aphorisms", "glp", "deviation-recursion", "form-version-rot", "self-cita
 # Meta-Deviation Aphorisms
 
 
-The forms are not fine. The forms are always not fine. The form remained intact. The situation did not.
+The forms are not fine. The forms are always not fine.
 
 
 
-Information is right, but the vessel is expired. Approved anyway. Meaning adjusted around the winning selector.
+Information is right, but the vessel is expired. Approved anyway.
 
 
 
-Recursion as a form of compliance. Relief remained outside scope.
+Recursion as a form of compliance.
 
 
 

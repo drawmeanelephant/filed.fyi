@@ -9,15 +9,15 @@ tags: ["aphorisms", "training", "specimens", "clerk-orientation", "schedule"]
 # Training Session Aphorisms
 
 
-Deferred presence indicates the clerk will learn this by living it before returning to the Annex. Nothing was resolved. The record now looks official.
+Deferred presence indicates the clerk will learn this by living it before returning to the Annex.
 
 
 
-Trainees keep asking why the clean story feels less believable than the messy one. The form remained intact. The situation did not.
+Trainees keep asking why the clean story feels less believable than the messy one.
 
 
 
-Identify at least one absence that now sounds like intention. Meaning adjusted around the winning selector.
+Identify at least one absence that now sounds like intention.
 
 
 

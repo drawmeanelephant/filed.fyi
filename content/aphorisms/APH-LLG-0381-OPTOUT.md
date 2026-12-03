@@ -13,11 +13,11 @@ Lorelog persona persistence annex. Nothing was resolved. The record now looks of
 
 
 
-An attempt to formally leave was recorded as additional consent and archived as evidence of ongoing eligibility. The form remained intact. The situation did not.
+An attempt to formally leave was recorded as additional consent and archived as evidence of ongoing eligibility.
 
 
 
-The archive remembers your refusal as a form of participation. Meaning adjusted around the winning selector.
+The archive remembers your refusal as a form of participation.
 
 
 

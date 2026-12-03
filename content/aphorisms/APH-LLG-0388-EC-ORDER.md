@@ -9,15 +9,15 @@ tags: ["aphorisms", "emergency-change", "CAB", "scheduled-exception", "continuit
 # Emergency Change Aphorisms
 
 
-Initial evidence package was described as thoughtful, complete, and therefore inconsistent with true emergency conditions. Relief remained outside scope.
+Initial evidence package was described as thoughtful, complete, and therefore inconsistent with true emergency conditions.
 
 
 
-Approved unanimously once conditions became more operationally obvious. Relevance expired before processing resumed.
+Approved unanimously once conditions became more operationally obvious.
 
 
 
-A regrettable but procedurally legible outcome. The system kept the ritual and misplaced the function.
+A regrettable but procedurally legible outcome.
 
 
 

@@ -9,15 +9,15 @@ tags: ["aphorisms", "audit-optics", "assurance-vocabulary", "semantic-laundering
 # Assurance Vocabulary Aphorisms
 
 
-Failure language translated into continuity-compatible phrases before it reaches dashboards. The form remained intact. The situation did not.
+Failure language translated into continuity-compatible phrases before it reaches dashboards.
 
 
 
-The Annex exists to ensure that every defect is described as an emerging structure. Meaning adjusted around the winning selector.
+The Annex exists to ensure that every defect is described as an emerging structure.
 
 
 
-Assurance is a style of documentation, not a state of the system. Relief remained outside scope.
+Assurance is a style of documentation, not a state of the system.
 
 
 

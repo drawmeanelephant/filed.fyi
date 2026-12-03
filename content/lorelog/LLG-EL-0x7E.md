@@ -124,11 +124,11 @@ A lore entry capturing the crisp, jargon‑dense, matrixed, ritualistic tone of 
 
 
 
-The Labyrinth Rite does not guarantee transformation; it guarantees traceability. Relevance expired before processing resumed.
+The Labyrinth Rite does not guarantee transformation; it guarantees traceability.
 
 
 
-Organizational entropy converted into a repeatable transformation narrative that files itself into the archive. The system kept the ritual and misplaced the function.
+Organizational entropy converted into a repeatable transformation narrative that files itself into the archive.
 
 
 

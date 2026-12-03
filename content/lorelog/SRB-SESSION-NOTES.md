@@ -67,7 +67,7 @@ The Bloc will meet again if the numbers refuse to move.
 
 ### Scan Reinterpretation Session
 
-Missing is not wrong; missing is a number that has not decided what it wants to be. Relevance expired before processing resumed.
+Missing is not wrong; missing is a number that has not decided what it wants to be.
 
 
 
@@ -75,7 +75,7 @@ Missing is not wrong; missing is a number that has not decided what it wants to 
 
 
 
-No reconciliation event was required within the observed stability period. Silence entered the record with full procedural honors.
+No reconciliation event was required within the observed stability period.
 
 
 

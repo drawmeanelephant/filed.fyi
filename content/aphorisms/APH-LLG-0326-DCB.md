@@ -9,15 +9,15 @@ tags: ["aphorisms", "soma-directive", "coma-directive", "classification-rot", "a
 # Directive Citation Aphorisms
 
 
-Uninterrupted activity admitted as evidence of emotional accommodation. Silence entered the record with full procedural honors.
+Uninterrupted activity admitted as evidence of emotional accommodation.
 
 
 
-Evidence learned to agree with itself before being read. Administrative clarity arrived after usefulness had departed.
+Evidence learned to agree with itself before being read.
 
 
 
-Identical compliance markers auto-resolve as emotional equivalence under load. Nothing was resolved. The record now looks official.
+Identical compliance markers auto-resolve as emotional equivalence under load.
 
 
 

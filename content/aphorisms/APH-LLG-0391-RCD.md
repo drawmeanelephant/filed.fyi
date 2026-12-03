@@ -9,15 +9,15 @@ tags: ["aphorisms", "ribbon-cutting", "chamber-of-commerce", "artifact-custody",
 # Ribbon Custody Aphorisms
 
 
-Continuity was being claimed by memory rather than fabric length. The form remained intact. The situation did not.
+Continuity was being claimed by memory rather than fabric length.
 
 
 
-Commemoratively continuous rather than original. Meaning adjusted around the winning selector.
+Commemoratively continuous rather than original.
 
 
 
-Civic optimism had collapsed artifact custody into narrative convenience. Relief remained outside scope.
+Civic optimism had collapsed artifact custody into narrative convenience.
 
 
 

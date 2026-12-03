@@ -9,11 +9,11 @@ tags: ["aphorisms", "annex-truth", "margins", "witness", "demoted-necessity"]
 # Annex Truth Aphorisms
 
 
-Annex Truth is what an institution does when it cannot afford total *honesty* and cannot tolerate total *erasure*. Relevance expired before processing resumed.
+Annex Truth is what an institution does when it cannot afford total *honesty* and cannot tolerate total *erasure*.
 
 
 
-Annex Truth is not decorative commentary. It is *demoted necessity*. The system kept the ritual and misplaced the function.
+Annex Truth is not decorative commentary. It is *demoted necessity*.
 
 
 

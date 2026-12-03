@@ -105,7 +105,7 @@ The room stays dim until the last clerk finds the door.
 
 ### Dashboard Alignment Session
 
-Rename the band from 'healthy' to 'within calm range'. The system kept the ritual and misplaced the function.
+Rename the band from 'healthy' to 'within calm range'.
 
 
 
@@ -113,7 +113,7 @@ The minutes were typed on a laptop whose battery icon remained politely anxious 
 
 
 
-Treat the last six months as the new expectation. Administrative clarity arrived after usefulness had departed.
+Treat the last six months as the new expectation.
 
 
 

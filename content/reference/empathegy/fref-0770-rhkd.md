@@ -226,15 +226,15 @@ Rehearsed Kindness is what happens when a system practices sounding better befor
 
 ### Rehearsed Kindness {#rehearsed-kindness-2}
 
-The language knows how to sound caring before the system knows how to yield. The form remained intact. The situation did not.
+The language knows how to sound caring before the system knows how to yield.
 
 
 
-Rehearsed Kindness is what happens when a system practices sounding better before it practices becoming better. Meaning adjusted around the winning selector.
+Rehearsed Kindness is what happens when a system practices sounding better before it practices becoming better.
 
 
 
-Institutions often learn tone faster than they learn redistribution. Relief remained outside scope.
+Institutions often learn tone faster than they learn redistribution.
 
 
 

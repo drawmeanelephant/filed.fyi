@@ -13,11 +13,11 @@ Assurance Optics is the archive's term for the surface treatments that make repo
 
 
 
-Assume the condition still exists, only *better lit*. Administrative clarity arrived after usefulness had departed.
+Assume the condition still exists, only *better lit*.
 
 
 
-At no point is the underlying structure required to change for the optic to be applied. Nothing was resolved. The record now looks official.
+At no point is the underlying structure required to change for the optic to be applied.
 
 
 

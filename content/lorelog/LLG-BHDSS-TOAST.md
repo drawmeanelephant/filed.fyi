@@ -70,15 +70,15 @@ The archive keeps BHDSS alive as a quasi-mascot of caution: not because it is ex
 
 ### BHDSS Toast Overflow
 
-Civility can be weaponized by accident. Meaning adjusted around the winning selector.
+Civility can be weaponized by accident.
 
 
 
-The more the system apologized, the less human operators perceived urgency. Relief remained outside scope.
+The more the system apologized, the less human operators perceived urgency.
 
 
 
-Apology without clarity becomes a sociotechnical liability. Relevance expired before processing resumed.
+Apology without clarity becomes a sociotechnical liability.
 
 
 

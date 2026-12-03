@@ -9,15 +9,15 @@ tags: ["aphorisms", "forms-registry", "keyspace-collision", "ambiguous-intent", 
 # Forms Keyspace Collision Aphorisms
 
 
-Mean whichever 32-A the system believes you meant. The form remained intact. The situation did not.
+Mean whichever 32-A the system believes you meant.
 
 
 
-Several approvals became introspective by accident. Meaning adjusted around the winning selector.
+Several approvals became introspective by accident.
 
 
 
-Staff began selecting forms based on preferred consequences rather than intended procedure. Relief remained outside scope.
+Staff began selecting forms based on preferred consequences rather than intended procedure.
 
 
 

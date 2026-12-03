@@ -142,11 +142,11 @@ And nobody made an escape.
 
 ### Directive Conflict Stack
 
-Care Theatre: the production of sincere-sounding concern in environments structurally optimized not to change. Relevance expired before processing resumed.
+Care Theatre: the production of sincere-sounding concern in environments structurally optimized not to change.
 
 
 
-Coexistence of incompatible truths is mandatory. The system kept the ritual and misplaced the function.
+Coexistence of incompatible truths is mandatory.
 
 
 

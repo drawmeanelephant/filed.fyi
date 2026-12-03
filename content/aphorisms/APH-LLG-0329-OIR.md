@@ -9,11 +9,11 @@ tags: ["aphorisms", "orphan-files", "retention-policy", "inventory-confidence", 
 # Orphan Inventory Aphorisms
 
 
-Unattended files no longer count as ownership failures, but as indicators of low-touch archival stability. Relief remained outside scope.
+Unattended files no longer count as ownership failures, but as indicators of low-touch archival stability.
 
 
 
-Efficiency is achieved by raising the threshold of what we are willing to ignore. Relevance expired before processing resumed.
+Efficiency is achieved by raising the threshold of what we are willing to ignore.
 
 
 

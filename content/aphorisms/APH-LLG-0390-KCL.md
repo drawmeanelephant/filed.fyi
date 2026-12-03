@@ -9,15 +9,15 @@ tags: ["aphorisms", "auxiliary-labor", "gratitude-drift", "kitchen-rot", "memori
 # Kitchen Credit Persistence Aphorisms
 
 
-The books became better at preserving esteem than tracking labor. The form remained intact. The situation did not.
+The books became better at preserving esteem than tracking labor.
 
 
 
-Grief expressed as metadata. Meaning adjusted around the winning selector.
+Grief expressed as metadata.
 
 
 
-Are corrected cards worth making the room feel less held? Relief remained outside scope.
+Are corrected cards worth making the room feel less held?
 
 
 

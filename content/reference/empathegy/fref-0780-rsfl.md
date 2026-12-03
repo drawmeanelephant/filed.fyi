@@ -279,15 +279,15 @@ Empathegy files the language and keeps the fact missing on purpose.
 
 ### Rest-Shaped Feelings {#rest-shaped-feelings-2}
 
-Rest-Shaped Feeling: what an institution grants when it can bear the language of rest more easily than the fact of it. Administrative clarity arrived after usefulness had departed.
+Rest-Shaped Feeling: what an institution grants when it can bear the language of rest more easily than the fact of it.
 
 
 
-Institutions frequently validate exhaustion more readily than they permit interruption. Nothing was resolved. The record now looks official.
+Institutions frequently validate exhaustion more readily than they permit interruption.
 
 
 
-Recurrence later reveals that nothing rested except the language. The form remained intact. The situation did not.
+Recurrence later reveals that nothing rested except the language.
 
 
 

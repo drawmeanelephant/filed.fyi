@@ -9,15 +9,15 @@ tags: ["aphorisms", "aesthetic", "imitation", "legibility", "survival"]
 # Aesthetic Survival Aphorisms
 
 
-Recognizable form outranks original form whenever recognizability improves review survival. Silence entered the record with full procedural honors.
+Recognizable form outranks original form whenever recognizability improves review survival.
 
 
 
-Originality may be admired. *Legibility* is what gets routed. Administrative clarity arrived after usefulness had departed.
+Originality may be admired. *Legibility* is what gets routed.
 
 
 
-The dashboard and the polished interface are siblings; both extract legibility from mess. Nothing was resolved. The record now looks official.
+The dashboard and the polished interface are siblings; both extract legibility from mess.
 
 
 

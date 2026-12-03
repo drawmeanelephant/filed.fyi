@@ -230,7 +230,7 @@ See Synthetic Affect Successor Suite node (SA‑SS‑TEL) for consolidated doctr
 
 ### SOMA–COMA Cross-Audit
 
-Experiment expected to last four simulated days. No one can agree when, or if, they ended. Relief remained outside scope.
+Experiment expected to last four simulated days. No one can agree when, or if, they ended.
 
 
 
@@ -238,7 +238,7 @@ COMA continuity ledger (sandbox shard). Relevance expired before processing resu
 
 
 
-An experiment whose results were inconclusive but adopted anyway. The system kept the ritual and misplaced the function.
+An experiment whose results were inconclusive but adopted anyway.
 
 
 

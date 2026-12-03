@@ -9,15 +9,15 @@ tags: ["aphorisms", "lintcore", "gratitude-signal", "telemetry-rot", "metrics-th
 # Gratitude Telemetry Aphorisms
 
 
-Credits self-reported utilization, not value. Administrative clarity arrived after usefulness had departed.
+Credits self-reported utilization, not value.
 
 
 
-Artifacts that gain interpretive density after generation do not retroactively validate the expenditure that produced them. Nothing was resolved. The record now looks official.
+Artifacts that gain interpretive density after generation do not retroactively validate the expenditure that produced them.
 
 
 
-Establishing a parallel, non-metricized sandbox for exploratory verse that does not back-propagate into credit telemetry. The form remained intact. The situation did not.
+Establishing a parallel, non-metricized sandbox for exploratory verse that does not back-propagate into credit telemetry.
 
 
 

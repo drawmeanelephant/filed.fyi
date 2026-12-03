@@ -9,7 +9,7 @@ tags: ["aphorisms", "silent-interval", "dual-certification", "continuity-theatre
 # Dual-Certification Aphorisms
 
 
-Green bars can hide red feelings. Nothing was resolved. The record now looks official.
+Green bars can hide red feelings.
 
 
 

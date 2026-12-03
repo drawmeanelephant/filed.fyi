@@ -161,11 +161,11 @@ The dust was swept slowly away.
 
 ### Scan Reinterpretation Practice
 
-Scanners report what is. The Bloc suggests how it may safely be said. Meaning adjusted around the winning selector.
+Scanners report what is. The Bloc suggests how it may safely be said.
 
 
 
-Stable curated absence: the difference is not in count, but in where the count is allowed to lead. Relief remained outside scope.
+Stable curated absence: the difference is not in count, but in where the count is allowed to lead.
 
 
 

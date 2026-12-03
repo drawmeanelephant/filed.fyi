@@ -9,20 +9,20 @@ tags: ["aphorisms", "broken-navigation", "sitemap-drift", "index-corruption", "f
 # Sitemap Drift Aphorisms
 
 
-Sitemap entries diverged from content hierarchy while maintaining structural validity. The form remained intact. The situation did not.
+Sitemap entries diverged from content hierarchy while maintaining structural validity.
 
 
 
-Generated paths resolved successfully without reaching intended destinations. Meaning adjusted around the winning selector.
+Generated paths resolved successfully without reaching intended destinations.
 
 
 
-Navigation was certified as correct in the narrow sense that it continued elsewhere. Relief remained outside scope.
+Navigation was certified as correct in the narrow sense that it continued elsewhere.
 
 
 
-System audit confirmed zero broken links and zero correct outcomes. Relevance expired before processing resumed.
+System audit confirmed zero broken links and zero correct outcomes.
 
 
 
-Route accuracy was asserted by the system and remains undemonstrable by users. The system kept the ritual and misplaced the function.
+Route accuracy was asserted by the system and remains undemonstrable by users.

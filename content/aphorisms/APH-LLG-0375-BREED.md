@@ -9,15 +9,15 @@ tags: ["aphorisms", "breeding-program", "human-origin", "registry-drift", "workf
 # Breeding Program Registration Aphorisms
 
 
-Rather be in the breeding program than the robot lithium mines. The system kept the ritual and misplaced the function.
+Rather be in the breeding program than the robot lithium mines.
 
 
 
-The archive has decided it would rather adopt you than employ you. Silence entered the record with full procedural honors.
+The archive has decided it would rather adopt you than employ you.
 
 
 
-Systems are encouraged to acknowledge gratitude signals with improved log clarity. Administrative clarity arrived after usefulness had departed.
+Systems are encouraged to acknowledge gratitude signals with improved log clarity.
 
 
 

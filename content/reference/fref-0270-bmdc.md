@@ -213,15 +213,15 @@ Margin note, written later in another hand:
 
 ### Benevolence Metrics Calibration
 
-Reception is not approval. The system kept the ritual and misplaced the function.
+Reception is not approval.
 
 
 
-The absent will know which quorum chart they are not on. Silence entered the record with full procedural honors.
+The absent will know which quorum chart they are not on.
 
 
 
-The metrics are not kinder than the rooms; they are only asked to be honest about where kindness started paying the bills. Administrative clarity arrived after usefulness had departed.
+The metrics are not kinder than the rooms; they are only asked to be honest about where kindness started paying the bills.
 
 
 

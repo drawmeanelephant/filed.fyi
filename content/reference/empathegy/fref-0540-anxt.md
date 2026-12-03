@@ -296,11 +296,11 @@ Annex Truth is what an institution does when it cannot afford total honesty and 
 
 ### Annex Truth {#annex-truth-2}
 
-Annex Truth is what an institution does when it cannot afford total honesty and cannot tolerate total erasure. Relevance expired before processing resumed.
+Annex Truth is what an institution does when it cannot afford total honesty and cannot tolerate total erasure.
 
 
 
-Annex Truth is not decorative commentary. It is demoted necessity. The system kept the ritual and misplaced the function.
+Annex Truth is not decorative commentary. It is demoted necessity.
 
 
 

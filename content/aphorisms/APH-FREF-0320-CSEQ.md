@@ -9,15 +9,15 @@ tags: ["aphorisms", "equivalency-mapping", "role-translation", "intake-and-induc
 # Cross-System Equivalency Aphorisms
 
 
-Charter: an intake narrative that will be wrong within one cycle. The form remained intact. The situation did not.
+Charter: an intake narrative that will be wrong within one cycle.
 
 
 
-An audit is a *visit from the future*, asking whether you meant to do what you wrote. Meaning adjusted around the winning selector.
+An audit is a *visit from the future*, asking whether you meant to do what you wrote.
 
 
 
-There are no secret handshakes here; there are only forms that behave like handshakes when completed in the *right order*. Relief remained outside scope.
+There are no secret handshakes here; there are only forms that behave like handshakes when completed in the *right order*.
 
 
 

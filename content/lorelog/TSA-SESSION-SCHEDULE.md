@@ -95,15 +95,15 @@ An asterisk appears next to Session D1 on three separate weeks.
 
 ### Training Session Schedule
 
-Deferred presence indicates the clerk will learn this by living it before returning to the Annex. Nothing was resolved. The record now looks official.
+Deferred presence indicates the clerk will learn this by living it before returning to the Annex.
 
 
 
-Trainees keep asking why the clean story feels less believable than the messy one. The form remained intact. The situation did not.
+Trainees keep asking why the clean story feels less believable than the messy one.
 
 
 
-Identify at least one absence that now sounds like intention. Meaning adjusted around the winning selector.
+Identify at least one absence that now sounds like intention.
 
 
 

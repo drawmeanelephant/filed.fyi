@@ -204,15 +204,15 @@ Empathegy preserves the reach and keeps asking what, if anything, it changed.
 
 ### Support Coverage {#support-coverage-2}
 
-Support Coverage is what the institution knows how to count when care is too expensive, too contextual, or too unresolved to certify directly. The form remained intact. The situation did not.
+Support Coverage is what the institution knows how to count when care is too expensive, too contextual, or too unresolved to certify directly.
 
 
 
-Coverage measures availability and recordability; it does not certify consequence. Meaning adjusted around the winning selector.
+Coverage measures availability and recordability; it does not certify consequence.
 
 
 
-Once coverage is graphed, the graph begins attracting institutional belief. Relief remained outside scope.
+Once coverage is graphed, the graph begins attracting institutional belief.
 
 
 

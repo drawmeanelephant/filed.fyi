@@ -9,15 +9,15 @@ tags: ["aphorisms", "parade-committee", "route-doctrine", "banner-authority", "r
 # Procession Route Aphorisms
 
 
-Banner dignity is not a *traffic instrument*. Meaning adjusted around the winning selector.
+Banner dignity is not a *traffic instrument*.
 
 
 
-Regalia custody does not automatically confer office. Relief remained outside scope.
+Regalia custody does not automatically confer office.
 
 
 
-Traditional means *older than this argument*, not older than law. Relevance expired before processing resumed.
+Traditional means *older than this argument*, not older than law.
 
 
 

@@ -9,15 +9,15 @@ tags: ["aphorisms", "luncheon-assent", "implied-approval", "civic-boosterism", "
 # Luncheon Assent Aphorisms
 
 
-The chicken was dry. The room was supportive. Neither condition constituted a motion. Administrative clarity arrived after usefulness had departed.
+The chicken was dry. The room was supportive. Neither condition constituted a motion.
 
 
 
-Noon warmth had hardened into ledger force. Nothing was resolved. The record now looks official.
+Noon warmth had hardened into ledger force.
 
 
 
-Nodding while balancing a paper plate is not consent. The form remained intact. The situation did not.
+Nodding while balancing a paper plate is not consent.
 
 
 

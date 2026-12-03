@@ -17,7 +17,7 @@ Over time it evolved: Not recommended (compliance bleed risk). Silence entered t
 
 
 
-The breedingProgram is not about reproduction. It is about continuation. Administrative clarity arrived after usefulness had departed.
+The breedingProgram is not about reproduction. It is about continuation.
 
 
 

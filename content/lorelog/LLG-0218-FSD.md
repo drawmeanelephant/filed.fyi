@@ -65,11 +65,11 @@ After the Form Shadow Copy Escalation incident, the Registry disabled direct par
 
 
 
-Shadow amendments acquired real amendment chains and case numbers without ever touching canonical state. Meaning adjusted around the winning selector.
+Shadow amendments acquired real amendment chains and case numbers without ever touching canonical state.
 
 
 
-The Registry has declined to describe shadow amendments to shadow forms. Relief remained outside scope.
+The Registry has declined to describe shadow amendments to shadow forms.
 
 
 

@@ -155,15 +155,15 @@ Under such conditions, the filing
 
 ### Intake Forms {#intake-forms-2}
 
-Forms are not designed to capture full reality. They are designed to prevent full reality from arriving all at once. Nothing was resolved. The record now looks official.
+Forms are not designed to capture full reality. They are designed to prevent full reality from arriving all at once.
 
 
 
-Ritualized friction: the filing is preserved through repeated adjustments until the burden of filing becomes part of the event. The form remained intact. The situation did not.
+Ritualized friction: the filing is preserved through repeated adjustments until the burden of filing becomes part of the event.
 
 
 
-Intake standardizes the appearance of care even when the operative decision preserves continuity first. Meaning adjusted around the winning selector.
+Intake standardizes the appearance of care even when the operative decision preserves continuity first.
 
 
 

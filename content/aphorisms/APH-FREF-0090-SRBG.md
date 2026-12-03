@@ -13,11 +13,11 @@ Fold once, keep near the scanner. Administrative clarity arrived after usefulnes
 
 
 
-Hole: only use in conversation. On paper: *curated absence*. Nothing was resolved. The record now looks official.
+Hole: only use in conversation. On paper: *curated absence*.
 
 
 
-Unknown ID: call it 'candidate identifier' until it either attaches or is forgotten. The form remained intact. The situation did not.
+Unknown ID: call it 'candidate identifier' until it either attaches or is forgotten.
 
 
 

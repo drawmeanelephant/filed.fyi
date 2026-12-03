@@ -13,11 +13,11 @@ A witness is what remains when the institution can still say 'we saw it' but can
 
 
 
-Witnessing is the lowest durable form of institutional attention. It does not require remedy. The system kept the ritual and misplaced the function.
+Witnessing is the lowest durable form of institutional attention. It does not require remedy.
 
 
 
-Dignified Non-Resolution: making a non-remedial system less annihilating without pretending it became good. Silence entered the record with full procedural honors.
+Dignified Non-Resolution: making a non-remedial system less annihilating without pretending it became good.
 
 
 

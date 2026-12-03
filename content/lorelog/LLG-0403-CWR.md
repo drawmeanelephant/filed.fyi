@@ -105,7 +105,7 @@ The Bureau closes this docket with a non-binding recommendation:
 
 ### Continuity Worship Rituals
 
-Talking makes us look fragile. Quiet makes us look strong. Relief remained outside scope.
+Talking makes us look fragile. Quiet makes us look strong.
 
 
 
@@ -113,7 +113,7 @@ Reframr participation mood overlay. Relevance expired before processing resumed.
 
 
 
-Survival is not the same thing as uptime. The system kept the ritual and misplaced the function.
+Survival is not the same thing as uptime.
 
 
 

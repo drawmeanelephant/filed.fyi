@@ -9,24 +9,24 @@ tags: ["aphorisms", "civic-benevolence", "lodge-metrics", "honorary-presence", "
 # Benevolence Metrics Aphorisms
 
 
-Civic thanks were reconciled with numerical charts regardless of merit. Silence entered the record with full procedural honors.
+Civic thanks were reconciled with numerical charts regardless of merit.
 
 
 
-Attendance was treated as *moral presence* rather than physical occupancy. Administrative clarity arrived after usefulness had departed.
+Attendance was treated as *moral presence* rather than physical occupancy.
 
 
 
-Ceremonial quorum was introduced to *normalize membership embarrassment*. Nothing was resolved. The record now looks official.
+Ceremonial quorum was introduced to *normalize membership embarrassment*.
 
 
 
-Service credit was decoupled from labor to maintain legacy attribution. The form remained intact. The situation did not.
+Service credit was decoupled from labor to maintain legacy attribution.
 
 
 
-Regalia status was downgraded to symbolic stewardship during authority drift. Meaning adjusted around the winning selector.
+Regalia status was downgraded to symbolic stewardship during authority drift.
 
 
 
-Success was consolidated into steady bands to *suppress wincing*. Relief remained outside scope.
+Success was consolidated into steady bands to *suppress wincing*.

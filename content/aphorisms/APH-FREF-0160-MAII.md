@@ -9,11 +9,11 @@ tags: ["aphorisms", "managed-absence", "internal-index", "substrate", "caar", "a
 # Managed Absence Index Aphorisms
 
 
-Functional ghost: archived failure that *refuses archival containment*. Meaning adjusted around the winning selector.
+Functional ghost: archived failure that *refuses archival containment*.
 
 
 
-Success is defined as 'variance reduction in displayed states,' not reduction in actual dependency on retired artifacts. Relief remained outside scope.
+Success is defined as 'variance reduction in displayed states,' not reduction in actual dependency on retired artifacts.
 
 
 

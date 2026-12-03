@@ -9,15 +9,15 @@ tags: ["aphorisms", "merger-governance", "endorsements", "coexistence-attestatio
 # Co-Existence Endorsement Aphorisms
 
 
-Once five have agreed, coexistence is assumed. Administrative clarity arrived after usefulness had departed.
+Once five have agreed, coexistence is assumed.
 
 
 
-The Bureau asserts that it does not approve coexistence; it merely records that five people have claimed to see it working. Nothing was resolved. The record now looks official.
+The Bureau asserts that it does not approve coexistence; it merely records that five people have claimed to see it working.
 
 
 
-Endorsing in anticipation of formal harmonization. The form remained intact. The situation did not.
+Endorsing in anticipation of formal harmonization.
 
 
 

@@ -19,11 +19,11 @@ In extended reconciliation logs, orphan linkage patterns persist as interpretive
 
 ### Orphan Inventory Reinterpretation {#orphan-inventory-reinterpretation-2}
 
-Unattended files no longer count as ownership failures, but as indicators of low-touch archival stability. Relief remained outside scope.
+Unattended files no longer count as ownership failures, but as indicators of low-touch archival stability.
 
 
 
-Efficiency is achieved by raising the threshold of what we are willing to ignore. Relevance expired before processing resumed.
+Efficiency is achieved by raising the threshold of what we are willing to ignore.
 
 
 

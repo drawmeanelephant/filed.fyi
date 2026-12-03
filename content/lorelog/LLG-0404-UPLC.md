@@ -42,15 +42,15 @@ The peak was classified as a **system background artifact** and excluded from th
 
 ### Unidentified Chromatographic Peak
 
-The blank is supposed to be nothing... I feel the peak understands. The system kept the ritual and misplaced the function.
+The blank is supposed to be nothing... I feel the peak understands.
 
 
 
-Within expected system noise. Silence entered the record with full procedural honors.
+Within expected system noise.
 
 
 
-Every run produces a peak we cannot name, but we have validated our ability to ignore it. Administrative clarity arrived after usefulness had departed.
+Every run produces a peak we cannot name, but we have validated our ability to ignore it.
 
 
 

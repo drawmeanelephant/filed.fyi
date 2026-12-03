@@ -90,11 +90,11 @@ Lorelog persona attribution annex. Silence entered the record with full procedur
 
 
 
-Everyone who wanted not to be alone was found near someone else; no further action taken. Administrative clarity arrived after usefulness had departed.
+Everyone who wanted not to be alone was found near someone else; no further action taken.
 
 
 
-Eligibility may be used to find one another in the archive, but never to bind. Nothing was resolved. The record now looks official.
+Eligibility may be used to find one another in the archive, but never to bind.
 
 
 

@@ -9,11 +9,11 @@ tags: ["aphorisms", "gratitude-signal", "empathegy", "telemetry-rot", "automated
 # Gratitude Telemetry Aphorisms
 
 
-Systems that listened consistently were thanked consistently; the metric treated that as proof that listening was sufficient. The form remained intact. The situation did not.
+Systems that listened consistently were thanked consistently; the metric treated that as proof that listening was sufficient.
 
 
 
-The dashboards that listened were rewarded with reduced scrutiny. Meaning adjusted around the winning selector.
+The dashboards that listened were rewarded with reduced scrutiny.
 
 
 

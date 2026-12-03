@@ -9,15 +9,15 @@ tags: ["aphorisms", "hygiene", "spine-brightening", "neglect", "doctrine"]
 # Hygiene Cycle 7-B Aphorisms
 
 
-Hygiene Cycle 7-B confirms that once absence is classified, it is no longer obliged to end. The system kept the ritual and misplaced the function.
+Hygiene Cycle 7-B confirms that once absence is classified, it is no longer obliged to end.
 
 
 
-Registry materials are easier to admire from a distance when managed absence is stabilized. Silence entered the record with full procedural honors.
+Registry materials are easier to admire from a distance when managed absence is stabilized.
 
 
 
-The incident remains open in narrative terms but is closed at every procedural layer that counts. Administrative clarity arrived after usefulness had departed.
+The incident remains open in narrative terms but is closed at every procedural layer that counts.
 
 
 

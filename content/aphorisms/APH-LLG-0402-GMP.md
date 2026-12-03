@@ -9,15 +9,15 @@ tags: ["aphorisms", "gmp", "negative-control-failure", "label-rot", "release-the
 # Negative Control Aphorisms
 
 
-Simultaneously correct and invalid. The form remained intact. The situation did not.
+Simultaneously correct and invalid.
 
 
 
-The SOP did not specify that the negative control must be negative. Meaning adjusted around the winning selector.
+The SOP did not specify that the negative control must be negative.
 
 
 
-Release-theater: if all steps were performed as written, the result is technically irrelevant. Relief remained outside scope.
+Release-theater: if all steps were performed as written, the result is technically irrelevant.
 
 
 

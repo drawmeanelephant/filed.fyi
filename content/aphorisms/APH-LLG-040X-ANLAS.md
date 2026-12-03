@@ -9,11 +9,11 @@ tags: ["aphorisms", "runtime-injection", "unsanity", "ape-framework", "blue-scre
 # Leopard Blue Screen Aphorisms
 
 
-Leopard did not break the framework. It finally revealed how much of the system the framework had replaced. Relief remained outside scope.
+Leopard did not break the framework. It finally revealed how much of the system the framework had replaced.
 
 
 
-Any daemon that inserts itself into boot-critical paths without a retirement plan is a time-delayed continuity breach. Relevance expired before processing resumed.
+Any daemon that inserts itself into boot-critical paths without a retirement plan is a time-delayed continuity breach.
 
 
 

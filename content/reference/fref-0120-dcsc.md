@@ -94,7 +94,7 @@ While management fired the staff.
 
 ### Success Class Consolidation Card {#success-class-consolidation-card-2}
 
-Do not change the data. Change what counts as the same. Meaning adjusted around the winning selector.
+Do not change the data. Change what counts as the same.
 
 
 
@@ -102,7 +102,7 @@ Change what counts as the same. Relief remained outside scope.
 
 
 
-Processed: item advanced through the pipeline without blocking continuity. Relevance expired before processing resumed.
+Processed: item advanced through the pipeline without blocking continuity.
 
 
 

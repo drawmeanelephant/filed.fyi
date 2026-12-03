@@ -9,15 +9,15 @@ tags: ["aphorisms", "listening-board", "testimony", "intervals", "continuity"]
 # Listening Board Aphorisms
 
 
-Describe what you did to keep things continuous, without that description becoming either a *confession* or a *request*. Relief remained outside scope.
+Describe what you did to keep things continuous, without that description becoming either a *confession* or a *request*.
 
 
 
-Attendance is optional. The minutes are *permanent*. Relevance expired before processing resumed.
+Attendance is optional. The minutes are *permanent*.
 
 
 
-The Listening Board is where everyone agrees something happened and no one agrees what it was. The system kept the ritual and misplaced the function.
+The Listening Board is where everyone agrees something happened and no one agrees what it was.
 
 
 

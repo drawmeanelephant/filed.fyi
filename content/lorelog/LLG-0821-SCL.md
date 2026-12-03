@@ -119,7 +119,7 @@ Appeal is pending; the intervals themselves have already rolled off the live das
 
 ### Silent Interval Recoding
 
-Nothing broke this week, but I would not call it rest. Meaning adjusted around the winning selector.
+Nothing broke this week, but I would not call it rest.
 
 
 
@@ -127,35 +127,35 @@ Silent interval logging service. Relief remained outside scope.
 
 
 
-The Board acknowledges feelings are heard, while the Directive ensures nothing changes. Relevance expired before processing resumed.
+The Board acknowledges feelings are heard, while the Directive ensures nothing changes.
 
 
 
-Quiet was filed as recovery because nothing new broke on paper. The system kept the ritual and misplaced the function.
+Quiet was filed as recovery because nothing new broke on paper.
 
 
 
-Silence between tickets was promoted to evidence of resilience. Silence entered the record with full procedural honors.
+Silence between tickets was promoted to evidence of resilience.
 
 
 
-Interval calm is often just a truce between filing fatigue and fear of escalation. Administrative clarity arrived after usefulness had departed.
+Interval calm is often just a truce between filing fatigue and fear of escalation.
 
 
 
-The chart calls it rest; the bodies call it unreported load. Nothing was resolved. The record now looks official.
+The chart calls it rest; the bodies call it unreported load.
 
 
 
-Silent lanes accumulate stories that never pass through queues. The form remained intact. The situation did not.
+Silent lanes accumulate stories that never pass through queues.
 
 
 
-An interval that felt like holding your breath reads as healthy continuity. Meaning adjusted around the winning selector.
+An interval that felt like holding your breath reads as healthy continuity.
 
 
 
-The less people can afford to complain, the more stability the dashboard detects. Relief remained outside scope.
+The less people can afford to complain, the more stability the dashboard detects.
 
 
 
@@ -163,23 +163,23 @@ The narrative notes were indexed under SOMA's corpus. Relevance expired before p
 
 
 
-In SOMA, the week was heavy; in COMA, it was beautifully uneventful. The system kept the ritual and misplaced the function.
+In SOMA, the week was heavy; in COMA, it was beautifully uneventful.
 
 
 
-Recoding teaches teams to protect the chart from their reality. Silence entered the record with full procedural honors.
+Recoding teaches teams to protect the chart from their reality.
 
 
 
-The interval is archived as success and remembered as barely survivable. Administrative clarity arrived after usefulness had departed.
+The interval is archived as success and remembered as barely survivable.
 
 
 
-Silent intervals appear cheaper than staffed relief until both are backdated as doctrine. Nothing was resolved. The record now looks official.
+Silent intervals appear cheaper than staffed relief until both are backdated as doctrine.
 
 
 
-Stillness is not a metric; it is a decision not to look. The form remained intact. The situation did not.
+Stillness is not a metric; it is a decision not to look.
 
 ## Related Haikus
 

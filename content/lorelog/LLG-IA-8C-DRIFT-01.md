@@ -78,15 +78,15 @@ The resulting directive—**Stabilization Protocol Deferred Pending Stable Inter
 
 ### Bin 8C Interpretive Drift Control
 
-Attempts to stop Bin 8C from behaving have been successfully reclassified as examples of its behavior. Meaning adjusted around the winning selector.
+Attempts to stop Bin 8C from behaving have been successfully reclassified as examples of its behavior.
 
 
 
-Recursive Custody Index: a bin holds what it is given and discovers it rearranged when opened. Relief remained outside scope.
+Recursive Custody Index: a bin holds what it is given and discovers it rearranged when opened.
 
 
 
-Inter-Index Echo: prior indexing outputs hardened into structural residue, re-ingested as content. Relevance expired before processing resumed.
+Inter-Index Echo: prior indexing outputs hardened into structural residue, re-ingested as content.
 
 
 

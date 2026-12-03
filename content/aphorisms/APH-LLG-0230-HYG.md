@@ -13,11 +13,11 @@ The Forms Hygiene Bureau runs a quarterly Hygiene Rite to tidy the catalog: revi
 
 
 
-The registry is now significantly easier to admire from a distance. Relief remained outside scope.
+The registry is now significantly easier to admire from a distance.
 
 
 
-Complaints are low enough to qualify as healthy. Relevance expired before processing resumed.
+Complaints are low enough to qualify as healthy.
 
 
 

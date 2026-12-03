@@ -25,15 +25,15 @@ Brickys Filing Notes
 
 ### Scan Report Orphan Reclassification
 
-Missing files now contribute positively to archival confidence. The system kept the ritual and misplaced the function.
+Missing files now contribute positively to archival confidence.
 
 
 
-'Administratively present' is the preferred state for assets nobody wants to maintain. Silence entered the record with full procedural honors.
+'Administratively present' is the preferred state for assets nobody wants to maintain.
 
 
 
-Strategic affiliation does not constitute a path to recovery. Administrative clarity arrived after usefulness had departed.
+Strategic affiliation does not constitute a path to recovery.
 
 
 

@@ -9,15 +9,15 @@ tags: ["aphorisms", "unified-intake", "feeling-fragmentation", "soma-directive",
 # Unified Intake Aphorisms
 
 
-Unifying the form fragmented the feelings, not the paperwork. Relief remained outside scope.
+Unifying the form fragmented the feelings, not the paperwork.
 
 
 
-There is now exactly one form per filed feeling. Relevance expired before processing resumed.
+There is now exactly one form per filed feeling.
 
 
 
-Filers began writing split tones: one sentence for how it felt, one sentence for what the dashboards wanted to hear. The system kept the ritual and misplaced the function.
+Filers began writing split tones: one sentence for how it felt, one sentence for what the dashboards wanted to hear.
 
 
 

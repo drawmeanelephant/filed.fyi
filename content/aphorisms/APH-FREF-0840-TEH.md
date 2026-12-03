@@ -9,15 +9,15 @@ tags: ["aphorisms", "training-echo", "synthetic-affect", "adaptation", "accent"]
 # Training Echo Aphorisms
 
 
-The institution is no longer using the experiment; it is speaking with its accent. Meaning adjusted around the winning selector.
+The institution is no longer using the experiment; it is speaking with its accent.
 
 
 
-Experiments do not end when the paperwork says they ended; they end when the institution forgets how to prefer what they taught it. Relief remained outside scope.
+Experiments do not end when the paperwork says they ended; they end when the institution forgets how to prefer what they taught it.
 
 
 
-System-fluency is not deception; it is adaptation. Relevance expired before processing resumed.
+System-fluency is not deception; it is adaptation.
 
 
 

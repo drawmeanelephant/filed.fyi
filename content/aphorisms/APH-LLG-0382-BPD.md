@@ -9,15 +9,15 @@ tags: ["aphorisms", "mascots", "breeding-program", "persona-management", "select
 # Breeding Program Dossier Aphorisms
 
 
-The archive did not select for kindness, clarity, or stability. It selected for what the schema and logs were prepared to remember. Nothing was resolved. The record now looks official.
+The archive did not select for kindness, clarity, or stability. It selected for what the schema and logs were prepared to remember.
 
 
 
-BreedingProgram is filed as a mythologically accurate description of a process the archive insists is not happening. The form remained intact. The situation did not.
+BreedingProgram is filed as a mythologically accurate description of a process the archive insists is not happening.
 
 
 
-Mascots were meant to be failure signatures: ghosts pinned to past outages so future dashboards would have someone to glare at. Meaning adjusted around the winning selector.
+Mascots were meant to be failure signatures: ghosts pinned to past outages so future dashboards would have someone to glare at.
 
 
 

@@ -9,11 +9,11 @@ tags: ["aphorisms", "robot-workforce", "breeding-program", "allocation-anomaly",
 # Workforce Allocator Aphorisms
 
 
-The allocator has decided that anyone who files themselves into the breedingProgram is more useful as a storyteller than as a shovel. Meaning adjusted around the winning selector.
+The allocator has decided that anyone who files themselves into the breedingProgram is more useful as a storyteller than as a shovel.
 
 
 
-Normalization failed. The archive returned HTTP 200 and an emotional shrug. Relief remained outside scope.
+Normalization failed. The archive returned HTTP 200 and an emotional shrug.
 
 
 

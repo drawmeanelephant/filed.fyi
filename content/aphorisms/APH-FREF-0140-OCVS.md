@@ -13,11 +13,11 @@ For any report, case file, or summary. The system kept the ritual and misplaced 
 
 
 
-Over‑coherence is not the absence of error. It is the absence of *texture*. Silence entered the record with full procedural honors.
+Over‑coherence is not the absence of error. It is the absence of *texture*.
 
 
 
-The Vault prefers false positives to missed specimens. Administrative clarity arrived after usefulness had departed.
+The Vault prefers false positives to missed specimens.
 
 
 

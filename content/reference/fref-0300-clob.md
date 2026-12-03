@@ -119,7 +119,7 @@ The transcript ends with the sound of folders being opened, finally.
 
 ### Cross-Lodge Intake Briefing
 
-Titles tell you what you earned elsewhere and who will volunteer for forms here. Relevance expired before processing resumed.
+Titles tell you what you earned elsewhere and who will volunteer for forms here.
 
 
 
@@ -127,7 +127,7 @@ Several pens stop moving. The system kept the ritual and misplaced the function.
 
 
 
-Ritual Opening: we open a drawer and check whether the last person closed it properly. Silence entered the record with full procedural honors.
+Ritual Opening: we open a drawer and check whether the last person closed it properly.
 
 
 

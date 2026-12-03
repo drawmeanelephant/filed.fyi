@@ -9,15 +9,15 @@ tags: ["aphorisms", "standing-resolution", "recovered-banner", "auxiliary-memory
 # Resolution Banner Aphorisms
 
 
-Serve visibly, defer gracefully. Relief remained outside scope.
+Serve visibly, defer gracefully.
 
 
 
-Decorative stitching does not constitute policy... Most durable policy arrives that way eventually. Relevance expired before processing resumed.
+Decorative stitching does not constitute policy... Most durable policy arrives that way eventually.
 
 
 
-The room simply recognized itself inside the phrase and began obeying. The system kept the ritual and misplaced the function.
+The room simply recognized itself inside the phrase and began obeying.
 
 
 

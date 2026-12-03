@@ -13,7 +13,7 @@ The CLUSTER is structurally coherent in exactly the sense that its incoherence i
 
 
 
-The subroutine notes this circularity and accepts it as self-correcting, in that it cannot be corrected. Nothing was resolved. The record now looks official.
+The subroutine notes this circularity and accepts it as self-correcting, in that it cannot be corrected.
 
 
 

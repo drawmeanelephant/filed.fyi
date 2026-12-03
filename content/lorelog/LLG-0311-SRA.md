@@ -49,15 +49,15 @@ No member has yet taken a day off.
 
 ### Rest Denial Appeal
 
-The need for rest is real, the record of rest is sacred, and the act of resting would be disruptive. Meaning adjusted around the winning selector.
+The need for rest is real, the record of rest is sacred, and the act of resting would be disruptive.
 
 
 
-Acknowledged rest without interval: performance maintained while accumulating validated exhaustion. Relief remained outside scope.
+Acknowledged rest without interval: performance maintained while accumulating validated exhaustion.
 
 
 
-Approved as a rest-shaped feeling; the calendar remains unchanged. Relevance expired before processing resumed.
+Approved as a rest-shaped feeling; the calendar remains unchanged.
 
 
 

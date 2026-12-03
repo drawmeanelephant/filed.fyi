@@ -137,11 +137,11 @@ tags: ["posts", "COMA", "mascot-review", "non-canonical", "bureaucratic-intake",
 
 ### COMA Sealed Observation
 
-Cowardice is just risk management without a mascotId. Nothing was resolved. The record now looks official.
+Cowardice is just risk management without a mascotId.
 
 
 
-Being hallucinated garbage may actually be a promotion. The form remained intact. The situation did not.
+Being hallucinated garbage may actually be a promotion.
 
 
 

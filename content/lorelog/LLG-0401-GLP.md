@@ -43,15 +43,15 @@ The Tribunal acknowledged the study existed. It declined to verify that it had o
 
 ### SOP Amnesia Cascade
 
-The archive was self-sealing. No external entry point existed. The form remained intact. The situation did not.
+The archive was self-sealing. No external entry point existed.
 
 
 
-Compliance is not the same as completion. The archive has been compliant for eleven years. Meaning adjusted around the winning selector.
+Compliance is not the same as completion. The archive has been compliant for eleven years.
 
 
 
-The Tribunal acknowledged the study existed. It declined to verify that it had occurred. Relief remained outside scope.
+The Tribunal acknowledged the study existed. It declined to verify that it had occurred.
 
 
 

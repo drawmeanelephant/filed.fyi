@@ -9,15 +9,15 @@ tags: ["aphorisms", "soma-directive", "emotional-verification", "recursive-form"
 # Emotional Verification Deadlock Aphorisms
 
 
-Describing anxiety about filling out Form 51-E triggers a requirement to file an additional Form 51-E. Relief remained outside scope.
+Describing anxiety about filling out Form 51-E triggers a requirement to file an additional Form 51-E.
 
 
 
-Queues saturated within 26 minutes as workers attempted to unwind nested feelings. Relevance expired before processing resumed.
+Queues saturated within 26 minutes as workers attempted to unwind nested feelings.
 
 
 
-Any waiver for feelings about feelings must be documented on a new sub-form. The system kept the ritual and misplaced the function.
+Any waiver for feelings about feelings must be documented on a new sub-form.
 
 
 

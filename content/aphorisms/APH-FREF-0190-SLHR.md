@@ -9,15 +9,15 @@ tags: ["aphorisms", "legitimacy", "refuge", "witness-marks", "silence"]
 # Secondary Legitimacy Aphorisms
 
 
-Secondary legitimacy may preserve *circulation* without proving *origin*. Nothing was resolved. The record now looks official.
+Secondary legitimacy may preserve *circulation* without proving *origin*.
 
 
 
-Silence remains multivalent. Absence of complaint is not always a trust signal. The form remained intact. The situation did not.
+Silence remains multivalent. Absence of complaint is not always a trust signal.
 
 
 
-Where contradiction cannot be reduced without laundering the record, retain both readings. Meaning adjusted around the winning selector.
+Where contradiction cannot be reduced without laundering the record, retain both readings.
 
 
 

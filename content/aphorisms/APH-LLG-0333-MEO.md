@@ -9,11 +9,11 @@ tags: ["aphorisms", "optimization-metrics", "recovery-window", "soma-directive",
 # Measurement Expansion Aphorisms
 
 
-Newly required measurement intervals expanded into scheduled recovery periods. The form remained intact. The situation did not.
+Newly required measurement intervals expanded into scheduled recovery periods.
 
 
 
-Optimization capture consumes previously protected rest time. Meaning adjusted around the winning selector.
+Optimization capture consumes previously protected rest time.
 
 
 

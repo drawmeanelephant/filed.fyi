@@ -9,15 +9,15 @@ tags: ["aphorisms", "echo-literate", "filing", "learned-dialect", "survival-skil
 # Echo-Literate Aphorisms
 
 
-Echo-Literate Filers are proof that the institution has been teaching a dialect more consistently than it has been teaching care. Administrative clarity arrived after usefulness had departed.
+Echo-Literate Filers are proof that the institution has been teaching a dialect more consistently than it has been teaching care.
 
 
 
-Echo literacy is present when adaptation arises from unequal consequences attached to how a real need is phrased. Nothing was resolved. The record now looks official.
+Echo literacy is present when adaptation arises from unequal consequences attached to how a real need is phrased.
 
 
 
-Advanced echo literacy often feels like *competence* from the outside and *alienation* from the inside. The form remained intact. The situation did not.
+Advanced echo literacy often feels like *competence* from the outside and *alienation* from the inside.
 
 
 

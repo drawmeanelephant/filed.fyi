@@ -9,11 +9,11 @@ tags: ["aphorisms", "frontmatter", "identity-mismatch", "forms-registry", "canon
 # Form 12-A Identity Aphorisms
 
 
-Simultaneously draft and canonical. Meaning adjusted around the winning selector.
+Simultaneously draft and canonical.
 
 
 
-Form 12-A is now required to reference its own caseNumber when altering itself, which has been deemed 'self-documenting' rather than 'circular'. Relief remained outside scope.
+Form 12-A is now required to reference its own caseNumber when altering itself, which has been deemed 'self-documenting' rather than 'circular'.
 
 
 

@@ -40,15 +40,15 @@ Resolution is pending because the shortfall was eventually covered by quiet supp
 
 ### Scholarship Breakfast Forecast
 
-The money was counted first in mood, then in dollars, and only later in reality. Meaning adjusted around the winning selector.
+The money was counted first in mood, then in dollars, and only later in reality.
 
 
 
-Breakfast optimism had become a temporary grant mechanism. Relief remained outside scope.
+Breakfast optimism had become a temporary grant mechanism.
 
 
 
-Any scholarship amount announced before the second syrup spill must be marked aspirational. Relevance expired before processing resumed.
+Any scholarship amount announced before the second syrup spill must be marked aspirational.
 
 
 
