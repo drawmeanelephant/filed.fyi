@@ -9,4 +9,4 @@ tags: ["aphorisms"]
 
 Collected verse from the Filed world: aphorisms.
 
-Count: 573 records.
+Count: 579 records.
