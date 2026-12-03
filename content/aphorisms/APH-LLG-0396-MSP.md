@@ -9,33 +9,32 @@ tags: ["aphorisms", "scholarship-fund", "memorial-criteria", "donor-intent", "gr
 # Memorial Scholarship Aphorisms
 
 
-Applicants were not judged against the named virtues so much as against a room's memory of a person. The system kept the ritual and misplaced the function.
+Applicants were judged against a room's memory of a person as well as the named virtues.
 
 
 
-The honoree had ceased to be an inspiration and become an undocumented rubric. Silence entered the record with full procedural honors.
+The honoree had ceased to be an inspiration and become an undocumented rubric.
 
 
 
-Resemblance to the deceased is not an eligibility class. Administrative clarity arrived after usefulness had departed.
+Resemblance to the deceased is not an eligibility class.
 
 
 
-
-Managing service providers is the process of delegating the blame.
-
-
-
-We outsource the failure so we don't have to look at it.
+One reviewer remembered Harriet always arriving early. Another remembered her arriving with cake. Neither memory appeared on the application.
 
 
 
-A managed service is one that is consistently mismanaged.
+The strongest essay was set aside while the committee discussed a smile it could not describe in the minutes.
 
 
 
-The human pays the invoice; the system ignores the delivery.
+The applicant could ask for a score. There was no box in which to ask who had been remembered.
 
 
 
-True partnership is shared incompetence documented in triplicate.
+Harriet's name appeared at the top of every page. Her handwriting appeared nowhere on the scoring sheet.
+
+
+
+The committee knew her well enough to disagree about what she would have wanted. It agreed not to write the disagreement down.

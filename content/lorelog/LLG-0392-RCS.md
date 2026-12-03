@@ -45,36 +45,35 @@ The ribbon now travels in a padded case labeled Handle as shared certainty.
 
 ### Commemorative Ribbon Schism
 
-Ceremonial continuity had replaced artifact identity. Relief remained outside scope.
+Ceremonial continuity had replaced artifact identity.
 
 
 
-Every archive preserved the ribbon not as fabric, but as proof that the town had once bothered to care in public. Relevance expired before processing resumed.
+Every archive preserved the ribbon as proof that the town had once bothered to care in public.
 
 
 
-Handle as shared certainty. The system kept the ritual and misplaced the function.
+Handle as shared certainty.
 
 
 
-
-Remote control systems simply allow the failure to occur from further away.
-
-
-
-We press the button here, and the data disappears over there.
+The bakery found frosting on its photograph. The bench committee called it a fold in the satin.
 
 
 
-A remote failure is still a failure, just less personally inconvenient.
+Each plaque identified an original. None volunteered to be the copy.
 
 
 
-The human controls the input; the flat file controls the inevitable loss.
+The good ribbon was sent to Heritage Day in a padded case. Three committees supplied the tissue paper.
 
 
 
-Distance does not mitigate error, it only delays the realization.
+A loose thread remained in the bakery binder. The other two archives asked for photographs.
+
+
+
+The rota settled who could display the ribbon. It did not settle who could say where it had been.
 
 ## Related Haikus
 
