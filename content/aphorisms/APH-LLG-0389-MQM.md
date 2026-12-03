@@ -9,33 +9,32 @@ tags: ["aphorisms", "memorial-quorum", "esteem-presence", "attendance-rot", "civ
 # Memorial Quorum Miscount Aphorisms
 
 
-The room agreed the dead were with them. The calculator agreed too literally. Relevance expired before processing resumed.
+The room agreed the dead were with them. The calculator agreed too literally.
 
 
 
-The quorum layer read only Present. The system kept the ritual and misplaced the function.
+The quorum layer read only Present.
 
 
 
-Any vote passing only because grief was parsed as attendance must be re-heard on a colder day. Silence entered the record with full procedural honors.
+Any vote passing only because grief was parsed as attendance must be re-heard on a colder day.
 
 
 
-
-Message queue management is the art of organizing screams in a vacuum.
-
-
-
-We queue the requests so they can all be ignored in the proper order.
+The roof was patched while the minutes were still disputed. The rain did not wait for a ruling.
 
 
 
-A managed queue is simply a line of data waiting to die.
+Fourteen chairs were set out. The secretary brought last year's roll, and the treasurer brought a larger calculator.
 
 
 
-The human sends the message; the archive guarantees the silence.
+The departed were not asked how they would have voted. The sheet needed them only until the motion carried.
 
 
 
-The most efficient queue is one that immediately discards its contents.
+At the next meeting someone moved to thank the roofers. This time the chair counted the chairs.
+
+
+
+The roofers were paid. The treasurer kept the disputed minutes with the invoice.
