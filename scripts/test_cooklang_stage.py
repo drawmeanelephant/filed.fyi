@@ -223,6 +223,14 @@ def test_real_boris_adapter_when_available():
     check("Boris IR extracts three equipment items", len(recipe.get("cookware", [])) == 3)
     check("Boris IR extracts ninety-day timer", recipe["timers"][0]["quantity"] == {"amount": "90", "unit": "days"})
     check("Boris adapted method keeps Do not convene", "Do not convene." in adapted)
+    apostrophe, adapted_apostrophe = cooklang_stage.compile_recipe(
+        "Add @caterer's unpaid invoice{1}.", "apostrophe", str(boris), work
+    )
+    check("apostrophe ingredient retains its name and quantity",
+          apostrophe["ingredients"][0]["name"] == "caterer's unpaid invoice"
+          and apostrophe["ingredients"][0]["quantity"]["amount"] == "1")
+    check("apostrophe method omits raw quantity syntax", "invoice{1}" not in adapted_apostrophe
+          and "invoice\\{1\\}" not in adapted_apostrophe)
     print()
 
 
