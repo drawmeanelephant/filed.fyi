@@ -36,7 +36,7 @@ preparation: 20 minutes
 yield: 1 proposed route
 -->
 ```cooklang
-Unfold @1998 planning map{1} on the #committee table{}. Mark @construction{1%site}, emergency access and the bakery delivery entrance on a current map.
+Unfold @1998 planning map{1} on the #committee table{}. Mark @construction{1%site} and emergency access on a current map. Note @bakery delivery hours{1%schedule} alongside it.
 
 Trace @detour{1} around the work. Keep the old photographs beside the proposal; do not use them as a street closure permit.
 

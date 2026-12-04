@@ -15,6 +15,10 @@ tags: ["changelog", "reference", "lorelog", "cooklang"]
 
 - Added inline recipes for parade routing, scholarship review, forms intake, interpretive training, and emergency change requests.
 
+## What was deliberately left alone
+
+- Existing record identities, relationships, and source-based export behavior remain unchanged.
+
 ## Verification performed
 
-- `./bin/validate_graph.sh` checks graph integrity and the rendered publication.
+- `./bin/validate_graph.sh` passed graph, build, HTML ID, and publication checks.

@@ -22,7 +22,7 @@ preparation: 10 minutes, estimated
 yield: 1 request with decisions preserved
 -->
 ```cooklang
-Place @emergency request{1} and @freeze schedule{1} before the #change board{}. Describe the operational condition and the requested change without requiring the requester to perform distress.
+Place @emergency request{1} and @freeze window{1} before the #change board{}. Describe the operational condition and the requested change without requiring the requester to perform distress.
 
 Record the board's decision and its reasons. If the condition worsens, submit @later request{1} with the new evidence and retain the earlier decision alongside it.
 
