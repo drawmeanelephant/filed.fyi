@@ -7,7 +7,7 @@ tags: ["changelog", "experiment"]
 
 # Custody Decker experiments
 
-**Maintenance ID:** 0.1.00309.key-custody-decker
+**Maintenance ID:** 0.1.00310.key-custody-decker
 **Date:** 2026-12-04
 **Scope:** reference, experiments, themes/cantilever/hosting
 
