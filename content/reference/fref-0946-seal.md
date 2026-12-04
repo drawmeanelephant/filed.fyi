@@ -97,6 +97,10 @@ No document has been returned for seal discrepancy.
 
 No document has been compared with the matrix of record.
 
+## Interactive adaptation
+
+[Inspect the register and initial Field 8](https://filed.fyi/experiments/seal-register/index.html).
+
 ## Related
 
 - [[mascots/M-0271|Alibi Seal]], adjacent seal function
