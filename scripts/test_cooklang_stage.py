@@ -190,27 +190,13 @@ def test_process_directory_count():
         target.write_text(SOURCE, encoding="utf-8")
         extra.write_text(SOURCE, encoding="utf-8")
 
-        try:
-            cooklang_stage.process_directory(
-                tmpdir,
-                boris_bin="unused",
-                work_root=tmpdir / "work",
-                expected_count=1,
-            )
-            check("second pilot recipe rejected before rewriting", False)
-        except cooklang_stage.CooklangStageError:
-            check("second pilot recipe rejected before rewriting", True)
-        check("rejected tree left unchanged", target.read_text(encoding="utf-8") == SOURCE)
-        extra.unlink()
-
         summary = cooklang_stage.process_directory(
-            tmpdir,
-            boris_bin="unused",
-            work_root=tmpdir / "work",
-            expected_count=1,
+            tmpdir, boris_bin="unused", work_root=tmpdir / "work"
         )
+        check("multiple host pages staged", summary["changed"] == 2 and summary["recipes"] == 2)
+        check("second host contains panel", '<section class="recipe-panel"' in extra.read_text(encoding="utf-8"))
         staged = target.read_text(encoding="utf-8")
-        check("directory processor rewrites one file", summary["changed"] == 1 and summary["recipes"] == 1)
+        check("directory processor rewrites both files", summary["changed"] == 2 and summary["recipes"] == 2)
         check("directory output contains panel", '<section class="recipe-panel"' in staged)
     finally:
         cooklang_stage.compile_recipe = original_compile
@@ -252,7 +238,7 @@ def main():
         for failure in FAILURES:
             print(f"  - {failure}")
         sys.exit(1)
-    print("PASS — inline Cooklang staging uses Boris adaptation and keeps one bounded pilot panel.")
+    print("PASS — inline Cooklang staging uses Boris adaptation and supports multiple host panels.")
 
 
 if __name__ == "__main__":

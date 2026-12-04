@@ -40,6 +40,22 @@ The log records the return of notices, not the failure of the addresses. An addr
 
 > **Courier Rat, duct margin:** *Half these addresses are rooms that moved. The other half are rooms that never were. I deliver to both. The sash does not distinguish.*
 
+<!-- filed-cooklang
+title: Returned Notice, Twice Handled
+id: returned-notice-twice-handled
+preparation: 4 minutes, estimated
+yield: 1 appended return entry
+-->
+```cooklang
+Receive @returned notice{1} from @courier{1} at the #courier desk{}. Copy the reason on the envelope verbatim into @log{1}, including anything that sounds like a premonition.
+
+Choose open, re-sent, readdressed, held or filed-as-delivered. If re-sent, allow ~{1%round-trip} and append another row on return; do not erase the first.
+
+Keep the notice available at #Window 4{} for its intended recipient. Collection does not remove the log entry.
+
+> Filed-as-delivered means the institution has decided to consider it received. The log does not say by whom. Courier Rat asks that the envelope be left intact.
+```
+
 ## Related
 
 - [[mascots/M-0060|Courier Rat]] — carrier of record, Duct 7B-Delta

@@ -3,7 +3,7 @@
 
 The pinned Boris compiler exposes Cooklang as a whole-tree input mode, not as
 an inline Markdown construct. This script is the bounded pre-render seam for
-Filed's pilot: it rewrites a *staged copy* of the host Markdown so Boris's
+Filed's recipes: it rewrites a *staged copy* of the host Markdown so Boris's
 ordinary HTML, rendered-search, and publication-proof pipeline certifies the
 panel readers receive.
 
@@ -27,7 +27,7 @@ Inline authoring form:
     ...
     ```
 
-During the pilot exactly one inline recipe is permitted in the staged corpus.
+Each host page may contain one marked recipe.
 """
 
 import argparse
@@ -41,7 +41,6 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-PILOT_RECIPE_COUNT = 1
 
 BLOCK_RE = re.compile(
     r"<!--\s*filed-cooklang\s*\n"
@@ -245,7 +244,7 @@ def resting_time_from_recipe(recipe: dict) -> str:
         raise CooklangStageError("recipe IR has no cookware")
     if not isinstance(timers, list) or len(timers) != 1:
         raise CooklangStageError(
-            "the inline pilot requires exactly one structured recipe timer"
+            "an inline recipe requires exactly one structured recipe timer"
         )
     quantity = timers[0].get("quantity", {})
     amount = quantity.get("amount", "")
@@ -368,9 +367,8 @@ def process_directory(
     *,
     boris_bin: str,
     work_root: Path | None = None,
-    expected_count: int = PILOT_RECIPE_COUNT,
 ) -> dict:
-    """Stage the bounded pilot in a copied content tree."""
+    """Stage marked recipes in a copied content tree."""
     root = root.resolve()
     if work_root is None:
         work_root = root.parent / ".cooklang-work"
@@ -378,11 +376,9 @@ def process_directory(
         work_root = work_root.resolve()
 
     found = find_blocks(root)
-    if len(found) != expected_count:
-        raise CooklangStageError(
-            f"inline Cooklang pilot expects exactly {expected_count} marked "
-            f"recipe block(s), found {len(found)}"
-        )
+    paths = [path for path, _block in found]
+    if len(paths) != len(set(paths)):
+        raise CooklangStageError("only one filed-cooklang block is permitted per page")
 
     summary = {"files": 0, "changed": 0, "recipes": 0}
     for path, _block in found:

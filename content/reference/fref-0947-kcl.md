@@ -76,6 +76,22 @@ Form 7-K is narrower than the commemorative custody guidance in [[reference/FREF
 
 Like [[reference/FREF-0945-44FEL|Form 44-FEL]], the instrument continues by elapsed compliance rather than active review. Unlike Form 44-FEL, it creates nothing new. It certifies the survival of objects whose use is no longer available.
 
+<!-- filed-cooklang
+title: Four Keys, Annually Dressed
+id: four-keys-annually-dressed
+preparation: 5 minutes, estimated
+yield: 1 annual attestation of custody
+-->
+```cooklang
+Place @brass keys{4} beside @custody ledger{1} on the #table{}. Invite @Facilities witness{1}; the person holding the pager this week will do.
+
+Verify each key is present. Say that the room, building and need are unchanged. Have the witness sign beneath the custodian.
+
+File the attestation in the #active-buildings cabinet{} and keep for ~{1%year}, until the next ceremony.
+
+> The demolished-buildings cabinet is no longer available. Do not clean the numbers off the keys. A lock is not required for this recipe.
+```
+
 ## Filing Note
 
 All keys are present or accounted for.

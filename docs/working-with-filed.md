@@ -117,9 +117,9 @@ local telemetry and which are masked by the policy drift check.
 When a wrapper disagrees with Boris, determine which rule is actually intended
 before changing content to satisfy the wrapper.
 
-### Inline Cooklang pilot
+### Inline Cooklang recipes
 
-Filed has one bounded inline-recipe pilot on `reference/FREF-0945-44FEL`. The
+Filed supports inline recipes on host pages, including `reference/FREF-0945-44FEL`. The
 source of record is the host page's explicitly marked Cooklang fence:
 
 ````markdown
@@ -140,14 +140,14 @@ bounded pre-render seam: it copies the inline fence verbatim into a one-page
 scratch tree, invokes the pinned Boris binary with `--cooklang` solely to reuse
 its Oliver-backed parser, structured recipe IR facet, and adapted Markdown, and
 rewrites only the staged host copy into the inline panel. It does not parse
-Cooklang itself and it is not a parallel site build. The pilot is capped at one
-marked recipe until maintainers approve the display and search behavior.
+Cooklang itself and it is not a parallel site build. Each host page supports one marked recipe.
 
 `filed-build.sh` and the HTML portion of `filed-publish.sh` compile that staged
 tree, so rendered HTML, the rendered-search index, and publication proof all
-cover the same panel bytes readers receive. The recipe has no standalone route,
+cover the same panel bytes readers receive. Each recipe has no standalone route,
 graph node, collection child, sitemap URL, or search document; its public
-destination is `reference/FREF-0945-44FEL.html#traditional-fellowship`.
+destination is its host page and recipe heading fragment, for example
+`reference/FREF-0945-44FEL.html#traditional-fellowship`.
 
 IR, RAG, Context, and `llms.txt` exports intentionally remain source-based:
 Boris reads the original `content/` tree for those artifacts. RAG and Context

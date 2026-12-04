@@ -74,6 +74,22 @@ The Sunday opening continued. The urn was emptied at noon.
 Hospitality was provided.  
 Attendance was not.
 
+<!-- filed-cooklang
+title: Sunday Tea for Whoever Is There
+id: sunday-tea-for-whoever-is-there
+preparation: 15 minutes, estimated
+yield: hospitality offered; cups received as needed
+-->
+```cooklang
+At 09:30 prepare @tea{1%urn} in the #tea urn{}. Set out @visitor cards{1%stack} and cups on the #oak table{}.
+
+Keep available for ~{135%minutes}. At 11:45 offer tea or shelter to whoever is present. Do not ask a visitor to stand in for a congregation.
+
+At noon empty what remains. Enter offered, received or spilled in the #hospitality register{}, as appropriate; attendance at service is entered separately.
+
+> A cyclist may take a cup and sign a card. A genealogist may take a cup and leave the card blank. Neither needs a home parish to come in out of the rain.
+```
+
 ## Related
 
 - [[reference/FREF-0190-SLHR|Secondary Legitimacy and Refuge Handling]], continuity without clean lineage
