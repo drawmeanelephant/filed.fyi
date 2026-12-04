@@ -47,6 +47,23 @@ Status is the registrar's stamp at the moment of receipt — `Admitted`, `Shelve
 
 > **Registrar's note:** *The desk has admitted objects that do not exist, shelved objects that do, and purged one receipt for containing a key it did not recognize. All three decisions were intake-correct. The objects are welcome to appeal; there is a form.*
 
+
+<!-- filed-cooklang
+title: One Object for the Tray
+id: one-object-for-the-tray
+preparation: 4 minutes, estimated
+yield: 1 intake row
+-->
+```cooklang
+Place @object{1} in the #intake tray{}. Record what it is presented as and the channel by which it arrived.
+
+Enter @date{1}, filing clerk, intake status and witness in a new row of the #intake log{}. Use the finding clerk's channel if none is known.
+
+Allow ~{1%intake cycle} for the stamp to dry. Leave the row in place if the object's later status changes; append a new entry for the later event.
+
+> The tray receives the object. Canonicity is decided elsewhere.
+```
+
 ## Related
 
 - `reference/FREF-0020-MAPS` — managed-absence taxonomy governing post-intake states
