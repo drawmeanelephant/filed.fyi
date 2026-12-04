@@ -43,6 +43,22 @@ The schedule enumerates what is charged, not what is owed. An officer's ability 
 
 > **Tender Escrow, held at the window:** *The fees are correct. The warmth with which they are waived is held in trust pending approvals. The approvals are also held. Everything arrives, eventually, at varying degrees of relevance.*
 
+<!-- filed-cooklang
+title: Waiver With Fee
+id: waiver-with-fee
+preparation: 5 minutes, estimated
+yield: 1 appeal; waiver subject to payment and review
+-->
+```cooklang
+Present @fee assessment{1} and @appeal{1} at the #Bursar's Window{}. Add @appeal convenience fee{1}.
+
+To request a waiver of the convenience fee, tender @waiver fee{1}. Place the request in the #review tray{} for ~{1%review cycle}; no duration is specified in the schedule.
+
+Record the decision when available. Retain the waiver fee even if the waiver is granted.
+
+> Tender Escrow: A waiver may be warm without being free. Deprecated currencies are accepted at par with their original optimism.
+```
+
 ## Related
 
 - [[mascots/M-0298|Tender Escrow]] — custodian of relief pending disbursement

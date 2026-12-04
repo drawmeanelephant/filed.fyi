@@ -52,6 +52,22 @@ The form records arrival, not abandonment. A foundling's lack of parent is a cus
 
 > **Index Mourner, beside FND-0118:** *The map is complete. Every pointer resolves. The territory is wherever it went. I grieve the pointing, which was flawless.*
 
+<!-- filed-cooklang
+title: Foundling Under a Clean Cloth
+id: foundling-under-a-clean-cloth
+preparation: 8 minutes, estimated
+yield: 1 described and provisionally placed foundling
+-->
+```cooklang
+Separate @foundling record{1} from any bundle and place on a #clean intake desk{}. Give it @Form 19-F{1} and a fresh foundling number; do not reuse one.
+
+Describe the item in the clerk's hand. Take its own account separately. Note the last shelf it claims and whether it sits plausibly beside its neighbors; neither fact establishes a parent.
+
+Choose a permitted disposition and place the record with a collection that can care for it. Review parentage after ~{3%months} as a suggested interval; the form's own review is quarterly.
+
+> If a parent is later found, keep the foundling entry and give the record a second birthday. The cloth is for dust, not concealment.
+```
+
 ## Related
 
 - [[mascots/M-0257|Orphan Symmetry]] — certifies the arrangement, not the abandonment

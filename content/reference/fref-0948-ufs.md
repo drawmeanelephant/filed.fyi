@@ -64,6 +64,22 @@ Observances of this kind should be filed under *celebrated* rather than *atteste
 
 The wreath account should not be merged with the vestment account. Their disagreement is part of the observance.
 
+<!-- filed-cooklang
+title: Feast for Two Ursulas
+id: feast-for-two-ursulas
+preparation: 1 afternoon, estimated
+yield: 1 observance and 2 preserved accounts
+-->
+```cooklang
+Order @white chrysanthemums{1%arrangement} under the Pell memorial account. Prepare @vestments{1%set} under Saint Ursula in the #sacristy{}.
+
+Keep @roof-fund ledger{1} and @parish register{1} in separate places. Index both names; do not force the flower guild to choose a beneficiary.
+
+Hold until ~{1%October}, then follow the existing order of service on the third Tuesday. The bulletin may say less than the register, but the register must keep both accounts.
+
+> The wreath and the vestments arrive together. They need not have come from the same story. The roast-beef supper may be served as usual.
+```
+
 ## Filing Note
 
 The wreath is ordered under Ursula Pell.

@@ -190,27 +190,13 @@ def test_process_directory_count():
         target.write_text(SOURCE, encoding="utf-8")
         extra.write_text(SOURCE, encoding="utf-8")
 
-        try:
-            cooklang_stage.process_directory(
-                tmpdir,
-                boris_bin="unused",
-                work_root=tmpdir / "work",
-                expected_count=1,
-            )
-            check("second pilot recipe rejected before rewriting", False)
-        except cooklang_stage.CooklangStageError:
-            check("second pilot recipe rejected before rewriting", True)
-        check("rejected tree left unchanged", target.read_text(encoding="utf-8") == SOURCE)
-        extra.unlink()
-
         summary = cooklang_stage.process_directory(
-            tmpdir,
-            boris_bin="unused",
-            work_root=tmpdir / "work",
-            expected_count=1,
+            tmpdir, boris_bin="unused", work_root=tmpdir / "work"
         )
+        check("multiple host pages staged", summary["changed"] == 2 and summary["recipes"] == 2)
+        check("second host contains panel", '<section class="recipe-panel"' in extra.read_text(encoding="utf-8"))
         staged = target.read_text(encoding="utf-8")
-        check("directory processor rewrites one file", summary["changed"] == 1 and summary["recipes"] == 1)
+        check("directory processor rewrites both files", summary["changed"] == 2 and summary["recipes"] == 2)
         check("directory output contains panel", '<section class="recipe-panel"' in staged)
     finally:
         cooklang_stage.compile_recipe = original_compile
@@ -237,6 +223,14 @@ def test_real_boris_adapter_when_available():
     check("Boris IR extracts three equipment items", len(recipe.get("cookware", [])) == 3)
     check("Boris IR extracts ninety-day timer", recipe["timers"][0]["quantity"] == {"amount": "90", "unit": "days"})
     check("Boris adapted method keeps Do not convene", "Do not convene." in adapted)
+    apostrophe, adapted_apostrophe = cooklang_stage.compile_recipe(
+        "Add @caterer's unpaid invoice{1}.", "apostrophe", str(boris), work
+    )
+    check("apostrophe ingredient retains its name and quantity",
+          apostrophe["ingredients"][0]["name"] == "caterer's unpaid invoice"
+          and apostrophe["ingredients"][0]["quantity"]["amount"] == "1")
+    check("apostrophe method omits raw quantity syntax", "invoice{1}" not in adapted_apostrophe
+          and "invoice\\{1\\}" not in adapted_apostrophe)
     print()
 
 
@@ -252,7 +246,7 @@ def main():
         for failure in FAILURES:
             print(f"  - {failure}")
         sys.exit(1)
-    print("PASS — inline Cooklang staging uses Boris adaptation and keeps one bounded pilot panel.")
+    print("PASS — inline Cooklang staging uses Boris adaptation and supports multiple host panels.")
 
 
 if __name__ == "__main__":

@@ -148,6 +148,22 @@ The contents are blank.
 The metadata shrank.  
 The deadline is currently due.
 
+<!-- filed-cooklang
+title: Clean Report With Separate Note
+id: clean-report-with-separate-note
+preparation: 15 minutes, estimated
+yield: 1 report and 1 parallel account
+-->
+```cooklang
+Inspect @clean report{1} for @indicators{3} or more: for example, no visible conflict, cheerful closure and no residue. Place it on the #review desk{} without altering the original.
+
+Prepare @parallel note{1} identifying whose cost disappeared, where unease was recorded or which disagreement was smoothed away, using evidence available to the reviewer.
+
+Hold the pair for ~{1%review cycle} and route the specimen as the guidance requires. Do not manufacture a fracture to improve the appearance of honesty.
+
+> If no rough account can be found, say so. A missing ingredient listed honestly is preferable to a garnish made of somebody else's grief.
+```
+
 ## Related Aphorisms
 
 

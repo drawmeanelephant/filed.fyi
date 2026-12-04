@@ -227,7 +227,7 @@ class TestEnsureBoris(unittest.TestCase):
             env_override={"PATH": env_path, "BORIS_COMMIT_OVERRIDE": current_sha, "BORIS_AUTO_PROVISION": "0"}
         )
         self.assertNotEqual(proc.returncode, 0)
-        self.assertIn("active Zig compiler version != 0.16.0", proc.stderr)
+        self.assertIn("active Zig compiler version != 0.17.0", proc.stderr)
 
     def test_sibling_source_correct_zig_accepted(self):
         sibling_dir = os.path.join(self.tmpdir, "boris")
@@ -241,12 +241,12 @@ class TestEnsureBoris(unittest.TestCase):
         subprocess.run(["/usr/bin/git", "commit", "--allow-empty", "-m", "init"], cwd=sibling_dir, check=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
         current_sha = subprocess.run(["/usr/bin/git", "rev-parse", "HEAD"], cwd=sibling_dir, check=True, stdout=subprocess.PIPE, text=True).stdout.strip()
 
-        # Mock correct zig (0.16.0)
+        # Mock correct zig (0.17.0)
         mock_bin_dir = os.path.join(self.tmpdir, "mock_bin_correct_zig")
         mock_zig = os.path.join(mock_bin_dir, "zig")
         zig_script = f"""#!/bin/sh
 if [ "$1" = "version" ]; then
-  echo "0.16.0"
+  echo "0.17.0"
   exit 0
 fi
 if [ "$1" = "build" ]; then
@@ -371,7 +371,7 @@ exit 0
             env_override={"PATH": env_path}
         )
         self.assertEqual(proc.returncode, 0, f"Stderr: {proc.stderr}")
-        self.assertIn("Provisioning Zig 0.16.0 compiler", proc.stderr)
+        self.assertIn("Provisioning Zig 0.17.0 compiler", proc.stderr)
 
     def test_missing_platform_checksum_fails(self):
         config_file = os.path.join(self.repo_root, "metadata", "boris-version.json")
