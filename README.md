@@ -1,6 +1,6 @@
 # Filed & Forgotten Archive
 
-Filed is a 2,639-page static Markdown archive compiled by [Boris](https://github.com/drawmeanelephant/boris) using the Trunk/Satellite graph model and deployed to Cloudflare Pages at [https://filed.fyi](https://filed.fyi). The corpus includes 11 trunk pages (the home page and 10 collection roots) and 2,628 satellite records across mascots, lorelog, reference, posts, guides, releases, changelog, aphorisms, haikus, and limericks.
+Filed is a 2,640-page static Markdown archive compiled by [Boris](https://github.com/drawmeanelephant/boris) using the Trunk/Satellite graph model and deployed to Cloudflare Pages at [https://filed.fyi](https://filed.fyi). The corpus includes 11 trunk pages (the home page and 10 collection roots) and 2,629 satellite records across mascots, lorelog, reference, posts, guides, releases, changelog, aphorisms, haikus, and limericks.
 
 
 ---
@@ -97,7 +97,7 @@ The publishing routine writes HTML, IR, RAG, Context, sitemap, and `llms.txt` ar
 ./scripts/filed-publish.sh
 ```
 
-The HTML export uses the same pre-rendered staged content as the production build. IR, RAG, Context, and `llms.txt` remain source-based exports of `content/`; for the inline Cooklang pilot, RAG and Context carry the authored fence on the host page rather than the generated presentation panel.
+The HTML export uses the same pre-rendered staged content as the production build. IR, RAG, Context, and `llms.txt` remain source-based exports of `content/`; for inline Cooklang recipes, RAG and Context carry the authored fence on the host page rather than the generated presentation panel.
 
 Review `publish/README.txt` before uploading source-derived RAG or Context artifacts. Publication scripts perform defensive UTF-8 validation checks on `llms.txt` exports to ensure release artifact safety.
 

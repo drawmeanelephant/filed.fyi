@@ -75,6 +75,22 @@ This instrument is distinct from the exonerating function assigned to [[mascots/
 
 For shared-certainty handling of ceremonial objects with competing origin accounts, see [[reference/FREF-0240-CMRC|Commemorative Ribbon Custody and Shared Continuity Circular]]. The seal has no competing origin account. Its account is singular and unavailable.
 
+<!-- filed-cooklang
+title: Seal in the Manner of the Original
+id: seal-in-the-manner-of-the-original
+preparation: 2 minutes, estimated
+yield: 1 matrix entered as verified
+-->
+```cooklang
+Take @matrix presently in service{1} from the #custodial cabinet{}. Inspect its condition and enter any chips or wear on @Form 17-B{1}.
+
+Examine @prechecked verification statement{1}. Initial the field; do not uncheck it to make room for a comparison.
+
+Return the matrix to the cabinet for ~{1%year}. There is no comparison interval on the current form; this is a suggested storage interval, not a required inspection.
+
+> The matrix of record is unavailable. Surviving certificate impressions are evidentiary copies and will not substitute for it. The field can still be initialed. — Custody Committee
+```
+
 ## Filing Note
 
 No document has been returned for seal discrepancy.

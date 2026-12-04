@@ -95,7 +95,7 @@ This directory contains the Python, Shell, and automation scripts used to build,
 ## 🛡️ Presentation & Certification Gates
 
 ### 📜 `cooklang_stage.py`
-* **Purpose**: **Pre-render** inline recipe staging for the bounded Cooklang pilot. Rewrites a *staged copy* of the Markdown host so Boris itself renders the recipe panel. The canonical inline fence is copied verbatim to a one-page scratch tree and compiled with the pinned Boris `--cooklang` mode solely to reuse its Oliver-backed parser, structured recipe IR facet, and adapted Markdown; this script does not parse Cooklang or build a parallel site. During the pilot exactly one marked recipe is permitted.
+* **Purpose**: **Pre-render** inline recipe staging for inline Cooklang recipes. Rewrites a *staged copy* of the Markdown host so Boris itself renders the recipe panel. The canonical inline fence is copied verbatim to a one-page scratch tree and compiled with the pinned Boris `--cooklang` mode solely to reuse its Oliver-backed parser, structured recipe IR facet, and adapted Markdown; this script does not parse Cooklang or build a parallel site. One marked recipe is permitted per host page.
 * **Usage**: `python3 scripts/cooklang_stage.py <staged-content-dir> --boris-bin <boris>`
 
 ### 📜 `verse_stage.py`
@@ -133,7 +133,7 @@ This directory contains the Python, Shell, and automation scripts used to build,
 Run test suites individually to verify pipeline components:
 
 * `python3 scripts/test_certify_publication.py` — Tests stale-proof tamper matrix and certification gate invariants.
-* `python3 scripts/test_cooklang_stage.py` — Tests inline Cooklang directive extraction, Boris-adapter use, panel shape, and pilot bounds.
+* `python3 scripts/test_cooklang_stage.py` — Tests inline Cooklang directive extraction, Boris-adapter use, panel shape, and multiple host pages.
 * `python3 scripts/test_content_audit_baseline.py` — Tests the poetry-audit regression ratchet transitions and CLI write/check loop.
 * `python3 scripts/test_content_audit_policy.py` — Tests poetry ownership mapping and content audit policy verification.
 * `python3 scripts/test_ensure_boris.py` — Tests Boris binary resolution and checksum validation.

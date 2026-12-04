@@ -78,6 +78,24 @@ No separation was ordered. The Society and Archive were cross-indexed under mutu
 > The Archive preserves the Society.
 > The motion to continue carries.
 
+<!-- filed-cooklang
+title: Annual Meeting in Its Own Stock
+id: annual-meeting-in-its-own-stock
+preparation: 6 minutes
+yield: 1 continued society and 1 continued archive
+-->
+```cooklang
+Reserve @reading room{1} and seat @members{5} at the #meeting table{}. They may wear their Archive hats; the minutes should use their Society names.
+
+Approve @previous minutes{1} without correction. Add @caterer's unpaid invoice{1} and carry forward without settling.
+
+Let the meeting stand for ~{6%minutes}, thanking the Archive for stewardship and the Society for vision. Move to continue; adjourn without dissent.
+
+Set @wheat ledger{1} aside in the #intake drawer{}. Do not add to the collection until the general catalog is complete.
+
+> Mrs. P.: The invoice is from the 1989 luncheon. If paid, the ceremonial line will close. Please do not pay it merely to tidy the book.
+```
+
 ## Related
 
 - [[lorelog/LLG-0398-CCO|Consolidated Chapter Office]], adjacent continuity loop

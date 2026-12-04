@@ -64,6 +64,22 @@ Door condition: absent.
 Hinges: maintained.  
 Office: continuous.
 
+<!-- filed-cooklang
+title: West-Door Hinge Dressing
+id: west-door-hinge-dressing
+preparation: 6 minutes
+yield: 1 morning inspection; hinges absent but maintained
+-->
+```cooklang
+At 08:00 unlock @padlock{1} on the #commemorative stanchion{}. Inspect @door{0} and @hinges{0}; record both as absent.
+
+Take @oil{1%jar} from the #desk{}. At 08:06 enter oil application ceremonial. Do not report oil on a hinge that is not there.
+
+Leave the padlock open for ~{9%hours}. At 17:00 lock it and report the stanchion sound.
+
+> For a successor: introduce the padlock, oil, report and former doorway. The examination manual burned with the courthouse; it cannot be substituted with these instructions.
+```
+
 ## Interactive adaptation
 
 [Attend the Keeper’s daily duties](https://filed.fyi/experiments/west-door/index.html).
