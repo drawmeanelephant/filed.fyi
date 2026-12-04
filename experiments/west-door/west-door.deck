@@ -1,0 +1,110 @@
+{deck}
+version:1
+card:0
+size:[512,342]
+name:"The Keeper of the West Door"
+
+{card:arrival}
+{widgets}
+header:{"type":"field","size":[480,23],"pos":[16,12],"locked":1,"font":"menu","show":"invert","align":"center","value":"THE KEEPER OF THE WEST DOOR"}
+kicker:{"type":"field","size":[480,19],"pos":[16,50],"locked":1,"border":0,"align":"center","value":"A small daily duty in five acts."}
+rule:{"type":"field","size":[480,14],"pos":[16,70],"locked":1,"border":0,"align":"center","value":"- - - - - - - - - - - - - - - - - - - - - - - - - - -"}
+body:{"type":"field","size":[420,148],"pos":[46,94],"locked":1,"border":0,"align":"center","value":"The courthouse burned in 1958.\nThe office was not abolished.\n\nReport to the former west approach."}
+next:{"type":"button","size":[210,28],"pos":[151,252],"text":"BEGIN DUTY","script":"arrival.next"}
+footer:{"type":"field","size":[480,25],"pos":[16,304],"locked":1,"border":0,"align":"center","value":"FILED & FORGOTTEN   /   HISTORIC ACCESSWAYS"}
+
+{script:arrival.next}
+on click do
+ go["unlock"]
+end
+{end}
+
+{card:unlock}
+{widgets}
+header:{"type":"field","size":[480,23],"pos":[16,12],"locked":1,"font":"menu","show":"invert","align":"center","value":"08:00  /  THE PADLOCK"}
+kicker:{"type":"field","size":[480,19],"pos":[16,50],"locked":1,"border":0,"align":"center","value":"WEST APPROACH  |  PARKING LOT"}
+rule:{"type":"field","size":[480,14],"pos":[16,70],"locked":1,"border":0,"align":"center","value":"- - - - - - - - - - - - - - - - - - - - - - - - - - -"}
+body:{"type":"field","size":[420,148],"pos":[46,94],"locked":1,"border":0,"align":"center","value":"A padlock is fastened to a commemorative\nstanchion. It was added so that the\nstanchion could be opened.\n\nThe stanchion is sound."}
+next:{"type":"button","size":[210,28],"pos":[151,252],"text":"UNLOCK PADLOCK","script":"unlock.next"}
+footer:{"type":"field","size":[480,25],"pos":[16,304],"locked":1,"border":0,"align":"center","value":"FILED & FORGOTTEN   /   HISTORIC ACCESSWAYS"}
+
+{script:unlock.next}
+on click do
+ go["door"]
+end
+{end}
+
+{card:door}
+{widgets}
+header:{"type":"field","size":[480,23],"pos":[16,12],"locked":1,"font":"menu","show":"invert","align":"center","value":"08:04  /  INSPECTION"}
+kicker:{"type":"field","size":[480,19],"pos":[16,50],"locked":1,"border":0,"align":"center","value":"DOOR CONDITION REPORT"}
+rule:{"type":"field","size":[480,14],"pos":[16,70],"locked":1,"border":0,"align":"center","value":"- - - - - - - - - - - - - - - - - - - - - - - - - - -"}
+body:{"type":"field","size":[420,148],"pos":[46,94],"locked":1,"border":0,"align":"center","value":"Inspect the west door.\n\nDoor: absent.\n\nThe report has a field for its condition."}
+next:{"type":"button","size":[210,28],"pos":[151,252],"text":"RECORD ABSENCE","script":"door.next"}
+footer:{"type":"field","size":[480,25],"pos":[16,304],"locked":1,"border":0,"align":"center","value":"FILED & FORGOTTEN   /   HISTORIC ACCESSWAYS"}
+
+{script:door.next}
+on click do
+ go["hinges"]
+end
+{end}
+
+{card:hinges}
+{widgets}
+header:{"type":"field","size":[480,23],"pos":[16,12],"locked":1,"font":"menu","show":"invert","align":"center","value":"08:05  /  INSPECTION"}
+kicker:{"type":"field","size":[480,19],"pos":[16,50],"locked":1,"border":0,"align":"center","value":"HINGE CONDITION REPORT"}
+rule:{"type":"field","size":[480,14],"pos":[16,70],"locked":1,"border":0,"align":"center","value":"- - - - - - - - - - - - - - - - - - - - - - - - - - -"}
+body:{"type":"field","size":[420,148],"pos":[46,94],"locked":1,"border":0,"align":"center","value":"Inspect the hinges.\n\nHinges: absent.\n\nA jar of 3-in-1 oil is kept at the desk."}
+next:{"type":"button","size":[210,28],"pos":[151,252],"text":"APPLY OIL","script":"hinges.next"}
+footer:{"type":"field","size":[480,25],"pos":[16,304],"locked":1,"border":0,"align":"center","value":"FILED & FORGOTTEN   /   HISTORIC ACCESSWAYS"}
+
+{script:hinges.next}
+on click do
+ go["oil"]
+end
+{end}
+
+{card:oil}
+{widgets}
+header:{"type":"field","size":[480,23],"pos":[16,12],"locked":1,"font":"menu","show":"invert","align":"center","value":"08:06  /  MAINTENANCE"}
+kicker:{"type":"field","size":[480,19],"pos":[16,50],"locked":1,"border":0,"align":"center","value":"OIL APPLICATION"}
+rule:{"type":"field","size":[480,14],"pos":[16,70],"locked":1,"border":0,"align":"center","value":"- - - - - - - - - - - - - - - - - - - - - - - - - - -"}
+body:{"type":"field","size":[420,148],"pos":[46,94],"locked":1,"border":0,"align":"center","value":"The oil application is ceremonial.\n\nThis wording was introduced after an auditor\nasked where the oil had been applied."}
+next:{"type":"button","size":[210,28],"pos":[151,252],"text":"ENTER IN REPORT","script":"oil.next"}
+footer:{"type":"field","size":[480,25],"pos":[16,304],"locked":1,"border":0,"align":"center","value":"FILED & FORGOTTEN   /   HISTORIC ACCESSWAYS"}
+
+{script:oil.next}
+on click do
+ go["lock"]
+end
+{end}
+
+{card:lock}
+{widgets}
+header:{"type":"field","size":[480,23],"pos":[16,12],"locked":1,"font":"menu","show":"invert","align":"center","value":"17:00  /  CLOSING"}
+kicker:{"type":"field","size":[480,19],"pos":[16,50],"locked":1,"border":0,"align":"center","value":"WEST APPROACH  |  PARKING LOT"}
+rule:{"type":"field","size":[480,14],"pos":[16,70],"locked":1,"border":0,"align":"center","value":"- - - - - - - - - - - - - - - - - - - - - - - - - - -"}
+body:{"type":"field","size":[420,148],"pos":[46,94],"locked":1,"border":0,"align":"center","value":"Lock the padlock.\n\nThe stanchion remains sound.\nThe former door remains absent."}
+next:{"type":"button","size":[210,28],"pos":[151,252],"text":"LOCK PADLOCK","script":"lock.next"}
+footer:{"type":"field","size":[480,25],"pos":[16,304],"locked":1,"border":0,"align":"center","value":"FILED & FORGOTTEN   /   HISTORIC ACCESSWAYS"}
+
+{script:lock.next}
+on click do
+ go["report"]
+end
+{end}
+
+{card:report}
+{widgets}
+header:{"type":"field","size":[480,23],"pos":[16,12],"locked":1,"font":"menu","show":"invert","align":"center","value":"DAILY REPORT  /  COMPLETE"}
+kicker:{"type":"field","size":[480,19],"pos":[16,50],"locked":1,"border":0,"align":"center","value":"OFFICE OF THE KEEPER"}
+rule:{"type":"field","size":[480,14],"pos":[16,70],"locked":1,"border":0,"align":"center","value":"- - - - - - - - - - - - - - - - - - - - - - - - - - -"}
+body:{"type":"field","size":[420,148],"pos":[46,94],"locked":1,"border":0,"align":"center","value":"08:00   Padlock unlocked.\n08:04   Door absent.\n08:05   Hinges absent.\n08:06   Oil application ceremonial.\n17:00   Padlock locked. Stanchion sound.\n\nOffice: continuous."}
+next:{"type":"button","size":[210,28],"pos":[151,252],"text":"BEGIN ANOTHER DAY","script":"report.next"}
+footer:{"type":"field","size":[480,25],"pos":[16,304],"locked":1,"border":0,"align":"center","value":"FILED & FORGOTTEN   /   HISTORIC ACCESSWAYS"}
+
+{script:report.next}
+on click do
+ go["arrival"]
+end
+{end}

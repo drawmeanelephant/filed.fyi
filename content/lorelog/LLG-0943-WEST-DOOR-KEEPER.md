@@ -64,6 +64,10 @@ Door condition: absent.
 Hinges: maintained.  
 Office: continuous.
 
+## Interactive adaptation
+
+[Attend the Keeper’s daily duties](https://filed.fyi/experiments/west-door/index.html).
+
 ## Related
 
 - [[reference/FREF-0947-KCL|Form 7-K]], written key custody for demolished premises
