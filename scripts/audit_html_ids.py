@@ -5,21 +5,29 @@ from __future__ import annotations
 
 import argparse
 import json
-import re
+from html.parser import HTMLParser
 import sys
 from collections import Counter
 from pathlib import Path
 
 
-ID_ATTRIBUTE = re.compile(r"\bid\s*=\s*(?:\"([^\"]*)\"|'([^']*)'|([^\s>]+))")
+class IDCollector(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__()
+        self.ids: list[str] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        self.ids.extend(value for name, value in attrs if name == "id" and value is not None)
+
+    handle_startendtag = handle_starttag
 
 
 def audit(root: Path) -> list[dict[str, object]]:
     findings: list[dict[str, object]] = []
     for path in sorted(root.rglob("*.html")):
-        ids: list[str] = []
-        for match in ID_ATTRIBUTE.finditer(path.read_text(encoding="utf-8")):
-            ids.append(next(value for value in match.groups() if value is not None))
+        parser = IDCollector()
+        parser.feed(path.read_text(encoding="utf-8"))
+        ids = parser.ids
         duplicates = {value: count for value, count in Counter(ids).items() if count > 1}
         if duplicates:
             findings.append({"path": path.relative_to(root).as_posix(), "duplicates": duplicates})
