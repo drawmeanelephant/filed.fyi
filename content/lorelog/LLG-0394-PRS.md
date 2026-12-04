@@ -28,6 +28,23 @@ Corrective language was added to parade records:
 
 The case remains pending because the old route photographs exceptionally well, and no committee wishes to be remembered as the year the parade looked practical.
 
+
+<!-- filed-cooklang
+title: A Traditional Route, Adjusted for Traffic
+id: traditional-route-adjusted
+preparation: 20 minutes
+yield: 1 proposed route
+-->
+```cooklang
+Unfold @1998 planning map{1} on the #committee table{}. Mark @construction{1%site} and emergency access on a current map. Note @bakery delivery hours{1%schedule} alongside it.
+
+Trace @detour{1} around the work. Keep the old photographs beside the proposal; do not use them as a street closure permit.
+
+Allow ~{1%meeting} for the committee to consider the route. Record the decision and obtain the required permissions before setting out barricades.
+
+> The old route photographs well. The ambulance must still be able to pass.
+```
+
 ## Related Aphorisms
 
 

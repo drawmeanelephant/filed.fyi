@@ -90,6 +90,23 @@ The keyboard is black.
 The chair has a back.  
 The process is completely estranged.
 
+
+<!-- filed-cooklang
+title: Three Artifacts, Read in Any Order
+id: three-artifacts-read-in-any-order
+preparation: 20 minutes, estimated
+yield: 1 annotated comparison
+-->
+```cooklang
+Place @softened finding{1}, @reinterpreted scan{1} and @dashboard screenshot{1} on the #desk{}.
+
+Underline reassurance in the finding. Circle language in the scan that makes absence sound intentional. Mark where the dashboard first draws the eye.
+
+Allow ~{10%minutes} to compare the three. Write what each says and where that reading came from; keep uncertainty visible in the #notes{}.
+
+> The exercise has no correct answer. It does require an account of the reading.
+```
+
 ## Related Aphorisms
 
 
