@@ -80,6 +80,10 @@ Leave the padlock open for ~{9%hours}. At 17:00 lock it and report the stanchion
 > For a successor: introduce the padlock, oil, report and former doorway. The examination manual burned with the courthouse; it cannot be substituted with these instructions.
 ```
 
+## Interactive adaptation
+
+[Attend the Keeper’s daily duties](https://filed.fyi/experiments/west-door/index.html).
+
 ## Related
 
 - [[reference/FREF-0947-KCL|Form 7-K]], written key custody for demolished premises

@@ -7,7 +7,7 @@ tags: ["changelog", "reference", "lorelog", "mascots", "cooklang"]
 
 # Administrative recipes
 
-**Maintenance ID:** 0.1.00308.administrative-recipes
+**Maintenance ID:** 0.1.00309.administrative-recipes
 **Date:** 2026-12-03
 **Scope:** Inline Cooklang staging and fifteen existing reference, lorelog, and mascot records.
 
