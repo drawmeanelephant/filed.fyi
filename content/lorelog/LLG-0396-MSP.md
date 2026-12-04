@@ -28,6 +28,23 @@ Corrective handling:
 
 The appeal remains active because one rejected applicant was, by all published criteria, stronger on paper, while another felt unmistakably right to the committee in a way no one could formalize without admitting what they had done.
 
+
+<!-- filed-cooklang
+title: Scholarship With the Memory Served Separately
+id: scholarship-memory-separately
+preparation: 30 minutes, estimated
+yield: 1 documented review
+-->
+```cooklang
+Set @published criteria{1%copy} and @applications{1%set} on the #review table{}. Keep @memories of Harriet{1%folder} nearby, but outside the scoring sheets.
+
+Read each application against the stated criteria. Where a reviewer offers a resemblance, enter the recollection separately; do not make it an eligibility requirement.
+
+Allow ~{1%review cycle} for the appeal. Keep the original scores and the reasons for any change in the #committee record{}.
+
+> The cake may be remembered. It was not requested of the applicants.
+```
+
 ## Related Aphorisms
 
 
