@@ -1,0 +1,146 @@
+{deck}
+version:1
+card:0
+size:[512,342]
+name:"Form 17-B"
+
+{card:desk}
+{widgets}
+title:{"type":"field","pos":[16,10],"size":[480,23],"locked":1,"border":0,"value":"FORM 17-B  /  SEAL VERIFICATION","font":"menu","show":"invert","align":"center"}
+sub:{"type":"field","pos":[20,43],"size":[472,20],"locked":1,"border":0,"value":"CUSTODIAL REGISTER  |  REVISION C","align":"center"}
+footer:{"type":"field","pos":[20,318],"size":[472,16],"locked":1,"border":0,"value":"FILED & FORGOTTEN  /  SEAL CUSTODY","align":"center"}
+intro:{"type":"field","pos":[48,75],"size":[416,50],"locked":1,"border":0,"value":"Verify the matrix presently in service.\nInspect the available records, then initial Field 8.","align":"center"}
+matrix:{"type":"button","pos":[45,145],"size":[195,25],"text":"ACTIVE MATRIX","script":"desk.matrix"}
+record:{"type":"button","pos":[272,145],"size":[195,25],"text":"MATRIX OF RECORD","script":"desk.record"}
+books:{"type":"button","pos":[45,188],"size":[195,25],"text":"IMPRESSION BOOKS","script":"desk.books"}
+form:{"type":"button","pos":[272,188],"size":[195,25],"text":"OPEN FIELD 8","script":"desk.form"}
+compare:{"type":"button","pos":[145,230],"size":[222,25],"text":"ATTEMPT COMPARISON","script":"desk.compare"}
+note:{"type":"field","pos":[50,268],"size":[412,25],"locked":1,"border":0,"value":"Choose an item to inspect.","align":"center"}
+
+{script:desk.matrix}
+on click do
+ go["matrix"]
+end
+{end}
+
+{script:desk.record}
+on click do
+ go["record"]
+end
+{end}
+
+{script:desk.books}
+on click do
+ go["books"]
+end
+{end}
+
+{script:desk.form}
+on click do
+ go["form"]
+end
+{end}
+
+{script:desk.compare}
+on click do
+ go["compare"]
+end
+{end}
+{card:matrix}
+{widgets}
+title:{"type":"field","pos":[16,10],"size":[480,23],"locked":1,"border":0,"value":"MATRIX PRESENTLY IN SERVICE","font":"menu","show":"invert","align":"center"}
+sub:{"type":"field","pos":[20,43],"size":[472,20],"locked":1,"border":0,"value":"CUSTODIAL EVIDENCE","align":"center"}
+footer:{"type":"field","pos":[20,318],"size":[472,16],"locked":1,"border":0,"value":"FILED & FORGOTTEN  /  SEAL CUSTODY","align":"center"}
+body:{"type":"field","pos":[55,90],"size":[402,145],"locked":1,"border":0,"value":"The seal bears the Association name,\nthe correct border device, and a small\nfoundry mark.\n\nThe mark is absent from surviving\npre-1989 impressions.","align":"center"}
+back:{"type":"button","pos":[145,266],"size":[222,25],"text":"RETURN TO REGISTER","script":"matrix.back"}
+
+{script:matrix.back}
+on click do
+ go["desk"]
+end
+{end}
+{card:record}
+{widgets}
+title:{"type":"field","pos":[16,10],"size":[480,23],"locked":1,"border":0,"value":"MATRIX OF RECORD","font":"menu","show":"invert","align":"center"}
+sub:{"type":"field","pos":[20,43],"size":[472,20],"locked":1,"border":0,"value":"CUSTODIAL EVIDENCE","align":"center"}
+footer:{"type":"field","pos":[20,318],"size":[472,16],"locked":1,"border":0,"value":"FILED & FORGOTTEN  /  SEAL CUSTODY","align":"center"}
+body:{"type":"field","pos":[55,90],"size":[402,145],"locked":1,"border":0,"value":"Surrendered to the central registry in 1989.\n\nThe transfer ledger records its removal.\nIt does not record its return.\n\nClarification did not occur.","align":"center"}
+back:{"type":"button","pos":[145,266],"size":[222,25],"text":"RETURN TO REGISTER","script":"record.back"}
+
+{script:record.back}
+on click do
+ go["desk"]
+end
+{end}
+{card:books}
+{widgets}
+title:{"type":"field","pos":[16,10],"size":[480,23],"locked":1,"border":0,"value":"IMPRESSION BOOKS","font":"menu","show":"invert","align":"center"}
+sub:{"type":"field","pos":[20,43],"size":[472,20],"locked":1,"border":0,"value":"CUSTODIAL EVIDENCE","align":"center"}
+footer:{"type":"field","pos":[20,318],"size":[472,16],"locked":1,"border":0,"value":"FILED & FORGOTTEN  /  SEAL CUSTODY","align":"center"}
+body:{"type":"field","pos":[55,90],"size":[402,145],"locked":1,"border":0,"value":"The original books for 1987 through 1990\nwere pulped after a mold inspection.\n\nOlder member certificates survive, but the\nform requires the matrix of record.","align":"center"}
+back:{"type":"button","pos":[145,266],"size":[222,25],"text":"RETURN TO REGISTER","script":"books.back"}
+
+{script:books.back}
+on click do
+ go["desk"]
+end
+{end}
+
+{card:compare}
+{widgets}
+title:{"type":"field","pos":[16,10],"size":[480,23],"locked":1,"border":0,"value":"COMPARISON  /  NOT AVAILABLE","font":"menu","show":"invert","align":"center"}
+sub:{"type":"field","pos":[20,43],"size":[472,20],"locked":1,"border":0,"value":"MATRIX OF RECORD REQUIRED","align":"center"}
+body:{"type":"field","pos":[55,82],"size":[402,150],"locked":1,"border":0,"align":"center","value":"ACTIVE MATRIX: present.\nMATRIX OF RECORD: not available.\n\nPre-1989 certificate impressions survive.\nThey cannot satisfy Field 8.\n\nNo field is provided for the comparison itself."}
+back:{"type":"button","pos":[145,266],"size":[222,25],"text":"RETURN TO REGISTER","script":"compare.back"}
+footer:{"type":"field","pos":[20,318],"size":[472,16],"locked":1,"border":0,"value":"FILED & FORGOTTEN  /  SEAL CUSTODY","align":"center"}
+
+{script:compare.back}
+on click do
+ go["desk"]
+end
+{end}
+
+{card:form}
+{widgets}
+title:{"type":"field","pos":[16,10],"size":[480,23],"locked":1,"border":0,"value":"FIELD 8  /  VERIFICATION","font":"menu","show":"invert","align":"center"}
+sub:{"type":"field","pos":[20,43],"size":[472,20],"locked":1,"border":0,"value":"THE BOX IS PRINTED IN THE CHECKED POSITION","align":"center"}
+footer:{"type":"field","pos":[20,318],"size":[472,16],"locked":1,"border":0,"value":"FILED & FORGOTTEN  /  SEAL CUSTODY","align":"center"}
+body:{"type":"field","pos":[45,83],"size":[422,95],"locked":1,"border":0,"value":"[ X ]  Impression consistent with matrix of record.\n\nThe custodian initials that the printed statement\nhas been examined. The form provides no field\nfor the comparison itself.","align":"center"}
+label:{"type":"field","pos":[75,193],"size":[180,16],"locked":1,"border":0,"value":"CUSTODIAN INITIALS"}
+initials:{"type":"field","pos":[255,187],"size":[120,26],"value":""}
+message:{"type":"field","pos":[45,226],"size":[422,22],"locked":1,"border":0,"value":"Initial the field to enter the matrix in the register.","align":"center"}
+back:{"type":"button","pos":[45,269],"size":[110,25],"text":"RETURN","script":"form.back"}
+submit:{"type":"button","pos":[276,269],"size":[190,25],"text":"INITIAL FIELD 8","script":"form.submit"}
+
+{script:form.back}
+on click do
+ go["desk"]
+end
+{end}
+
+{script:form.submit}
+on click do
+ if 0<count initials.text
+  deck.cards.filed.widgets.result.text:("Initialed: ",initials.text,"\n\nVerification statements initialed: 9\nComparison impressions available: 0")
+  go["filed"]
+ else
+  message.text:"Initials are required."
+ end
+end
+{end}
+{card:filed}
+{widgets}
+title:{"type":"field","pos":[16,10],"size":[480,23],"locked":1,"border":0,"value":"REGISTER  /  COMPLETE","font":"menu","show":"invert","align":"center"}
+sub:{"type":"field","pos":[20,43],"size":[472,20],"locked":1,"border":0,"value":"VERIFICATION IS NOT COMPARISON","align":"center"}
+footer:{"type":"field","pos":[20,318],"size":[472,16],"locked":1,"border":0,"value":"FILED & FORGOTTEN  /  SEAL CUSTODY","align":"center"}
+result:{"type":"field","pos":[45,92],"size":[422,110],"locked":1,"border":0,"value":"","align":"center"}
+closing:{"type":"field","pos":[35,215],"size":[442,55],"locked":1,"border":0,"value":"No document has been returned for seal discrepancy.\n\nNo document has been compared with the matrix of record.","align":"center"}
+restart:{"type":"button","pos":[145,278],"size":[222,25],"text":"RETURN TO REGISTER","script":"filed.restart"}
+
+{script:filed.restart}
+on click do
+ deck.cards.form.widgets.initials.text:""
+ deck.cards.form.widgets.message.text:"Initial the field to enter the matrix in the register."
+ go["desk"]
+end
+{end}

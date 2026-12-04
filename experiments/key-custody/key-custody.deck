@@ -1,0 +1,234 @@
+{deck}
+version:1
+card:0
+size:[512,342]
+name:"Form 7-K"
+
+{card:intro}
+{widgets}
+title:{"type":"field","pos":[16,10],"size":[480,23],"locked":1,"border":0,"value":"FORM 7-K  /  KEY CUSTODY","font":"menu","show":"invert","align":"center"}
+sub:{"type":"field","pos":[20,43],"size":[472,18],"locked":1,"border":0,"value":"ANNUAL ATTESTATION  |  REVISION 4","align":"center"}
+footer:{"type":"field","pos":[20,318],"size":[472,16],"locked":1,"border":0,"value":"FILED & FORGOTTEN  /  MUNICIPAL RECORDS","align":"center"}
+body:{"type":"field","pos":[55,85],"size":[402,155],"locked":1,"border":0,"value":"Four keys are held for Room 312.\n\nThe West Wing was demolished in 1984.\nThe courthouse followed in 1987.\n\nThe ledger is still due.\n\nInspect each key, then complete the ceremony.","align":"center"}
+start:{"type":"button","pos":[156,262],"size":[200,25],"text":"OPEN THE LEDGER","script":"intro.start"}
+
+{script:intro.start}
+on click do
+ go["ledger"]
+end
+{end}
+{card:ledger}
+{widgets}
+title:{"type":"field","pos":[16,10],"size":[480,23],"locked":1,"border":0,"value":"CUSTODY LEDGER","font":"menu","show":"invert","align":"center"}
+sub:{"type":"field","pos":[20,43],"size":[472,18],"locked":1,"border":0,"value":"Select each key to examine it. Return here to file.","align":"center"}
+footer:{"type":"field","pos":[20,318],"size":[472,16],"locked":1,"border":0,"value":"FILED & FORGOTTEN  /  MUNICIPAL RECORDS","align":"center"}
+check1:{"type":"field","pos":[33,79],"size":[23,20],"locked":1,"border":0,"value":"[ ]"}
+key1:{"type":"button","pos":[65,75],"size":[300,25],"text":"7-K-01   /   MASTER, ROOM 312","script":"ledger.key1"}
+check2:{"type":"field","pos":[33,125],"size":[23,20],"locked":1,"border":0,"value":"[ ]"}
+key2:{"type":"button","pos":[65,121],"size":[300,25],"text":"7-K-02   /   NORTH CABINET","script":"ledger.key2"}
+check3:{"type":"field","pos":[33,171],"size":[23,20],"locked":1,"border":0,"value":"[ ]"}
+key3:{"type":"button","pos":[65,167],"size":[300,25],"text":"7-K-03   /   SOUTH CABINET","script":"ledger.key3"}
+check4:{"type":"field","pos":[33,217],"size":[23,20],"locked":1,"border":0,"value":"[ ]"}
+key4:{"type":"button","pos":[65,213],"size":[300,25],"text":"7-K-04   /   UNASSIGNED","script":"ledger.key4"}
+hint:{"type":"field","pos":[34,267],"size":[280,35],"locked":1,"border":0,"value":"Inspected keys are checked.\nNo lock is available for comparison."}
+file:{"type":"button","pos":[351,264],"size":[128,25],"text":"CEREMONY","script":"ledger.file"}
+
+{script:ledger.key1}
+on click do
+ check1.text:"[x]"
+ go["key1"]
+end
+{end}
+
+{script:ledger.key2}
+on click do
+ check2.text:"[x]"
+ go["key2"]
+end
+{end}
+
+{script:ledger.key3}
+on click do
+ check3.text:"[x]"
+ go["key3"]
+end
+{end}
+
+{script:ledger.key4}
+on click do
+ check4.text:"[x]"
+ go["key4"]
+end
+{end}
+
+{script:ledger.file}
+on click do
+ if (check1.text~"[x]") & (check2.text~"[x]") & (check3.text~"[x]") & (check4.text~"[x]")
+  go["ceremony"]
+ else
+  hint.text:"Please inspect all four keys before the ceremony."
+ end
+end
+{end}
+{card:key1}
+script:"key1.view"
+{widgets}
+title:{"type":"field","pos":[16,10],"size":[480,23],"locked":1,"border":0,"value":"KEY 7-K-01","font":"menu","show":"invert","align":"center"}
+sub:{"type":"field","pos":[20,43],"size":[472,18],"locked":1,"border":0,"value":"MASTER  /  ROOM 312","align":"center"}
+footer:{"type":"field","pos":[20,318],"size":[472,16],"locked":1,"border":0,"value":"FILED & FORGOTTEN  /  MUNICIPAL RECORDS","align":"center"}
+
+art:{"type":"field","pos":[75,87],"size":[130,68],"locked":1,"border":0,"value":"  __\n /  \\____/\\_/\\\n \\__/","font":"mono"}
+body:{"type":"field","pos":[202,83],"size":[273,160],"locked":1,"border":0,"value":"Bow bent at the shoulder.\n\nThe bend is consistent with the east-door\nnote in the 1923 inventory.\n\nThe room is unchanged."}
+back:{"type":"button","pos":[145,264],"size":[222,25],"text":"RETURN TO LEDGER","script":"key1.back"}
+
+{script:key1.view}
+on view do
+ deck.cards.ledger.widgets.check1.text:"[x]"
+end
+{end}
+
+{script:key1.back}
+on click do
+ go["ledger"]
+end
+{end}
+{card:key2}
+script:"key2.view"
+{widgets}
+title:{"type":"field","pos":[16,10],"size":[480,23],"locked":1,"border":0,"value":"KEY 7-K-02","font":"menu","show":"invert","align":"center"}
+sub:{"type":"field","pos":[20,43],"size":[472,18],"locked":1,"border":0,"value":"NORTH CABINET","align":"center"}
+footer:{"type":"field","pos":[20,318],"size":[472,16],"locked":1,"border":0,"value":"FILED & FORGOTTEN  /  MUNICIPAL RECORDS","align":"center"}
+
+art:{"type":"field","pos":[75,87],"size":[130,68],"locked":1,"border":0,"value":"  __\n /  \\____/\\_/\\\n \\__/","font":"mono"}
+body:{"type":"field","pos":[202,83],"size":[273,160],"locked":1,"border":0,"value":"Tarnished, legible.\n\nNo locksmith under municipal contract\nrecognizes the cylinder series without\nconsulting a catalog."}
+back:{"type":"button","pos":[145,264],"size":[222,25],"text":"RETURN TO LEDGER","script":"key2.back"}
+
+{script:key2.view}
+on view do
+ deck.cards.ledger.widgets.check2.text:"[x]"
+end
+{end}
+
+{script:key2.back}
+on click do
+ go["ledger"]
+end
+{end}
+{card:key3}
+script:"key3.view"
+{widgets}
+title:{"type":"field","pos":[16,10],"size":[480,23],"locked":1,"border":0,"value":"KEY 7-K-03","font":"menu","show":"invert","align":"center"}
+sub:{"type":"field","pos":[20,43],"size":[472,18],"locked":1,"border":0,"value":"SOUTH CABINET","align":"center"}
+footer:{"type":"field","pos":[20,318],"size":[472,16],"locked":1,"border":0,"value":"FILED & FORGOTTEN  /  MUNICIPAL RECORDS","align":"center"}
+
+art:{"type":"field","pos":[75,87],"size":[130,68],"locked":1,"border":0,"value":"  __\n /  \\____/\\_/\\\n \\__/","font":"mono"}
+body:{"type":"field","pos":[202,83],"size":[273,160],"locked":1,"border":0,"value":"Unaccounted for from 4 to 15 March 1993.\n\nThe ledger has one variance on file.\n\nOpen the exception slip for details."}
+exception:{"type":"button","pos":[155,223],"size":[202,25],"text":"OPEN EXCEPTION SLIP","script":"key3.exception"}
+back:{"type":"button","pos":[145,264],"size":[222,25],"text":"RETURN TO LEDGER","script":"key3.back"}
+
+{script:key3.view}
+on view do
+ deck.cards.ledger.widgets.check3.text:"[x]"
+end
+{end}
+
+{script:key3.back}
+on click do
+ go["ledger"]
+end
+{end}
+
+{script:key3.exception}
+on click do
+ go["exception"]
+end
+{end}
+{card:key4}
+script:"key4.view"
+{widgets}
+title:{"type":"field","pos":[16,10],"size":[480,23],"locked":1,"border":0,"value":"KEY 7-K-04","font":"menu","show":"invert","align":"center"}
+sub:{"type":"field","pos":[20,43],"size":[472,18],"locked":1,"border":0,"value":"UNASSIGNED","align":"center"}
+footer:{"type":"field","pos":[20,318],"size":[472,16],"locked":1,"border":0,"value":"FILED & FORGOTTEN  /  MUNICIPAL RECORDS","align":"center"}
+
+art:{"type":"field","pos":[75,87],"size":[130,68],"locked":1,"border":0,"value":"  __\n /  \\____/\\_/\\\n \\__/","font":"mono"}
+body:{"type":"field","pos":[202,83],"size":[273,160],"locked":1,"border":0,"value":"Intact.\n\nNo corresponding lock was ever identified.\n\nDo not clean the numbers off."}
+back:{"type":"button","pos":[145,264],"size":[222,25],"text":"RETURN TO LEDGER","script":"key4.back"}
+
+{script:key4.view}
+on view do
+ deck.cards.ledger.widgets.check4.text:"[x]"
+end
+{end}
+
+{script:key4.back}
+on click do
+ go["ledger"]
+end
+{end}
+
+{card:exception}
+{widgets}
+title:{"type":"field","pos":[16,10],"size":[480,23],"locked":1,"border":0,"value":"EXCEPTION SLIP  /  1993","font":"menu","show":"invert","align":"center"}
+sub:{"type":"field","pos":[20,43],"size":[472,18],"locked":1,"border":0,"value":"THE ONLY VARIANCE IN THE LEDGER","align":"center"}
+body:{"type":"field","pos":[55,82],"size":[402,145],"locked":1,"border":0,"align":"center","value":"4 MARCH  /  Key 7-K-03 unaccounted.\nRoom status: unchanged.\n\n15 MARCH  /  Key returned.\nRecovered from the custodian's winter coat.\nRoom status: unchanged.\n\nCited annually as evidence of responsive review."}
+back:{"type":"button","pos":[145,264],"size":[222,25],"text":"RETURN TO KEY","script":"exception.back"}
+footer:{"type":"field","pos":[20,318],"size":[472,16],"locked":1,"border":0,"value":"FILED & FORGOTTEN  /  MUNICIPAL RECORDS","align":"center"}
+
+{script:exception.back}
+on click do
+ go["key3"]
+end
+{end}
+
+{card:ceremony}
+{widgets}
+title:{"type":"field","pos":[16,10],"size":[480,23],"locked":1,"border":0,"value":"ANNUAL CEREMONY","font":"menu","show":"invert","align":"center"}
+sub:{"type":"field","pos":[20,43],"size":[472,18],"locked":1,"border":0,"value":"THE CUSTODIAN AND FACILITIES WITNESS","align":"center"}
+footer:{"type":"field","pos":[20,318],"size":[472,16],"locked":1,"border":0,"value":"FILED & FORGOTTEN  /  MUNICIPAL RECORDS","align":"center"}
+oath:{"type":"field","pos":[45,73],"size":[422,65],"locked":1,"border":0,"value":"I verify that keys 7-K-01 through 7-K-04\nare present. The room is unchanged.\nThe building is unchanged. The need is unchanged.","align":"center"}
+name1:{"type":"field","pos":[45,151],"size":[180,18],"locked":1,"border":0,"value":"CUSTODIAN"}
+custodian:{"type":"field","pos":[45,172],"size":[195,24],"value":""}
+name2:{"type":"field","pos":[270,151],"size":[200,18],"locked":1,"border":0,"value":"FACILITIES WITNESS"}
+witness:{"type":"field","pos":[270,172],"size":[195,24],"value":""}
+message:{"type":"field","pos":[45,211],"size":[425,30],"locked":1,"border":0,"value":"Enter both names to complete the attestation.","align":"center"}
+back:{"type":"button","pos":[45,263],"size":[115,25],"text":"LEDGER","script":"ceremony.back"}
+sign:{"type":"button","pos":[295,263],"size":[170,25],"text":"SIGN & FILE","script":"ceremony.sign"}
+
+{script:ceremony.back}
+on click do
+ go["ledger"]
+end
+{end}
+
+{script:ceremony.sign}
+on click do
+ if (deck.cards.ledger.widgets.check1.text~"[x]") & (deck.cards.ledger.widgets.check2.text~"[x]") & (deck.cards.ledger.widgets.check3.text~"[x]") & (deck.cards.ledger.widgets.check4.text~"[x]") & (0<count custodian.text) & (0<count witness.text)
+  deck.cards.filed.widgets.signatures.text:("Custodian: ",custodian.text,"\nWitness: ",witness.text)
+  go["filed"]
+ else
+  message.text:"Inspect all four keys and enter both names."
+ end
+end
+{end}
+{card:filed}
+{widgets}
+title:{"type":"field","pos":[16,10],"size":[480,23],"locked":1,"border":0,"value":"FORM 7-K  /  FILED","font":"menu","show":"invert","align":"center"}
+sub:{"type":"field","pos":[20,43],"size":[472,18],"locked":1,"border":0,"value":"ACTIVE-BUILDINGS CABINET","align":"center"}
+footer:{"type":"field","pos":[20,318],"size":[472,16],"locked":1,"border":0,"value":"FILED & FORGOTTEN  /  MUNICIPAL RECORDS","align":"center"}
+body:{"type":"field","pos":[48,75],"size":[416,120],"locked":1,"border":0,"value":"All keys are present or accounted for.\n\nRoom status: unchanged.\n\nThe demolished-buildings cabinet was itself\ndemolished. The ledger is filed here.","align":"center"}
+signatures:{"type":"field","pos":[45,200],"size":[422,44],"locked":1,"border":0,"value":"","align":"center"}
+again:{"type":"button","pos":[155,267],"size":[202,25],"text":"BEGIN AGAIN","script":"filed.again"}
+
+{script:filed.again}
+on click do
+ deck.cards.ledger.widgets.check1.text:"[ ]"
+ deck.cards.ledger.widgets.check2.text:"[ ]"
+ deck.cards.ledger.widgets.check3.text:"[ ]"
+ deck.cards.ledger.widgets.check4.text:"[ ]"
+ deck.cards.ledger.widgets.hint.text:"Inspected keys are checked.\nNo lock is available for comparison."
+ deck.cards.ceremony.widgets.message.text:"Enter both names to complete the attestation."
+ deck.cards.ceremony.widgets.custodian.text:""
+ deck.cards.ceremony.widgets.witness.text:""
+ go["intro"]
+end
+{end}

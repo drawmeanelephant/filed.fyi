@@ -82,6 +82,10 @@ All keys are present or accounted for.
 
 Room status: unchanged.
 
+## Interactive adaptation
+
+[Inspect the keys and complete Form 7-K](https://filed.fyi/experiments/key-custody/index.html).
+
 ## Related
 
 - [[reference/FREF-0240-CMRC|Commemorative Ribbon Custody]], adjacent artifact continuity
