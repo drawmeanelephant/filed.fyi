@@ -22,7 +22,7 @@
 | Structural-only excluded (parentEntry) | 1632 |
 | Current-source relationships discovered | 1095 |
 | RAG pack relations exported | 1085 |
-| RAG documents seen in packs | 2688 |
+| RAG documents seen in packs | 2689 |
 | Context relationships exported | 3280 |
 | Unresolved current-source declarations | 0 |
 

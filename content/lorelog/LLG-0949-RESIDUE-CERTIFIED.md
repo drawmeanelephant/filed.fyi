@@ -46,7 +46,7 @@ The addendum's M5 schedule contained:
 | 31 Aug | Hall booking for 12 September; purchase of 90 folding-chair hire covers | Scout Hut warden |
 | 12 Sep | 90 chairs set out; 14 attendees; minutes signed | Committee secretary |
 
-Field 2 retained the original clip. Field 3 named the Scout Hut. Field 4 stated that Rusk could reserve a room, alter his work rota, and leave the meeting. The witness declaration attested that the residue occurred outside the originating platform.
+Field M2 retained the original clip. Field M3 named the Scout Hut. Field M4 stated that Rusk could reserve a room, alter his work rota, and leave the meeting. Field M6 attested that the residue occurred outside the originating platform.
 
 The resubmission did not ask him to demonstrate that Merrow possessed a lido.
 
@@ -56,7 +56,7 @@ Window 3 scored the resubmission at 83: Origin 26, Agency 32, Residue 25. The ex
 
 The annotation read:
 
-> Originating artifact remains platform-routed and its consultation claim is not corroborated locally. Certification attaches to the subsequent local event named in Field M1. Residue establishes local agency and durable consequence. Residue does not establish the factual account of the originating artifact.
+> Originating artifact remains platform-routed and its consultation claim is not corroborated locally. Certification attaches to the subsequent local event named in Field M1A. Residue establishes local agency and durable consequence. Residue does not establish the factual account of the originating artifact.
 
 The short docket title was *Merrow Lido Defence Assembly — Certified Genuine*.
 

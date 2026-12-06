@@ -36,7 +36,7 @@ Repairs before intake:
   payment 7 February 2022;
 - claim issued 3 October 2022; 280 payments within six years = £350.00, 290
   earlier payments statute-barred;
-- no interest and no further costs beyond the £55.00 issue fee, avoiding an
+- no interest and no further costs beyond the £70.00 paper-issue fee (corrected from £55.00 during review), avoiding an
   unsupported assessed-costs figure;
 - the 1974 merger concerns collecting only and does not itself extinguish
   membership or benefit;

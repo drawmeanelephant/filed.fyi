@@ -35,13 +35,15 @@ The addendum is used where a GEX-2R resubmission concerns a subsequent local eve
 
 > **Field M1 — Original filing reference.** Enter the GEX-2R case number and the original classification. The original score is not deleted.
 >
+> **Field M1A — Subsequent event name.** Enter the name and date range of the local event being certified separately from the originating artifact.
+>
 > **Field M2 — Originating artifact.** Attach the post, clip, notification, or dashboard object. Do not substitute a description of local response for the object itself.
 >
 > **Field M3 — Local anchor.** Give a physical address at which the filer acted. A platform group administered locally is not, by itself, a local anchor.
 >
 > **Field M4 — Agency evidence.** Identify what the filer could change, interrupt, leave, or refuse. Reactions available only through the originating platform carry reduced weight.
 >
-> **Field M5 — Residue schedule.** Supply three dated items separated by at least fourteen days. Acceptable items include signed attendance sheets, room-hire invoices, changed rotas, and witnessed alterations in ordinary routine.
+> **Field M5 — Residue schedule.** Supply at least three dated items spanning a period of at least fourteen days. Acceptable items include signed attendance sheets, room-hire invoices, changed rotas, and witnessed alterations in ordinary routine.
 >
 > **Field M6 — Witness declaration.** A witness must attest that the residue occurred outside the originating platform. The witness need not agree with the filer's interpretation.
 
