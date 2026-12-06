@@ -9,4 +9,4 @@ tags: ["lorelog"]
 
 Chronological lore entries logged by the Filed team.
 
-Count: 213 records.
+Count: 216 records.

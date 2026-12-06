@@ -9,4 +9,4 @@ tags: ["mascots"]
 
 The mascot menagerie catalogued in the Filed corpus.
 
-Count: 261 records.
+Count: 262 records.
