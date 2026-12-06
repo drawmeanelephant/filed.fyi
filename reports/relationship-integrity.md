@@ -5,25 +5,25 @@
 **Repair:** `scripts/repair_relationships.py`  
 **Validation:** `scripts/validate_relationships.py`  
 **Recovery:** `metadata/relationship-map.jsonl` + `metadata/relationship-recovery.json` (provenance commit `6abe4416`)  
-**Generated:** 2026-08-25
+**Generated:** 2026-12-06
 
 ## Relationship export
 
 | metric | value |
 |---|---|
-| Canonical relationships exported | 2356 across 1334 records |
-| Legacy declared relationships discovered | 2661 |
-| Legacy relationships resolved | 2602 |
+| Canonical relationships exported | 3248 across 1517 records |
+| Legacy declared relationships discovered | 2631 |
+| Legacy relationships resolved | 2572 |
 | Legacy relationships unresolved (missing target) | 54 |
 | Legacy relationships ambiguous | 4 |
 | Legacy self-links (excluded) | 0 |
 | Legacy declarations from unmigrated sources | 1 |
-| Legacy duplicate declarations removed (per-record dedup) | 361 |
+| Legacy duplicate declarations removed (per-record dedup) | 356 |
 | Structural-only excluded (parentEntry) | 1632 |
-| Current-source relationships discovered | 123 |
-| RAG pack relations exported | 70 |
-| RAG documents seen in packs | 2345 |
-| Context relationships exported | 2356 |
+| Current-source relationships discovered | 1063 |
+| RAG pack relations exported | 1053 |
+| RAG documents seen in packs | 2674 |
+| Context relationships exported | 3248 |
 | Unresolved current-source declarations | 0 |
 
 ## Summary
@@ -71,18 +71,18 @@ fails if any row does not reconcile.
 
 | step | count |
 |---|---|
-| Pre-migration declared relationships (legacy audit scope) | 4293 |
+| Pre-migration declared relationships (legacy audit scope) | 4263 |
 | − Structural-only excluded (parentEntry) | 1632 |
-| = Semantic legacy declarations recovered | 2661 |
-| &nbsp;&nbsp;· resolved | 2602 |
+| = Semantic legacy declarations recovered | 2631 |
+| &nbsp;&nbsp;· resolved | 2572 |
 | &nbsp;&nbsp;· unresolved (missing target) | 54 |
 | &nbsp;&nbsp;· ambiguous | 4 |
 | &nbsp;&nbsp;· self-link (excluded) | 0 |
 | &nbsp;&nbsp;· source-unmigrated | 1 |
-| − Duplicate declarations removed (per-record dedup) | 361 |
-| = Legacy-contributed canonical edges | 2241 |
-| + Current-source relationships exported | 115 |
-| = Total canonical relationships exported | 2356 |
+| − Duplicate declarations removed (per-record dedup) | 356 |
+| = Legacy-contributed canonical edges | 2216 |
+| + Current-source relationships exported | 1032 |
+| = Total canonical relationships exported | 3248 |
 
 **Intentionally excluded from the canonical export:** structural-only parentEntry declarations (1632); declarations from unmigrated legacy sources (1); content-residue quarantined declarations (18 in 146 files, outside the legacy audit scope).
 
