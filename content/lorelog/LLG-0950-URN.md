@@ -66,7 +66,7 @@ Quince's reconciliation for 18 July records:
 | Darts amount subsequently authorized by motion | £388.00 |
 | Urn element repair | £86.40 |
 | Kettle element replacement, two | £31.20 |
-| Balance carried to hall fabric reserve | −£263.60 |
+| Balance carried to hall fabric reserve | −£505.60 |
 
 The urn repair was approved at the same emergency meeting. No member opposed it. The urn has boiled at every fête since 1963, according to the minutes. The repair invoice does not state whether the element had boiled at this one.
 
@@ -74,7 +74,7 @@ The urn repair was approved at the same emergency meeting. No member opposed it.
 
 The fête's annual report records a successful continuous tea service, a fully subscribed raffle, and a community commitment to junior sport.
 
-The report does not record the eleven kettle boils, the two replacement kettles, or the £263.60 transferred from the fabric reserve. It records the urn as serviced and returned to operation.
+The report does not record the eleven kettle boils, the two replacement kettles, or the £505.60 transferred from the fabric reserve. It records the urn as serviced and returned to operation.
 
 Pell retained the old element in a paper bag. She has offered it to the committee for the appliance drawer. The drawer contains the UTC-1 forms and no element.
 

@@ -4,7 +4,7 @@ id: lorelog/LLG-0949-RESIDUE-CERTIFIED
 parent: lorelog
 status: published
 tags: ["lorelog", "doge", "provenance", "residue", "civic-assembly", "lido", "feed-adjacent"]
-relations: [relates_to=reference/FREF-0953-GEX2R, relates_to=lorelog/LLG-0350-DOGE-CHARTER, relates_to=lorelog/LLG-0352-DOGE-RUBRIC, relates_to=lorelog/LLG-0360-RAGE-CHARTER, relates_to=limericks/LIM-LLG-0949-RESIDUE-CERTIFIED, relates_to=haikus/HAI-LLG-0949-RESIDUE-CERTIFIED, relates_to=aphorisms/APH-FREF-0953-GEX2R]
+relations: [relates_to=reference/FREF-0953-GEX2R, relates_to=lorelog/LLG-0355-GEX-2R, relates_to=lorelog/LLG-0350-DOGE-CHARTER, relates_to=lorelog/LLG-0352-DOGE-RUBRIC, relates_to=lorelog/LLG-0360-RAGE-CHARTER, relates_to=limericks/LIM-LLG-0949-RESIDUE-CERTIFIED, relates_to=haikus/HAI-LLG-0949-RESIDUE-CERTIFIED, relates_to=aphorisms/APH-FREF-0953-GEX2R]
 ---
 
 # The Bellwether Lido Demolition Filing
@@ -15,7 +15,7 @@ relations: [relates_to=reference/FREF-0953-GEX2R, relates_to=lorelog/LLG-0350-DO
 
 **Misfiled under:** Community Engagement, Evidence of Impact.
 
-**Log sources:** Initial filing GEX-114, originating clip and distribution note, Form GEX-2R resubmission, Field 5 residue schedule, Window 3 receipt stamp, citation slips from the Corridor Allocation Board.
+**Log sources:** Initial filing GEX-114, originating clip and distribution note, Form GEX-2R resubmission, Addendum GEX-2R-M residue schedule, Window 3 receipt stamp, citation slips from the Corridor Allocation Board.
 
 ## Incident Record
 
@@ -35,9 +35,9 @@ No such proposal existed.
 
 ## Resubmission
 
-On 14 September, Rusk submitted Form GEX-2R for an experience named *The Merrow Lido Defence Assembly, 17 August to 12 September*.
+On 14 September, Rusk submitted Form GEX-2R with Addendum GEX-2R-M for an experience named *The Merrow Lido Defence Assembly, 17 August to 12 September*. He had checked Section D's fourth box: *the classification itself has become part of the experience*.
 
-The Field 5 schedule contained:
+The addendum's M5 schedule contained:
 
 || Date | Item | Witness |
 |---|---|---|
@@ -52,11 +52,11 @@ The resubmission did not ask him to demonstrate that Merrow possessed a lido.
 
 ## Certification
 
-Window 3 scored the resubmission at 88: Origin 26, Agency 32, Residue 30. The experience was certified Genuine with Annotation.
+Window 3 scored the resubmission at 83: Origin 26, Agency 32, Residue 25. The experience was certified with annotation.
 
 The annotation read:
 
-> Originating artifact remains platform-routed and its consultation claim is not corroborated locally. Certification attaches to the subsequent local event named in Field 1A. Residue establishes local agency and durable consequence. Residue does not establish the factual account of the originating artifact.
+> Originating artifact remains platform-routed and its consultation claim is not corroborated locally. Certification attaches to the subsequent local event named in Field M1. Residue establishes local agency and durable consequence. Residue does not establish the factual account of the originating artifact.
 
 The short docket title was *Merrow Lido Defence Assembly — Certified Genuine*.
 
@@ -66,9 +66,9 @@ The certificate did not carry the annotation on its face.
 
 The Corridor Allocation Board received the certificate as supporting evidence in a dispute about whether a northern bypass would separate Merrow from recreational water.
 
-The Board's citation slip names Rusk as *local lido campaign convenor*. The slip records 71 residents, three dated assemblies, employer-confirmed rota change, and a certified Genuine score of 88. It does not record the 41-second clip, the 28-point initial score, or the committee's resolution concerning a proposal that did not exist.
+The Board's citation slip names Rusk as *local lido campaign convenor*. The slip records 71 residents, three dated assemblies, employer-confirmed rota change, and a certified score of 83. The three assemblies are the Board's count; the addendum schedule records two meetings and one rota entry. The slip does not record the 41-second clip, the 28-point initial score, or the committee's resolution concerning a proposal that did not exist.
 
-The Board requested the full supplement. The supplement was supplied. The Board's summary retained the short title.
+The Board requested the full addendum. The addendum was supplied. The Board's summary retained the short title.
 
 Rusk was invited to address the Board as a community witness on 2 October. He declined because his Saturday shift had again been changed.
 
@@ -90,10 +90,11 @@ The annotation remains at Window 3. The short title is cited.
 
 ## Related
 
-- [[reference/FREF-0953-GEX2R|Form GEX-2R — Local Residue Resubmission Supplement]]
+- [[reference/FREF-0953-GEX2R|Addendum GEX-2R-M — Local Residue Schedule]]
+- [[lorelog/LLG-0355-GEX-2R|DOGE Supplemental Form GEX-2R]], governing resubmission instrument
 - [[lorelog/LLG-0350-DOGE-CHARTER|DOGE Charter]], origin, agency, and residue
 - [[lorelog/LLG-0352-DOGE-RUBRIC|DOGE Scoring Rubric]], score bands and residue
 - [[lorelog/LLG-0360-RAGE-CHARTER|RAGE Charter]], platform-routed anger
 - [[limericks/LIM-LLG-0949-RESIDUE-CERTIFIED|Limerick: The Bellwether Lido Filing]]
 - [[haikus/HAI-LLG-0949-RESIDUE-CERTIFIED|Haiku: The Bellwether Lido Filing]]
-- [[aphorisms/APH-FREF-0953-GEX2R|Aphorisms: Local Residue Resubmission Supplement]]
+- [[aphorisms/APH-FREF-0953-GEX2R|Aphorisms: Addendum GEX-2R-M]]

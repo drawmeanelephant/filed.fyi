@@ -11,18 +11,18 @@ relations: [relates_to=lorelog/LLG-0948-ACKNOWLEDGMENT-CARD]
 
 ## Haikus
 
-Warm changing room  
-A towel folded on the bench  
-No one in the pool  
-
-
-
-Eleven cards  
-One name at the reception desk  
-The guest pays full price  
+Late November rain  
+A card across the counter  
+Towel folded twice  
 
 
 
 Steam on the mirror  
-The towel folded again  
-The rate due Friday
+She sits in the changing room  
+Her shoes still laced up  
+
+
+
+Forty minutes pass  
+The pool water holds its light  
+She takes the dry towel

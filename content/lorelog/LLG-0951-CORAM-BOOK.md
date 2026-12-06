@@ -59,7 +59,9 @@ The estate then claimed repayment of the £711.25 entered on book 3,118. The soc
 
 Mrs. Coram's belief was not established by documentary evidence. No letter from her was produced. The society's receipts did not state that no benefit attached to the third status.
 
-The district judge held that a payment entered as a contribution cannot be treated as a gift merely because it failed to confer the benefit the payer sought. Judgment was entered on 3 October 2022 for the payments made on or after 3 October 2016, the limitation date pleaded by the society.
+The claim was issued on 3 October 2022. The society pleaded limitation for payments made before 3 October 2016.
+
+The district judge held that a payment entered as a contribution cannot be treated as a gift merely because it failed to confer the benefit the payer sought. Judgment was entered on 17 April 2023 for the payments made on or after 3 October 2016.
 
 || Claim component | Payments | Amount |
 |---|---:|---:|
@@ -67,7 +69,7 @@ The district judge held that a payment entered as a contribution cannot be treat
 | Earlier payments, statute-barred | 289 | £361.25 |
 | Judgment for the estate | 280 | £350.00 |
 
-No interest was awarded. The estate recovered the £55.00 issue fee. No further costs were awarded.
+No interest was awarded. The estate recovered the £70.00 paper-issue fee. No further costs were awarded.
 
 The funeral benefit on book 3,119 was not before the court.
 
@@ -86,7 +88,7 @@ The society's actuary recommended in 2020 that continuance receipts be held in a
 
 ## Disposition
 
-Estate of M. Coram: £350.00 recovered, £55.00 issue fee, funeral benefit not determined.
+Estate of M. Coram: £350.00 recovered, £70.00 paper-issue fee, funeral benefit not determined.
 
 Book 3,118 closed 30 September 2023. The closure reason field is blank.
 

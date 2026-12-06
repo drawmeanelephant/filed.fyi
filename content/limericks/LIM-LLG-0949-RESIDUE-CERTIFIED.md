@@ -9,8 +9,8 @@ relations: [relates_to=lorelog/LLG-0949-RESIDUE-CERTIFIED]
 
 # The Bellwether Lido Filing
 
-A lido that never was there  
-Was defended with posters and care;  
+The lido had closed in '88,  
+But the posters still carried the date;  
 The chairs numbered ninety,  
 The crowd numbered fourteen,  
 And Rusk changed his shift for the affair.  

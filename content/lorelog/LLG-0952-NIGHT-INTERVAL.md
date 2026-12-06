@@ -67,7 +67,7 @@ The Community Trust's quarter-end summary records:
 
 The referral closed on 16 November. Interim night support was considered and not commissioned. The summary records no reason. The closure entry is attached to the referral.
 
-The unsigned-custody rule for detached objects does not apply to the interval. An object may remain on a shelf while no office accepts it. The turns could not remain unperformed.
+The unsigned-custody rule for detached objects does not apply to the interval. An object may remain on a shelf while no office accepts it. The turns could not remain unperformed without consequence.
 
 ## Reviewer Notes
 

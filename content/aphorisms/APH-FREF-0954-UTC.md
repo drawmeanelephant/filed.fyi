@@ -15,4 +15,4 @@ Pell has filled the reserve kettles since 2009. The urn has attended every fête
 
 The old element was offered to the appliance drawer. The forms already had a place there.
 
-The raffle raised £212. The applause raised another £388.
+The raffle raised £212. The motion authorized another £388 after the invoice.

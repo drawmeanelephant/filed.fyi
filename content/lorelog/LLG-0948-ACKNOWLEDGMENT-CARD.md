@@ -31,6 +31,8 @@ Form 22-C cards are not issued to the pool. Hallow Baths receives a monthly sche
 
 The reception desk accepts cards from any member of the bearer's household. No household membership check is performed. Between 4 December and 18 February, one household presented eleven cards. Okafor admitted each bearer. The household name did not match any single refusal on the schedule.
 
+The 4 December pair is entered under a separate surname. The eleven-card household is the surname repeated on 11 December, 19 December, and 18 February.
+
 Okafor's notebook records:
 
 || Date | Entry |

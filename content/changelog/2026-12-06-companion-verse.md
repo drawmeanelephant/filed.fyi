@@ -14,7 +14,7 @@ tags: ["changelog", "limericks", "haikus", "aphorisms", "companion-verse", "LLG-
 ## What changed
 
 - `LIM-LLG-0948-ACKNOWLEDGMENT-CARD` replaced. The previous version's "exactly as old" rhyme was broken; the new one keeps the rate refusal, the towel, and the due date.
-- `LIM-LLG-0949-RESIDUE-CERTIFIED` replaced. The new version keeps the nonexistent lido, the ninety chairs, the fourteen attendees, and Rusk's changed shift.
+- `LIM-LLG-0949-RESIDUE-CERTIFIED` replaced. The new version keeps the lido closed in 1988, the posters, the ninety chairs, the fourteen attendees, and Rusk's changed shift.
 - `LIM-LLG-0950-URN` retained with punctuation and capitalization normalized. The green lamp, kettle, raffle, invoice, and fabric reserve were already the right material.
 - `LIM-LLG-0951-CORAM-BOOK` replaced. The new version uses the book, the widow's continued payments, and the judgment rather than forcing a rhyme on "indecent."
 - `LIM-LLG-0952-NIGHT-INTERVAL` retained with punctuation and capitalization normalized. The calls, unstaffed night, omitted turns, and unanswered wall were already the right material.
