@@ -11,8 +11,8 @@ relations: [relates_to=reference/FREF-0954-UTC, relates_to=lorelog/LLG-0950-URN]
 
 The lamp blinked every time. The water stayed cold.
 
-The kettle did all the work and was entered as a source.
+Pell has filled the reserve kettles since 2009. The urn has attended every fête.
 
-The old element is in a paper bag. The drawer is full of proof of tea.
+The old element was offered to the appliance drawer. The forms already had a place there.
 
-The raffle was authorized twice: once by the room, once by the invoice.
+The raffle raised £212. The applause raised another £388.

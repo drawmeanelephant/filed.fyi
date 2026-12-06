@@ -11,18 +11,18 @@ relations: [relates_to=lorelog/LLG-0951-CORAM-BOOK]
 
 ## Haikus
 
-Book three-one-one-eight  
-A pencil mark each Monday  
-The name still alive  
+One twenty-five  
+Mrs. Veen opens the book  
+And enters the date  
 
 
 
-Fifty-pence pieces  
-Counted on the kitchen table  
-No one says his name  
+Week after week, ink  
+Runs down the ruled paper  
+A sum in each row  
 
 
 
-Closure field left blank  
-The collector's rubber band  
-Monday comes again
+September's last day  
+The book is closed; on the form  
+The reason left blank

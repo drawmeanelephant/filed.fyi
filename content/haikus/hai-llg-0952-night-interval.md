@@ -17,12 +17,12 @@ The kettle downstairs
 
 
 
-Five days of fever  
-The line at two left empty  
-Rain on the window  
+Two nights in a row  
+The two o'clock spaces blank  
+On the turning chart  
 
 
 
-Grade two at morning  
-The nurse writes in a small hand  
-The rota unchanged
+Friday, eight a.m.  
+Grade two at the sacrum  
+The nurse makes a note

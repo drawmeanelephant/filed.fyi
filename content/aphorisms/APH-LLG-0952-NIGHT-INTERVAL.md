@@ -9,10 +9,10 @@ relations: [relates_to=lorelog/LLG-0952-NIGHT-INTERVAL]
 
 # The Night Interval
 
-The rota was delivered in full. The night was not in the rota.
+At 02:00, S. Fell entered her initials on the turning chart. The service checked the chart later.
 
-The chart recorded the turn and not the hour it cost.
+The morning visit recorded Mrs. Fell clean and fed. Her daughter had been there before work.
 
-Two empty boxes were the only part of the night the service could read.
+The letter thanked S. Fell for her dedication. It arrived after the nights she had been ill.
 
-The referral was correct about the morning. It did not mention who had been awake for it.
+Annex B named M. Fell as the main carer in October 2026. He had died the previous November.

@@ -9,10 +9,10 @@ relations: [relates_to=lorelog/LLG-0951-CORAM-BOOK]
 
 # The Coram Contribution Book
 
-The third status had no refund field. It had a total.
+Mrs. Coram voted at the annual meeting. Her weekly payment was entered in another book.
 
-The collector was paid the same whether the book belonged to the living or the dead.
+The collector came each week. The receipt did not say what the payment would provide.
 
 A memorial payment is easy to enter. It is harder to return without deciding who it was for.
 
-The closure field was blank. The account had been balanced for eleven years.
+Book 3,118 was closed in 2023. The space for a reason was left blank.

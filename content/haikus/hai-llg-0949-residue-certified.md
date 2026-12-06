@@ -11,15 +11,15 @@ relations: [relates_to=lorelog/LLG-0949-RESIDUE-CERTIFIED]
 
 ## Haikus
 
-Ninety chairs at dusk  
-Fourteen coats along the row  
-The pool was elsewhere  
+Late summer meeting  
+The folding chairs are set out  
+Ninety chair covers  
 
 
 
-Postcards in a box  
-The scout hut invoice is paid  
-One signature dries  
+Fourteen people sit  
+A chair leg scrapes on the floor  
+The minutes are signed  
 
 
 

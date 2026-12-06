@@ -9,9 +9,9 @@ relations: [relates_to=reference/FREF-0953-GEX2R, relates_to=lorelog/LLG-0949-RE
 
 # Local Residue Resubmission Supplement
 
-The employer confirmed the shift change. The pool did not confirm the pool.
+Rusk changed his Saturday shift for the committee. He changed it again and missed the hearing.
 
-Ninety chairs were hired. Fourteen people came. The invoice was local either way.
+The hut warden could confirm the booking and the payment. The pool was outside his duties.
 
 A witness may attest that a thing happened without agreeing that it should have.
 

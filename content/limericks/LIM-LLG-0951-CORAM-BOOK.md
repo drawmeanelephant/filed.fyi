@@ -9,8 +9,8 @@ relations: [relates_to=lorelog/LLG-0951-CORAM-BOOK]
 
 # The Coram Contribution Book
 
-His book stayed open, it's said,  
-Long after the member was dead;  
-The widow paid through,  
-Though nothing was due,  
-And the closure was left blank instead.  
+Every week I went round to her door,  
+And she paid as she had done before.  
+I wrote down what she gave  
+By the name on his grave,  
+And her own book was left out once more.  
