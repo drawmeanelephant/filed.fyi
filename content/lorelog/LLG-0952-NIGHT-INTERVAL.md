@@ -4,7 +4,7 @@ id: lorelog/LLG-0952-NIGHT-INTERVAL
 parent: lorelog
 status: published
 tags: ["lorelog", "district-nursing", "continuing-care", "informal-care", "night-turns", "custody"]
-relations: [relates_to=reference/FREF-0951-UCR, relates_to=lorelog/LLG-0390-KCL, relates_to=reference/FREF-0630-CWLV, relates_to=reference/FREF-0670-GTCAP, relates_to=limericks/LIM-LLG-0952-NIGHT-INTERVAL]
+relations: [relates_to=reference/FREF-0951-UCR, relates_to=lorelog/LLG-0390-KCL, relates_to=reference/FREF-0630-CWLV, relates_to=reference/FREF-0670-GTCAP, relates_to=limericks/LIM-LLG-0952-NIGHT-INTERVAL, relates_to=haikus/HAI-LLG-0952-NIGHT-INTERVAL, relates_to=aphorisms/APH-LLG-0952-NIGHT-INTERVAL]
 ---
 
 # The Night Interval at Ruskin Discharge
@@ -94,3 +94,5 @@ Rota: unchanged.
 - [[reference/FREF-0630-CWLV|Courtesy Without Leverage]], acknowledgment and unchanged rota
 - [[reference/FREF-0670-GTCAP|Gratitude Capture]], informal-carer dedication
 - [[limericks/LIM-LLG-0952-NIGHT-INTERVAL|Limerick: The Night Interval]]
+- [[haikus/HAI-LLG-0952-NIGHT-INTERVAL|Haiku: The Night Interval]]
+- [[aphorisms/APH-LLG-0952-NIGHT-INTERVAL|Aphorisms: The Night Interval]]

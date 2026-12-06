@@ -9,10 +9,10 @@ relations: [relates_to=reference/FREF-0954-UTC, relates_to=lorelog/LLG-0950-URN]
 
 # Continuous Tea Appliance and Service Return
 
-A green lamp certifies the supply side of the thermostat. It does not certify tea.
+The lamp blinked every time. The water stayed cold.
 
-A continuous service may depend on an appliance that is not continuous.
+The kettle did all the work and was entered as a source.
 
-The emergency kettle becomes overflow capacity when the emergency is no longer entered on the form.
+The old element is in a paper bag. The drawer is full of proof of tea.
 
-Applause can authorize a minibus contribution twice: once in the room, once after the invoice.
+The raffle was authorized twice: once by the room, once by the invoice.

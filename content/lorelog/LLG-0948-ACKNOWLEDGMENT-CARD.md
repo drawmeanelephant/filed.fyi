@@ -4,7 +4,7 @@ id: lorelog/LLG-0948-ACKNOWLEDGMENT-CARD
 parent: lorelog
 status: published
 tags: ["lorelog", "rate-relief", "acknowledgment", "leisure-access", "gratitude", "leverage", "winter"]
-relations: [relates_to=reference/FREF-0952-CAC, relates_to=reference/FREF-0630-CWLV, relates_to=reference/FREF-0670-GTCAP, relates_to=reference/FREF-0510-AKDB, relates_to=limericks/LIM-LLG-0948-ACKNOWLEDGMENT-CARD]
+relations: [relates_to=reference/FREF-0952-CAC, relates_to=reference/FREF-0630-CWLV, relates_to=reference/FREF-0670-GTCAP, relates_to=reference/FREF-0510-AKDB, relates_to=limericks/LIM-LLG-0948-ACKNOWLEDGMENT-CARD, relates_to=haikus/HAI-LLG-0948-ACKNOWLEDGMENT-CARD, relates_to=aphorisms/APH-FREF-0952-CAC]
 ---
 
 # The Winter Acknowledgments at Hallow Baths
@@ -94,3 +94,5 @@ The Council accepted the Leisure Access Officer's request for 2,000 additional c
 - [[reference/FREF-0670-GTCAP|Gratitude Capture]], letters and unresolved conditions
 - [[reference/FREF-0510-AKDB|Acknowledgment Deletion Bias]], summary survival
 - [[limericks/LIM-LLG-0948-ACKNOWLEDGMENT-CARD|Limerick: The Winter Acknowledgments]]
+- [[haikus/HAI-LLG-0948-ACKNOWLEDGMENT-CARD|Haiku: The Winter Acknowledgments]]
+- [[aphorisms/APH-FREF-0952-CAC|Aphorisms: Civic Acknowledgment Card]]

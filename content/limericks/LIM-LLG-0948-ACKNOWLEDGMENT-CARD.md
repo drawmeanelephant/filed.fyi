@@ -9,8 +9,8 @@ relations: [relates_to=lorelog/LLG-0948-ACKNOWLEDGMENT-CARD]
 
 # The Winter Acknowledgments
 
-A rate was refused in the cold;  
-the card let her towel unfold.  
-She stayed in the heat  
-with unburdened feet,  
-and the rate was exactly as old.  
+A towel and a warm room were due,  
+According to form twenty-two;  
+She sat with her feet  
+In the changing-room heat,  
+And paid when the bill came through.  

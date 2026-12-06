@@ -9,10 +9,10 @@ relations: [relates_to=reference/FREF-0952-CAC, relates_to=lorelog/LLG-0948-ACKN
 
 # Civic Acknowledgment Card
 
-Access is leverage. The rate is not made smaller by a warmer room.
+The attendant was thanked by name. The account was not changed.
 
-A card can admit a household that the refusal did not name.
+A guest paid full price at a door where eleven cards had been free. Nobody at the desk called this a discrepancy.
 
-The thank-you letter is evidence that something happened. It is not evidence that the right thing happened.
+The survey asked whether she had been treated with dignity. It did not ask whether the house was warm.
 
-A lower appeal rate may record a shorter dispute. It may also record a warmer place to wait.
+The card was good for one visit. The rate was good for twelve months.

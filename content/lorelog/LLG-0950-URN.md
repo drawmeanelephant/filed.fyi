@@ -4,7 +4,7 @@ id: lorelog/LLG-0950-URN
 parent: lorelog
 status: published
 tags: ["lorelog", "village-fete", "continuous-tea", "appliance-verification", "raffle", "chamber-assent", "kettle"]
-relations: [relates_to=reference/FREF-0954-UTC, relates_to=lorelog/LLG-0007-COMA, relates_to=lorelog/LLG-0819-K, relates_to=reference/FREF-0230-CMAL, relates_to=limericks/LIM-LLG-0950-URN]
+relations: [relates_to=reference/FREF-0954-UTC, relates_to=lorelog/LLG-0007-COMA, relates_to=lorelog/LLG-0819-K, relates_to=reference/FREF-0230-CMAL, relates_to=limericks/LIM-LLG-0950-URN, relates_to=haikus/HAI-LLG-0950-URN, relates_to=aphorisms/APH-FREF-0954-UTC]
 ---
 
 # Continuous Tea at St. Swithin's Fête
@@ -103,3 +103,5 @@ Pell has ordered a fourth kettle for 2027 and listed it as overflow capacity.
 - [[lorelog/LLG-0819-K|Null-State Resonance]], positive feedback from broken verification
 - [[reference/FREF-0230-CMAL|Chamber Meal Assent and Disposition Notes]], applause and authorization
 - [[limericks/LIM-LLG-0950-URN|Limerick: Continuous Tea]]
+- [[haikus/HAI-LLG-0950-URN|Haiku: Continuous Tea at St. Swithin's]]
+- [[aphorisms/APH-FREF-0954-UTC|Aphorisms: Continuous Tea Appliance and Service Return]]

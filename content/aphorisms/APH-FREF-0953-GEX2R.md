@@ -9,10 +9,10 @@ relations: [relates_to=reference/FREF-0953-GEX2R, relates_to=lorelog/LLG-0949-RE
 
 # Local Residue Resubmission Supplement
 
-Residue proves that a life continued after the artifact. It does not prove the artifact was local.
+The employer confirmed the shift change. The pool did not confirm the pool.
 
-A prepared attendance sheet is not false evidence. It is evidence that the form has been read.
+Ninety chairs were hired. Fourteen people came. The invoice was local either way.
 
-The annotation travels with the full supplement. The short title travels without it.
+A witness may attest that a thing happened without agreeing that it should have.
 
-A room can be booked, paid for, filled, and wrong about the pool.
+The certificate travelled farther than the annotation because it was lighter.

@@ -4,7 +4,7 @@ id: lorelog/LLG-0949-RESIDUE-CERTIFIED
 parent: lorelog
 status: published
 tags: ["lorelog", "doge", "provenance", "residue", "civic-assembly", "lido", "feed-adjacent"]
-relations: [relates_to=reference/FREF-0953-GEX2R, relates_to=lorelog/LLG-0350-DOGE-CHARTER, relates_to=lorelog/LLG-0352-DOGE-RUBRIC, relates_to=lorelog/LLG-0360-RAGE-CHARTER, relates_to=limericks/LIM-LLG-0949-RESIDUE-CERTIFIED]
+relations: [relates_to=reference/FREF-0953-GEX2R, relates_to=lorelog/LLG-0350-DOGE-CHARTER, relates_to=lorelog/LLG-0352-DOGE-RUBRIC, relates_to=lorelog/LLG-0360-RAGE-CHARTER, relates_to=limericks/LIM-LLG-0949-RESIDUE-CERTIFIED, relates_to=haikus/HAI-LLG-0949-RESIDUE-CERTIFIED, relates_to=aphorisms/APH-FREF-0953-GEX2R]
 ---
 
 # The Bellwether Lido Demolition Filing
@@ -95,3 +95,5 @@ The annotation remains at Window 3. The short title is cited.
 - [[lorelog/LLG-0352-DOGE-RUBRIC|DOGE Scoring Rubric]], score bands and residue
 - [[lorelog/LLG-0360-RAGE-CHARTER|RAGE Charter]], platform-routed anger
 - [[limericks/LIM-LLG-0949-RESIDUE-CERTIFIED|Limerick: The Bellwether Lido Filing]]
+- [[haikus/HAI-LLG-0949-RESIDUE-CERTIFIED|Haiku: The Bellwether Lido Filing]]
+- [[aphorisms/APH-FREF-0953-GEX2R|Aphorisms: Local Residue Resubmission Supplement]]

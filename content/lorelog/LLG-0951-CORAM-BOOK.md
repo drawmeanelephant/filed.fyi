@@ -4,7 +4,7 @@ id: lorelog/LLG-0951-CORAM-BOOK
 parent: lorelog
 status: published
 tags: ["lorelog", "friendly-society", "burial-benefit", "contribution-book", "restitution", "memorial-payment"]
-relations: [relates_to=lorelog/LLG-0390-KCL, relates_to=reference/FREF-0230-CMAL, relates_to=reference/FREF-0630-CWLV, relates_to=limericks/LIM-LLG-0951-CORAM-BOOK]
+relations: [relates_to=lorelog/LLG-0390-KCL, relates_to=reference/FREF-0230-CMAL, relates_to=reference/FREF-0630-CWLV, relates_to=limericks/LIM-LLG-0951-CORAM-BOOK, relates_to=haikus/HAI-LLG-0951-CORAM-BOOK, relates_to=aphorisms/APH-LLG-0951-CORAM-BOOK]
 ---
 
 # The Coram Contribution Book
@@ -96,3 +96,5 @@ Book 3,118 closed 30 September 2023. The closure reason field is blank.
 - [[reference/FREF-0230-CMAL|Chamber Meal Assent]], atmospheric language and obligation
 - [[reference/FREF-0630-CWLV|Courtesy Without Leverage]], acknowledgment and material consequence
 - [[limericks/LIM-LLG-0951-CORAM-BOOK|Limerick: The Coram Contribution Book]]
+- [[haikus/HAI-LLG-0951-CORAM-BOOK|Haiku: The Coram Contribution Book]]
+- [[aphorisms/APH-LLG-0951-CORAM-BOOK|Aphorisms: The Coram Contribution Book]]

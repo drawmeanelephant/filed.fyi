@@ -10,7 +10,7 @@ relations: [relates_to=lorelog/LLG-0950-URN]
 # Continuous Tea at St. Swithin's
 
 The urn showed a comforting green,  
-the kettle boiled in between.  
+The kettle boiled in between.  
 The raffle was cheered,  
-the invoice appeared,  
-and the fabric reserve paid the scene.  
+The invoice appeared,  
+And the fabric reserve paid the scene.  

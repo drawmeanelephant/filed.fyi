@@ -9,8 +9,8 @@ relations: [relates_to=lorelog/LLG-0951-CORAM-BOOK]
 
 # The Coram Contribution Book
 
-The book stayed open out of respect;  
-the dues were entered and kept.  
-The judge took the recent,  
-the rest stayed indecent,  
-and the closure field empty except.  
+His book stayed open, it's said,  
+Long after the member was dead;  
+The widow paid through,  
+Though nothing was due,  
+And the closure was left blank instead.  

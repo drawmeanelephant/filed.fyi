@@ -10,7 +10,7 @@ relations: [relates_to=lorelog/LLG-0952-NIGHT-INTERVAL]
 # The Night Interval
 
 The service delivered each call;  
-the night was not staffed there at all.  
-Two turns were omitted,  
-the rota committed  
-to nobody answering the wall.  
+The night was not staffed there at all.  
+Two turns were missed,  
+The nurse wrote the list,  
+And the rota stayed pinned to the wall.  
