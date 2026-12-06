@@ -11,7 +11,7 @@
 
 | metric | value |
 |---|---|
-| Canonical relationships exported | 3248 across 1517 records |
+| Canonical relationships exported | 3259 across 1521 records |
 | Legacy declared relationships discovered | 2631 |
 | Legacy relationships resolved | 2572 |
 | Legacy relationships unresolved (missing target) | 54 |
@@ -20,10 +20,10 @@
 | Legacy declarations from unmigrated sources | 1 |
 | Legacy duplicate declarations removed (per-record dedup) | 356 |
 | Structural-only excluded (parentEntry) | 1632 |
-| Current-source relationships discovered | 1063 |
-| RAG pack relations exported | 1053 |
-| RAG documents seen in packs | 2674 |
-| Context relationships exported | 3248 |
+| Current-source relationships discovered | 1074 |
+| RAG pack relations exported | 1064 |
+| RAG documents seen in packs | 2679 |
+| Context relationships exported | 3259 |
 | Unresolved current-source declarations | 0 |
 
 ## Summary
@@ -81,8 +81,8 @@ fails if any row does not reconcile.
 | &nbsp;&nbsp;· source-unmigrated | 1 |
 | − Duplicate declarations removed (per-record dedup) | 356 |
 | = Legacy-contributed canonical edges | 2216 |
-| + Current-source relationships exported | 1032 |
-| = Total canonical relationships exported | 3248 |
+| + Current-source relationships exported | 1043 |
+| = Total canonical relationships exported | 3259 |
 
 **Intentionally excluded from the canonical export:** structural-only parentEntry declarations (1632); declarations from unmigrated legacy sources (1); content-residue quarantined declarations (18 in 146 files, outside the legacy audit scope).
 
