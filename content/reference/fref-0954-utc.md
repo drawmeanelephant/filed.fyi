@@ -19,7 +19,7 @@ Form UTC-1 is completed by the tea steward at St. Swithin's Fête at 13:00, 15:0
 
 ## 1. Instrument Summary
 
-|| Metric | Value |
+| Metric | Value |
 |---|---:|
 | Fêtes covered by the return | 62 |
 | Recorded interruptions in tea service | 0 |
@@ -47,7 +47,7 @@ Current stewards describe the kettles as overflow capacity. The urn holds sixty 
 
 ## 4. Revision History
 
-|| Revision | Change | Effect |
+| Revision | Change | Effect |
 |---|---|---|
 | A | Appliance panel only | Service interruptions inferred from appliance condition |
 | B | Service panel and kettle rule added after 1978 element failure | Continuous service recorded independently of appliance |

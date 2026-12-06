@@ -19,15 +19,15 @@ relations: [relates_to=reference/FREF-0954-UTC, relates_to=lorelog/LLG-0007-COMA
 
 ## Incident Record
 
-The fête tea service opened at 12:40 on 18 July. The urn's power lamp was green. The water had not heated by 13:05. The tea steward, Mrs. N. Pell, pressed the boost button, observed the lamp blink, and marked the element *not tested*.
+The fête tea service opened at 12:40 on 18 July. The urn's power lamp was green. The reserve kettles had been filled at 12:22 and the first boiled at 12:38. The water in the urn had not heated by 13:05. The tea steward, Mrs. N. Pell, pressed the boost button, observed the lamp blink, and marked the element *not tested*.
 
-At 13:12 the first kettle boiled. Tea remained available without interruption for six hours and ten minutes. The UTC-1 return records zero interruptions, continuous service, and a responsive appliance.
+Tea remained available without interruption for six hours and ten minutes. The UTC-1 return records zero interruptions, continuous service, and a responsive appliance.
 
 The urn element was later found open-circuit. The fault was not caused by the boost practice. The fault had not been detected by it.
 
 ## UTC-1 Entries
 
-|| Time | Panel A, appliance | Panel B, service | Source |
+| Time | Panel A, appliance | Panel B, service | Source |
 |---|---|---|---|
 | 13:00 | Lamp green; element not tested | Tea available; 0 interruptions | Kettle |
 | 15:00 | Lamp responsive | Tea available; 0 interruptions | Kettle |
@@ -57,7 +57,7 @@ The club submitted an invoice for £600 on 20 July. Quince paid £212.00 and ret
 
 Quince's reconciliation for 18 July records:
 
-|| Item | Amount |
+| Item | Amount |
 |---|---:|
 | Raffle gross | £304.00 |
 | Raffle expenses | £92.00 |

@@ -21,7 +21,7 @@ The addendum is used where a GEX-2R resubmission concerns a subsequent local eve
 
 ## 1. Instrument Summary
 
-|| Metric | Value |
+| Metric | Value |
 |---|---:|
 | Addenda received, 2025–26 | 73 |
 | Originating artifacts independently confirmed as local | 11 |

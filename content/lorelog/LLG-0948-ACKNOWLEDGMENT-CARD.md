@@ -35,7 +35,7 @@ The 4 December pair is entered under a separate surname. The eleven-card househo
 
 Okafor's notebook records:
 
-|| Date | Entry |
+| Date | Entry |
 |---|---|
 | 4 Dec | Two refusal cards, same name, different bearers. Both used changing room only. |
 | 11 Dec | Four cards, one surname. Tea purchased. One bearer asked whether the card could be used next week. |

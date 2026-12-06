@@ -39,7 +39,7 @@ On 14 September, Rusk submitted Form GEX-2R with Addendum GEX-2R-M for an experi
 
 The addendum's M5 schedule contained:
 
-|| Date | Item | Witness |
+| Date | Item | Witness |
 |---|---|---|
 | 17 Aug | Signed attendance sheet, 71 names; Scout Hut invoice, £36 | Hut warden |
 | 24 Aug | Committee rota; three named stewards; changed Saturday shift of T. Rusk | Employer, R. Haldane |

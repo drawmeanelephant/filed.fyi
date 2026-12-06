@@ -21,8 +21,8 @@ The card was introduced in 2018 under the Health and Hardship Partnership betwee
 
 ## 1. Instrument Summary
 
-|| Metric | Value |
-|---|---|---:|
+| Metric | Value |
+|---|---:|
 | Refusal letters issued with Form 22-C, 2025–26 | 1,204 |
 | Cards redeemed | 388 |
 | Rate decisions revised after refusal | 19 |

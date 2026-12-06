@@ -29,7 +29,7 @@ H. Coram died on 14 March 2011. The benefit of £400.00 was paid to Mrs. Coram a
 
 Mrs. Coram continued paying £1.25 each week to collector Mrs. J. Veen. The first continuation payment was entered on 21 March 2011 and the last on 7 February 2022. She died on 9 February 2022.
 
-|| Basis | Payments | Amount |
+| Basis | Payments | Amount |
 |---|---:|---:|
 | Entered on book 3,118, 21 March 2011 to 7 February 2022 | 569 | £711.25 |
 | Credited to a member then living | 0 | £0.00 |
@@ -63,7 +63,7 @@ The claim was issued on 3 October 2022. The society pleaded limitation for payme
 
 The district judge held that a payment entered as a contribution cannot be treated as a gift merely because it failed to confer the benefit the payer sought. Judgment was entered on 17 April 2023 for the payments made on or after 3 October 2016.
 
-|| Claim component | Payments | Amount |
+| Claim component | Payments | Amount |
 |---|---:|---:|
 | Within six years before issue of claim | 280 | £350.00 |
 | Earlier payments, statute-barred | 289 | £361.25 |

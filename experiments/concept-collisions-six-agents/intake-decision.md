@@ -34,7 +34,7 @@ Repairs before intake:
 
 - 569 weekly payments at £1.25 = £711.25, first payment 21 March 2011, last
   payment 7 February 2022;
-- claim issued 3 October 2022; 280 payments within six years = £350.00, 290
+- claim issued 3 October 2022; 280 payments within six years = £350.00, 289
   earlier payments statute-barred;
 - no interest and no further costs beyond the £70.00 paper-issue fee (corrected from £55.00 during review), avoiding an
   unsupported assessed-costs figure;

@@ -27,7 +27,7 @@ Annex B records the husband, M. Fell, as main carer. He died in November 2025. T
 
 S. Fell works in school catering from 06:30 to 14:30. The turning chart carries her entries at 22:00, 02:00, and 05:20–06:00.
 
-|| Interval | Action | Entry |
+| Interval | Action | Entry |
 |---|---|---|
 | 22:00 | Reposition; cream sacrum; refill water | S.F. |
 | 02:00 | Reposition; commode transfer via sliding sheet | S.F. |
