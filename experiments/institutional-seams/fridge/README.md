@@ -1,8 +1,8 @@
 # Fridge Candidates
 
-**Status:** polished exploratory drafts, still noncanonical.
+**Status:** completed exploratory evidence; noncanonical.
 
-This directory contains the pieces that survived the Nemotron/Terra editorial collision in a form meant to be read without the research scaffolding.
+This directory contains the pieces that survived the Nemotron/Terra editorial collision in a form meant to be read without the research scaffolding. They informed the filed gantry, quilt, and plaque records; the versions here remain evidence, not alternate canon.
 
 ## Why these three
 
