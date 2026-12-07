@@ -35,7 +35,7 @@ tags: ["changelog", "reference", "lorelog", "aphorisms", "limericks", "haikus", 
 - No mascot was manufactured for the applicants, certifiers, or tea stewards. Their records concern human use of existing instruments and are not improved by personifying the failure around them.
 - Existing neighboring records were not edited. Relations point outward from the new records only.
 - Restricted containment vocabulary was not used. None of the new records meets the conditions for those jurisdictions.
-- The exploratory dossier, drafts, reviews, and fridge candidates in `experiments/institutional-seams/` were left uncommitted and treated as prior exchange evidence, not as intake material.
+- The exploratory dossier, drafts, reviews, and fridge candidates in `experiments/institutional-seams/` were treated as committed prior exchange evidence, not as intake material.
 
 ## Verification performed
 

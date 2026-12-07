@@ -1,8 +1,12 @@
 # Institutional Seams Exploration
 
-**Status:** exploratory, non-canonical draft material. Nothing in this directory is archive canon unless a later maintenance batch deliberately intakes it.
+**Status:** completed exchange; noncanonical evidence. Canon intake is recorded in `content/changelog/2026-12-06-institutional-seams-intake.md` (`0.1.00311.institutional-seams-intake`).
 
 **Date opened:** 2026-12-06
+
+## Outcome
+
+The exchange informed fifteen greenfield records filed under the intake docket. The dossier, drafts, reviews, and fridge candidates remain as intake evidence. They are not active drafts and should not be revised as though this exchange were open.
 
 ## Purpose
 
