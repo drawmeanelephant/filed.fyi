@@ -4,7 +4,7 @@ id: reference/FREF-0990-WLCH
 parent: reference
 status: published
 tags: ["reference", "restaurant", "profitability", "commercial-purpose", "support-eligibility", "network"]
-relations: [relates_to=reference/FREF-0980-FCOM, relates_to=lorelog/LLG-0970-PAYMENT, relates_to=reference/FREF-0560-ADJC]
+relations: [relates_to=reference/FREF-0980-FCOM, relates_to=lorelog/LLG-0970-PAYMENT, relates_to=lorelog/LLG-0980-LUNCH, relates_to=reference/FREF-0560-ADJC]
 ---
 
 # The Working Lunch
@@ -19,7 +19,7 @@ Its profitability is accurate at entity level and misleading at network level.
 
 ## Revenue Composition
 
-Most covers are purchased through investor accounts, staff meal allowances, diligence vouchers, and formation-lunch commitments. These are valid sales by the restaurant. They are not independent evidence that the network's technology products have customers.
+Most covers are purchased through investor accounts, staff meal allowances, diligence vouchers, and formation-lunch commitments. They are not independent evidence that the network's technology products have customers.
 
 The monthly statement below is representative.
 
@@ -31,7 +31,17 @@ The monthly statement below is representative.
 | Community support scheme | 44 | £1,510 |
 | Independently paying customers | 1 | £23.80 |
 
-Food and payroll costs are real. The surplus is real within the restaurant's accounts. It exists because the network can continue buying lunch.
+The classes require care in addition. Investor accounts, staff vouchers, and diligence meals are network-subsidized covers: the purchasing power originates in the network itself. They total 626. The community support scheme is settled through the scheme office rather than through network accounts. Its 44 covers are not network-subsidized, but neither are they independent custom, since the scheme and not the diner selects the restaurant. The non-independent total is therefore 670: 626 subsidized by the network, 44 carried by the scheme. The remaining cover was settled by card.
+
+The restaurant's surplus exists because the network can continue buying lunch.
+
+## House Arrangements
+
+The menu has not changed in substance since the opening year: leek and potato soup, omelette and chips, bread and butter pudding with custard, cheese and biscuits. Coffee is filter. Steak and kidney pie is served on Thursdays. The first closing of the present series was completed on a Thursday. The kitchen has not varied the arrangement since.
+
+The dining room fills from the window inward. Investor parties take the window tables first, so that the room looks full from the street. Diligence parties are seated along the wall. Staff vouchers take the tables nearest the kitchen door. Table 11, a small table, is held for parties that expand after seating has been arranged. Tables 3 and 4 are reserved from 12:15 to 14:30 for placement agents whether or not placement agents are expected. On most days they arrive.
+
+Part of the arrangement is written down. Luncheon seating covenants attached to four subscription agreements require the signatory party to be seated within ten minutes of arrival and never adjacent to a party conducting diligence on a competing portfolio company. The remainder is practiced rather than written. For over thirty years it was practiced by a sales representative whose competence the institution attempted to transfer at his retirement. The attempt is recorded in [[lorelog/LLG-0980-LUNCH|Good at Lunch]].
 
 ## Eligibility Problem
 
@@ -39,7 +49,7 @@ The restaurant occupies its premises under the Enterprise Necessity Support Sche
 
 The restaurant's positive operating result creates a difficulty. If the result is retained as profit, the restaurant may cease to qualify for the reduced rent. If the reduced rent is withdrawn, the restaurant ceases to be profitable. The scheme therefore supports the restaurant only while the restaurant can demonstrate that it does not quite support itself.
 
-The accounts department has not falsified the result. It has asked whether profit may be retained by the network as a management charge. The question is commercially legible, legally reviewable, and institutionally unbearable.
+The accounts department has asked whether profit may be retained by the network as a management charge. The question is commercially legible, legally reviewable, and institutionally unbearable.
 
 ## Original Purpose
 
@@ -66,34 +76,16 @@ yield: 1 formation lunch; cost recovery dependent on subsequent formation lunch
 ```cooklang
 Seat @investor party{4}, @founder party{3}, and @available independent observer{1} if one can be located.
 
-Combine @soup{6 bowls}, @bread{2 baskets}, @assurance salad{1 large bowl}, and @mineral water{3 bottles} in the #private room{}.
+Serve @leek and potato soup{8 bowls} with @bread rolls{2 baskets}, followed by @steak and kidney pie{8 portions} with @gravy{1 jug} and @mineral water{3 bottles}, in the #private room{}.
 
-Allow ~{35%minutes} for service. Discuss the next round without describing it as revenue. Serve @coffee{6 cups} with the subscription timetable.
+Allow ~{35%minutes} for service. Discuss the next round without describing it as revenue. Serve @bread and butter pudding{8 portions} and @coffee{8 cups} with the subscription timetable.
 
 Recover costs by charging the meal to the formation account supporting the next working lunch.
 ```
 
-## Review Questions
-
-1. Is the restaurant profitable because customers choose it or because the network can afford it?
-2. Does an internal subsidy become external revenue because the restaurant is a separate legal entity?
-3. What does the support scheme intend to measure?
-4. Would profitability make the restaurant more useful and less eligible at the same time?
-5. Why is one independently paying customer harder to classify than 626 subsidized covers?
-
-## Restricted Vocabulary
-
-**External revenue**
-: receipts from parties whose purchasing power did not originate in the network being evaluated.
-
-**Profit**
-: operating surplus after costs, not proof of market demand.
-
-**Ecosystem throughput**
-: occupancy and meal volume; not interchangeable with customer demand.
-
 ## Related
 
 - [[reference/FREF-0980-FCOM|Financing Committee Delegated Authority]]
+- [[lorelog/LLG-0980-LUNCH|Good at Lunch]]
 - [[lorelog/LLG-0970-PAYMENT|Unprecedented Customer Payment]]
 - [[reference/FREF-0560-ADJC|Adjacent Correctness]]

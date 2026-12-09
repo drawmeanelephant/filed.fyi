@@ -23,8 +23,6 @@ The migration auditors were instructed to establish whether the successor system
 
 The network's members are separately incorporated. No single ownership interest requires full consolidation. Several hold minority positions in one another, nominate observers to one another's boards, or depend on the same financing committee for introductions and working capital.
 
-Their transactions are lawful. Delivery is documented. Invoices are paid. No shell entries were identified.
-
 ## Traced Flow
 
 The auditor selected reported service receipts of £18,400,000 for the review period.
@@ -44,8 +42,6 @@ A typical path was:
 4. Participant C recognized revenue when the service was delivered,
 5. Participant C's revenue appeared in subsequent materials as evidence of market demand.
 
-The revenue treatment was not inherently wrong. The demand inference was.
-
 ## Auditor's Note
 
 The auditor did not report fraud. Her note reads:
@@ -62,7 +58,7 @@ The financing committee received the audit summary as a migration paper. It did 
 
 The operations committee received the same paper as a revenue provenance note. It did not consider the financing implications because capitalization was outside its remit.
 
-Both committees voted to note the report. Neither vote was irrational. Neither committee owned the inference produced by placing their two correct records beside one another.
+Both committees voted to note the report. Neither committee owned the inference produced by placing their two correct records beside one another.
 
 ## Migration Consequence
 
@@ -74,7 +70,6 @@ The migration could not be certified because the authoritative workbook had no c
 
 - Reported revenue was evidence of transactions. It was not, by itself, evidence of independent demand.
 - Investment was recorded as equity in the receiving entities, not as revenue. The categorical error occurred later, when revenue financed by that investment was treated as commercial validation.
-- The audit did not show that the participants were incompetent. Several delivered the services invoiced.
 
 ## Disposition
 

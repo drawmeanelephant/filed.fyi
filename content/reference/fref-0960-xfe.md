@@ -15,7 +15,7 @@ Series XFE is the capitalization event required after the authoritative capitali
 
 The workbook contains 16,384 columns. Column XFD is occupied. The next event would require a column that the application does not provide. The institution has named the round after that missing column.
 
-The event is not fictional. Subscription agreements have been executed. The investor funds are committed subject to closing conditions. No part of the commitment is revenue, cash on hand, or profit. It becomes equity only if the round closes.
+Subscription agreements have been executed. The investor funds are committed subject to closing conditions. No part of the commitment is revenue, cash on hand, or profit. It becomes equity only if the round closes.
 
 ## Blocking Certificate
 
@@ -31,7 +31,7 @@ The capital is available in commitment form. The record is unavailable in applic
 
 The columns were not consumed by sixteen thousand independent funding rounds. Early rounds occupied one column each. Later rounds acquired tranches, conversion adjustments, option refreshes, warrant schedules, investor side letters, and annual ceremonial final closings. Each increment was recorded as a capitalization event because the workbook did not distinguish primary rounds from their administrative consequences.
 
-This practice was locally correct. Every event received a column. Every column reconciled to a document. The workbook became a complete record of capitalization and an incomplete description of capital.
+Every event received a column. Every column reconciled to a document. The workbook became a complete record of capitalization and an incomplete description of capital.
 
 ## Boundary Tests
 

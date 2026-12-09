@@ -4,7 +4,7 @@ id: reference/FREF-0980-FCOM
 parent: reference
 status: published
 tags: ["reference", "financing", "committee", "authority", "governance", "operating-income"]
-relations: [relates_to=reference/FREF-0960-XFE, relates_to=reference/FREF-0560-ADJC]
+relations: [relates_to=reference/FREF-0960-XFE, relates_to=reference/FREF-0560-ADJC, relates_to=lorelog/LLG-0980-LUNCH]
 ---
 
 # Financing Committee Delegated Authority
@@ -23,7 +23,7 @@ It may:
 
 The minute prohibits the committee from treating operating income as evidence for or against a capitalization event. Operating performance belongs to the operations committee. Capital formation belongs to the financing committee.
 
-The boundary is intelligible. It prevents investment decisions from being disguised as trading performance and prevents one profitable quarter from being mistaken for durable capital capacity.
+The boundary prevents investment decisions from being disguised as trading performance and prevents one profitable quarter from being mistaken for durable capital capacity.
 
 ## Evaluation Schedule
 
@@ -38,7 +38,7 @@ The committee scores each round under four heads:
 
 Operational revenue is not accepted under any head. Neither is operational loss.
 
-A footnote added in 2004 permits professional enthusiasm to be considered as evidence of market access where the enthusiastic person has previously converted hospitality into a subscription. The footnote was drafted for a retired sales representative whose principal documented qualification was that he was good at lunch. This was not treated as a defect. Several subscriptions were produced by exactly that competence.
+A footnote added in 2004 permits professional enthusiasm to be considered as evidence of market access where the enthusiastic person has previously converted hospitality into a subscription. The footnote was drafted for one man: a retired sales representative whose principal documented qualification was that he was good at lunch. Several subscriptions were produced by exactly that competence. His practice, and the institution's attempt to transfer it, are recorded in [[lorelog/LLG-0980-LUNCH|Good at Lunch]].
 
 ## Boundary Consequence
 
@@ -46,7 +46,7 @@ The operations committee may know that the institution sells little to independe
 
 The financing committee may certify capitalization events. It may not ask whether independent customers exist.
 
-Each committee can therefore make a defensible decision using records that are accurate within its remit. The joint result may still be untrue in the way a prospective investor would understand it.
+The joint result may still be untrue in the way a prospective investor would understand it.
 
 This is [[reference/FREF-0560-ADJC|Adjacent Correctness]] with money attached: correct remit, correct minute, correct arithmetic, wrong institutional inference.
 
@@ -58,24 +58,12 @@ The vote in favor of proceeding was unanimous.
 
 ## Review Questions
 
-1. What decision was the committee constituted to make?
-2. What fact would be material to a buyer but is outside the committee's papers?
-3. Does excluding operating income protect the analysis or merely protect the boundary?
-4. Which committee may connect capitalization capacity to actual usefulness?
-5. What happens when hospitality competence is easier to evidence than productive competence?
-
-## Restricted Vocabulary
-
-**Market demand**
-: not established by access to investors.
-
-**Commercial validation**
-: not established by successful hospitality.
-
-**Outside remit**
-: a jurisdictional fact, not proof that the excluded fact is untrue.
+1. What fact would be material to a buyer but is outside the committee's papers?
+2. Does excluding operating income protect the analysis or merely protect the boundary?
+3. Which committee may connect capitalization capacity to actual usefulness?
 
 ## Related
 
 - [[reference/FREF-0960-XFE|Series XFE Financing]]
+- [[lorelog/LLG-0980-LUNCH|Good at Lunch]]
 - [[reference/FREF-0560-ADJC|Adjacent Correctness]]

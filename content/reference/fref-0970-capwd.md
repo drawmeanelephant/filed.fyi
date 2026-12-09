@@ -39,7 +39,7 @@ The earliest rounds used one column each. From Series M onward, closings were di
 
 The most expensive consumer of columns was the annual Final Funding Round. It was first held to mark the end of fundraising and was repeated the following year because the previous final round had been so well attended. Each annual final round required a principal column, a commitments column, a reconciliation column, and in later years a column for the luncheon seating covenant.
 
-No individual insertion was improper. Each had a source document. The total effect was not reviewed because the workbook still opened.
+Each insertion had a source document. The total effect was not reviewed because the workbook still opened.
 
 ## Final Occupied Column
 
@@ -57,21 +57,13 @@ The current custodian inherited the workbook without inheriting the meetings tha
 
 Her succession plan consists of a copy of the workbook, a printed column index, and a note reading: *Ask before unhiding.*
 
-The custodian is competent. The workbook is accurate within its conventions. The conventions are the risk.
+The workbook is accurate within its conventions. The conventions are the risk.
 
 ## Relationship to Emission Fossils
 
 The workbook is not only an [[reference/FREF-0892-EFOS|Emission Fossil]]. It continues to emit obligations. Hidden tranches, obsolete consent orders, and ceremonial final-round language still shape present financing conduct even where their original commercial emergency is gone.
 
 It is a fossil that remains legally warm.
-
-## Review Questions
-
-1. Which columns represent new money?
-2. Which columns represent changes to existing rights?
-3. Which columns are present only because a prior closing required evidence of itself?
-4. Are hidden columns omitted from migration because they are hidden, or because nobody knows what certifying them would mean?
-5. Does the printed column index match the workbook or the custodian's memory?
 
 ## Restricted Vocabulary
 

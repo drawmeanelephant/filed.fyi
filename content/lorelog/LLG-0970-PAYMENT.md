@@ -4,7 +4,7 @@ id: lorelog/LLG-0970-PAYMENT
 parent: lorelog
 status: published
 tags: ["lorelog", "customer", "payment", "classification", "revenue", "procedure"]
-relations: [relates_to=lorelog/LLG-0960-AUDIT, relates_to=reference/FREF-0990-WLCH]
+relations: [relates_to=lorelog/LLG-0960-AUDIT, relates_to=reference/FREF-0990-WLCH, relates_to=lorelog/LLG-0980-LUNCH]
 ---
 
 # Unprecedented Customer Payment
@@ -81,3 +81,4 @@ The customer is not in the system.
 
 - [[lorelog/LLG-0960-AUDIT|Auditor Reconciliation of Circulated Purchasing Power]]
 - [[reference/FREF-0990-WLCH|The Working Lunch]]
+- [[lorelog/LLG-0980-LUNCH|Good at Lunch]], the waiter's training and the use of table 11
