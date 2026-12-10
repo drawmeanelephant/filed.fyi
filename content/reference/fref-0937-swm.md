@@ -4,7 +4,7 @@ id: reference/FREF-0937-SWM
 parent: reference
 status: published
 tags: ["reference", "service-windows", "comparative-matrix", "queue-governance", "housekeeping"]
-relations: [relates_to=mascots/M-0429, relates_to=mascots/M-0444, relates_to=mascots/M-0236, relates_to=lorelog/LLG-0358-DOGE-W3, relates_to=lorelog/LLG-0373-DOGE-W5]
+relations: [relates_to=mascots/M-0429, relates_to=mascots/M-0444, relates_to=mascots/M-0236, relates_to=lorelog/LLG-0358-DOGE-W3, relates_to=lorelog/LLG-0373-DOGE-W5, relates_to=haikus/HAI-FREF-0937-SWM]
 ---
 
 # Service Window Matrix
@@ -55,3 +55,4 @@ The matrix records posture, not service level. A window's entries describe what 
 - `mascots/M-0236` — custodian of the unowned window between departments
 - `lorelog/LLG-0358-DOGE-W3` — certification window guidance of record
 - `lorelog/LLG-0373-DOGE-W5` — appeal routing congestion of record
+- [[haikus/HAI-FREF-0937-SWM|Haiku: Window Six]]

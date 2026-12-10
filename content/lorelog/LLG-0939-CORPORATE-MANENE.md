@@ -4,7 +4,7 @@ id: lorelog/LLG-0939-CORPORATE-MANENE
 parent: lorelog
 status: published
 tags: ["lorelog", "religious-administration", "managed-absence", "corporate-manene", "incident-record"]
-relations: [relates_to=mascots/M-0092, relates_to=reference/FREF-0923-MANENE-PROTOCOL, relates_to=mascots/M-0019, relates_to=reference/FREF-0815-MAP]
+relations: [relates_to=mascots/M-0092, relates_to=reference/FREF-0923-MANENE-PROTOCOL, relates_to=mascots/M-0019, relates_to=reference/FREF-0815-MAP, relates_to=limericks/LIM-LLG-0939-CORPORATE-MANENE]
 ---
 
 # First Corporate Ma'nene' Cycle — Incident Record
@@ -56,3 +56,4 @@ The recommendation has been filed. Nothing in the protocol prevents it from bein
 > Two hundred were called. Two hundred answered.
 >
 > The archive has always kept the dead. It had never before asked how they were.
+- [[limericks/LIM-LLG-0939-CORPORATE-MANENE|Limerick: The First Exhumation Return]]

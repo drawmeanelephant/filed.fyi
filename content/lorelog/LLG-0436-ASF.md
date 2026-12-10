@@ -4,6 +4,7 @@ id: lorelog/LLG-0436-ASF
 parent: lorelog
 status: published
 tags: ["lorelog", "queue-theatre", "freshness-metrics", "reassurance-surfaces", "managed-absence", "dashboard-alignment", "operational-engines", "core-doctrines", "assurance-lexicon"]
+relations: [relates_to=limericks/LIM-LLG-0436-ASF]
 ---
 
 # Active State Freshness Event
@@ -43,6 +44,10 @@ These phrases did not invent the problem, but they reduced friction around leavi
 This case is filed as a queue-facing over-coherence event.
 
 **Freshness did not prove intervention.** It lowered the appetite for asking whether intervention had actually happened.
+
+## Related
+
+- [[limericks/LIM-LLG-0436-ASF|Limerick: Active State Freshness Event]]
 
 ## Related Aphorisms
 

@@ -4,6 +4,7 @@ id: lorelog/LLG-0414-WAD
 parent: lorelog
 status: published
 tags: ["lorelog", "workaround", "inherited-basis", "successor-drift", "compatibility", "nonresolution", "afterimage", "proof-fade", "continuity", "mascot", "governance", "doctrine", "classifications"]
+relations: [relates_to=haikus/HAI-LLG-0414-WAD]
 ---
 
 # Workaround Adoption Drift in Successor Environment
@@ -25,6 +26,10 @@ The file remains open pending a distinction between successor stability and inhe
 - Summary: Replacement arrived with the old reflexes preinstalled.
 - Trauma: **The workaround retired by becoming the floor.**
 - Quirks: Migration switches kept their ceremonial labels after becoming required infrastructure.
+
+## Related
+
+- [[haikus/HAI-LLG-0414-WAD|Haiku: The Handover Card]]
 
 ## Related Aphorisms
 

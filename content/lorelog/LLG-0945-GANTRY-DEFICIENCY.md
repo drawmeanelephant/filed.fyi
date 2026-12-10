@@ -4,7 +4,7 @@ id: lorelog/LLG-0945-GANTRY-DEFICIENCY
 parent: lorelog
 status: published
 tags: ["lorelog", "controlled-deficiency", "waterworks", "maintenance-assurance", "insurance-survey", "preventive-maintenance", "apprentice-instruction"]
-relations: [relates_to=reference/FREF-0949-CDR, relates_to=limericks/LIM-LLG-0945-GANTRY-DEFICIENCY]
+relations: [relates_to=reference/FREF-0949-CDR, relates_to=limericks/LIM-LLG-0945-GANTRY-DEFICIENCY, relates_to=aphorisms/APH-LLG-0945-GANTRY-DEFICIENCY]
 ---
 
 # Controlled Deficiency at Gantry Lane Pumping Station
@@ -106,3 +106,4 @@ Standpipe full.
 
 - [[reference/FREF-0949-CDR|Form CD-4 — Controlled Deficiency Return]]
 - [[limericks/LIM-LLG-0945-GANTRY-DEFICIENCY|Limerick: Controlled Deficiency]]
+- [[aphorisms/APH-LLG-0945-GANTRY-DEFICIENCY|Aphorisms: The Price of Renewal]]

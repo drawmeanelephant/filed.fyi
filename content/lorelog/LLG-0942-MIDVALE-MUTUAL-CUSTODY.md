@@ -4,7 +4,7 @@ id: lorelog/LLG-0942-MIDVALE-MUTUAL-CUSTODY
 parent: lorelog
 status: published
 tags: ["lorelog", "historical-society", "mutual-custody", "annual-meeting", "archive-continuity", "civic-benevolence", "committee-continuity"]
-relations: [relates_to=lorelog/LLG-0398-CCO, relates_to=reference/FREF-0240-CMRC, relates_to=mascots/M-0305, relates_to=limericks/LIM-LLG-0942-MIDVALE]
+relations: [relates_to=lorelog/LLG-0398-CCO, relates_to=reference/FREF-0240-CMRC, relates_to=mascots/M-0305, relates_to=limericks/LIM-LLG-0942-MIDVALE, relates_to=aphorisms/APH-LLG-0942-MIDVALE-MUTUAL-CUSTODY]
 ---
 
 # Midvale Historical Society — Mutual Custody Loop
@@ -102,3 +102,4 @@ Set @wheat ledger{1} aside in the #intake drawer{}. Do not add to the collection
 - [[reference/FREF-0240-CMRC|Commemorative Ribbon Custody]], shared-certainty preservation
 - [[mascots/M-0305|Peatworthy Abstention Clerk]], membership arithmetic sustained as remembrance
 - [[limericks/LIM-LLG-0942-MIDVALE|Limerick: Midvale Historical Society]]
+- [[aphorisms/APH-LLG-0942-MIDVALE-MUTUAL-CUSTODY|Aphorisms: Two Hands in the Midvale Ledger]]

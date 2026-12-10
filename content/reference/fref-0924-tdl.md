@@ -4,7 +4,7 @@ id: reference/FREF-0924-TDL
 parent: reference
 status: published
 tags: ["reference", "tribunal-adjacent", "docket-log", "religious-administration", "rot-protocol"]
-relations: [relates_to=mascots/M-0409, relates_to=lorelog/LLG-0937-TITLE-DOUBLE-LEDGER, relates_to=reference/FREF-0932-TDC]
+relations: [relates_to=mascots/M-0409, relates_to=lorelog/LLG-0937-TITLE-DOUBLE-LEDGER, relates_to=reference/FREF-0932-TDC, relates_to=aphorisms/APH-FREF-0924-TDL]
 ---
 
 # Tribunal Docket Log
@@ -49,3 +49,4 @@ The disposition names the procedural state of the matter at close of handling, n
 - [[mascots/M-0409|Ledger Snarl]] — presiding arbiter, Merge Tribunal; holds TRB-0001 open
 - `reference/FREF-0932-TDC` — disposition codes used in this log
 - `lorelog/LLG-0937-TITLE-DOUBLE-LEDGER` — originating matter, TRB-0006
+- [[aphorisms/APH-FREF-0924-TDL|Aphorisms: The Clerk’s Own Hand]]

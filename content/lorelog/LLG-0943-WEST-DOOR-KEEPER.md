@@ -4,7 +4,7 @@ id: lorelog/LLG-0943-WEST-DOOR-KEEPER
 parent: lorelog
 status: published
 tags: ["lorelog", "west-door", "obsolete-office", "municipal-keeper", "succession", "historic-accessways", "ceremonial-custody"]
-relations: [relates_to=reference/FREF-0894-SPLT, relates_to=reference/FREF-0896-EMEM, relates_to=reference/FREF-0947-KCL, relates_to=limericks/LIM-LLG-0943-WEST-DOOR]
+relations: [relates_to=reference/FREF-0894-SPLT, relates_to=reference/FREF-0896-EMEM, relates_to=reference/FREF-0947-KCL, relates_to=limericks/LIM-LLG-0943-WEST-DOOR, relates_to=aphorisms/APH-LLG-0943-WEST-DOOR-KEEPER]
 ---
 
 # Keeper of the West Door — Office Without Doorway
@@ -90,3 +90,4 @@ Leave the padlock open for ~{9%hours}. At 17:00 lock it and report the stanchion
 - [[reference/FREF-0894-SPLT|Splint Doctrine]], inherited practice hardened into original ritual
 - [[reference/FREF-0896-EMEM|Emission Memory]], procedural shape surviving loss of cause
 - [[limericks/LIM-LLG-0943-WEST-DOOR|Limerick: Keeper of the West Door]]
+- [[aphorisms/APH-LLG-0943-WEST-DOOR-KEEPER|Aphorisms: The Witness Line]]
