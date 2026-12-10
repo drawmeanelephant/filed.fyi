@@ -25,8 +25,8 @@ Three structural facts matter for every edit:
 - **Identity comes from paths or explicit `id:` overrides.** IDs are permanent.
   Never rename, renumber, or reuse one.
 
-`experiments/` is not canon. It is limited to publication-support artifacts and
-bounded exchanges with explicit outcomes; read `experiments/README.md` before
+`experiments/` is not canon. It is limited to editable publication-support
+artifacts linked from canonical records; read `experiments/README.md` before
 adding or editing experiment material.
 
 The next two sections explain what Boris actually understands, so that Filed's

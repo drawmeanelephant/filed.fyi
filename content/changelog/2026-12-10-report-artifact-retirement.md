@@ -31,10 +31,10 @@ tags: ["changelog", "maintenance", "tooling", "validation"]
 
 - `python3 scripts/test_collection_counts.py` — PASS, 8 tests.
 - `python3 scripts/test_relationship_repair.py` — PASS; repair idempotence, export parity, and pre-migration recovery verified.
-- `./bin/validate_graph.sh` with the pinned local Boris binary — PASS; 2,704 pages, 2,693 satellites, verse hard-break and title checks clean, no standalone verse routes, 0 duplicate HTML IDs, certification/build passed.
+- `./bin/validate_graph.sh` with the pinned local Boris binary — PASS; 2,705 pages, 2,694 satellites, verse hard-break and title checks clean, no standalone verse routes, 0 duplicate HTML IDs, certification/build passed.
 - `./scripts/filed-publish.sh` with the pinned local Boris binary — PASS; relationship integrity reported 0 findings, 3,303 canonical relationships across 1,535 records, 0 unresolved relationship targets, and valid UTF-8 `llms.txt` output.
 - `python3 scripts/validate_relationships.py --content content --rag-dir publish/rag --context-dir publish/context --report .tools/relationship-report-check.md` — PASS; opt-in local report written and no committed `reports/` directory recreated.
-- `./scripts/filed-content-audit.sh` with the pinned local `boris-content-audit` binary — PASS; full-tree audit 486 source / 1,742 poetry / 290 exceptions, scoped audit 486 source / 837 poetry / 14 exceptions, regression ratchet PASS.
+- `./scripts/filed-content-audit.sh` with the pinned local `boris-content-audit` binary — PASS; full-tree audit 486 source / 1,742 poetry / 291 exceptions, scoped audit 486 source / 837 poetry / 14 exceptions, regression ratchet PASS.
 
 ## Unresolved follow-up
 
