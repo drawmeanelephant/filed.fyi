@@ -1,7 +1,14 @@
 # Six-Agent Concept Collision Exchange
 
 **Opened:** 2026-12-06
-**Status:** live exchange; no canon intake until judged.
+**Status:** completed exchange. Canon intake is recorded in `content/changelog/2026-12-06-collision-intake.md` (`0.1.00313.collision-intake`).
+
+## Outcome
+
+- Filed: `content/lorelog/LLG-0951-CORAM-BOOK.md` and `content/lorelog/LLG-0952-NIGHT-INTERVAL.md`, with limerick companions.
+- Not filed: Callow Fuels, Fen Street levain, and the ferry examination.
+- Farr's Crossroads remains unfiled. Any revival needs a new repair pass rather than silent edits to this completed exchange.
+- The raw returns, reviews, comparative judgment, and intake decision remain as evidence for the filed docket. They are not an active drafting surface.
 
 ## Assignment
 

@@ -20,7 +20,7 @@ tags: ["changelog", "reference", "posts", "ambassador", "charter", "affiliation"
 - `docs/fap-onboarding.md`. Public self-service guide for accepted ambassadors: equal tiers and benefits, truthful affiliation wording, marks and a three-field certificate, conduct without reporting, one-message withdrawal with a same-message preserve-or-omit choice, and historical-only emeritus status.
 - `docs/fap-identity.md`. Seal geometry, Cantilever colour values, typography, clear space, minimum sizes, backgrounds, certificate fields, misuse, and text-only affiliation.
 - `content/posts/FFP-0386.md`, `posts/FFP-0386` "The Filed Ambassador Program Is Open". Public announcement linking the charter and live issue-form route.
-- Trunk `Count:` lines updated: reference 168 -> 169, posts 9 -> 10, changelog 270 -> 271. README totals updated from 2,689 pages and 2,678 satellites to 2,692 pages and 2,681 satellites.
+- Trunk `Count:` lines updated: reference 168 -> 169, posts 9 -> 10, changelog 270 -> 272 after integrating the concurrent experiments-area-hygiene docket. README totals updated to 2,693 pages and 2,682 satellites after the same integration.
 
 ## What was deliberately left alone
 
