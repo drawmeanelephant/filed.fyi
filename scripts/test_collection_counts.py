@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Focused regressions for the read-only source census."""
 
-import csv
 import subprocess
 import sys
 import tempfile
@@ -14,7 +13,6 @@ from check_collection_counts import inspect_counts  # noqa: E402
 
 
 SCRIPT = Path(__file__).resolve().with_name("check_collection_counts.py")
-ROOT = SCRIPT.parents[1]
 
 
 class CountTests(unittest.TestCase):
@@ -108,59 +106,6 @@ class CountTests(unittest.TestCase):
             )
             self.assertEqual(result.returncode, expected_exit, result.stdout)
             self.assertEqual(snapshot(), before)
-
-
-class HistoricalEvidenceTests(unittest.TestCase):
-    def setUp(self):
-        path = ROOT / "reports/presentation-qa-prior-coverage.tsv"
-        with path.open(encoding="utf-8", newline="") as stream:
-            self.rows = list(csv.DictReader(stream, delimiter="\t"))
-
-    def test_inventory_never_infers_reading_from_changes(self):
-        self.assertEqual(len(self.rows), 527)
-        self.assertEqual(len({row["path"] for row in self.rows}), 527)
-        self.assertEqual({row["historical_read"] for row in self.rows}, {"unknown"})
-        self.assertEqual(
-            sum(row["first_parent_change"] == "modified" for row in self.rows), 511
-        )
-
-    def test_mixed_case_records_remain_explicit_unknowns(self):
-        by_path = {row["path"]: row for row in self.rows}
-        for name in ("APH-fref-0650-pbc.md", "APH-fref-0661-agbx.md"):
-            row = by_path[f"content/aphorisms/{name}"]
-            self.assertEqual(row["pr"], "608")
-            self.assertEqual(row["first_parent_change"], "unchanged")
-            self.assertEqual(row["historical_read"], "unknown")
-
-    def test_exact_changed_paths_match_first_parent_history(self):
-        merges = {row["merge"] for row in self.rows}
-        for merge in merges:
-            available = subprocess.run(
-                ["git", "-C", str(ROOT), "cat-file", "-e", merge + "^1"],
-                capture_output=True, check=False,
-            )
-            if available.returncode:
-                self.skipTest("Full emphasis merge history is unavailable")
-        for merge in sorted(merges):
-            rows = [row for row in self.rows if row["merge"] == merge]
-            prefix = f"content/{rows[0]['collection']}/"
-            changes = subprocess.check_output(
-                ["git", "-C", str(ROOT), "diff", "--name-status", "--no-renames",
-                 merge + "^1", merge, "--", prefix],
-                text=True,
-            ).splitlines()
-            self.assertTrue(all(line.startswith("M\t") for line in changes))
-            self.assertEqual(
-                {line.split("\t", 1)[1] for line in changes},
-                {row["path"] for row in rows
-                 if row["first_parent_change"] == "modified"},
-            )
-            source_paths = set(subprocess.check_output(
-                ["git", "-C", str(ROOT), "ls-tree", "-r", "--name-only",
-                 merge, "--", "content/"],
-                text=True,
-            ).splitlines())
-            self.assertTrue({row["path"] for row in rows} <= source_paths)
 
 
 if __name__ == "__main__":

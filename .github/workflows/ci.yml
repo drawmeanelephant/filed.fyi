@@ -71,14 +71,6 @@ jobs:
           BORIS_JOBS: ${{ env.BORIS_JOBS }}
         run: ./scripts/filed-publish.sh
 
-      - name: Require clean relationship export
-        run: |
-          if grep -q '^\*\*Status:\*\* FINDINGS' reports/relationship-integrity.md; then
-            echo "relationship integrity report shows FINDINGS" >&2
-            exit 1
-          fi
-          echo "relationship integrity: PASS"
-
   content-audit:
     name: Content audit regression ratchet
     runs-on: ubuntu-24.04

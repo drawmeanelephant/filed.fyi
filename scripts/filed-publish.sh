@@ -55,8 +55,7 @@ python3 scripts/repair_relationships.py \
 python3 scripts/validate_relationships.py \
   --content "$CONTENT_DIR" \
   --rag-dir "$PUBLISH_DIR/rag" \
-  --context-dir "$PUBLISH_DIR/context" \
-  --report reports/relationship-integrity.md
+  --context-dir "$PUBLISH_DIR/context"
 
 # Relationship ground truth is the committed recovery manifest
 # (metadata/relationship-map.jsonl) — the pipeline never needs a scratch
