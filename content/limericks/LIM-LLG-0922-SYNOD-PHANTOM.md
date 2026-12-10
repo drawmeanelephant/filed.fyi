@@ -1,5 +1,5 @@
 ---
-title: "Limericks: Synodal Scribe"
+title: "Synodal Scribe"
 id: limericks/LIM-LLG-0922-SYNOD-PHANTOM
 parent: limericks
 status: archived
@@ -7,7 +7,7 @@ tags: ["limericks", "poetry", "religious-administration", "core-bound"]
 relations: [relates_to=mascots/M-0087]
 ---
 
-# Limericks: Synodal Scribe
+# Synodal Scribe
 
 **Core counterpart:** [[mascots/M-0087|Synodal Scribe]]
 

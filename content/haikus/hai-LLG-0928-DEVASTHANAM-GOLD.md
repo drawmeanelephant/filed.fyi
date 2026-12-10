@@ -1,5 +1,5 @@
 ---
-title: "Haikus: Devasthanam Officer"
+title: "Devasthanam Officer"
 id: haikus/HAI-LLG-0928-DEVASTHANAM-GOLD
 parent: haikus
 status: archived
@@ -7,7 +7,7 @@ tags: ["haikus", "religious-administration", "core-bound"]
 relations: [relates_to=mascots/M-0090, relates_to=lorelog/LLG-0928-DEVASTHANAM-GOLD]
 ---
 
-# Haikus: Devasthanam Officer
+# Devasthanam Officer
 
 **Core counterpart:** [[mascots/M-0090|Devasthanam Officer]]
 

@@ -1,5 +1,5 @@
 ---
-title: "Metrics of Care Aphorisms"
+title: "Metrics of Care"
 id: aphorisms/APH-FREF-0740-MOC
 parent: aphorisms
 status: published

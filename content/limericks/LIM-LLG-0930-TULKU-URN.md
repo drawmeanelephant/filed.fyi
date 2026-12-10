@@ -1,5 +1,5 @@
 ---
-title: "Limericks: Tulku Recognition Clerk"
+title: "Tulku Recognition Clerk"
 id: limericks/LIM-LLG-0930-TULKU-URN
 parent: limericks
 status: archived
@@ -7,7 +7,7 @@ tags: ["limericks", "poetry", "religious-administration", "core-bound"]
 relations: [relates_to=mascots/M-0090]
 ---
 
-# Limericks: Tulku Recognition Clerk
+# Tulku Recognition Clerk
 
 **Core counterpart:** [[mascots/M-0090|Tulku Recognition Clerk]]
 

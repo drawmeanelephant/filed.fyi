@@ -480,6 +480,58 @@ def test_lorelog_derived_duplicate_copy_ownership():
         shutil.rmtree(tmp, ignore_errors=True)
 
 
+def test_trunk_navigation_uses_title_order():
+    print("== trunk navigation uses title order ==")
+    tmp = tempfile.mkdtemp(prefix="verse-navigation-order-test-")
+    try:
+        root = Path(tmp) / "content"
+        for collection in ("aphorisms", "haikus", "limericks"):
+            write(root / f"{collection}.md", f"""---
+title: "{collection.title()}"
+id: {collection}
+status: published
+---
+
+# {collection.title()}
+""")
+        write(root / "limericks" / "lim-zulu.md", """---
+title: "Zulu Residue"
+id: limericks/LIM-0001
+parent: limericks
+status: archived
+---
+
+# Zulu Residue
+
+Zulu verse line one
+Zulu verse line two
+""")
+        write(root / "limericks" / "lim-alpha.md", """---
+title: "Alpha Residue"
+id: limericks/LIM-0002
+parent: limericks
+status: archived
+---
+
+# Alpha Residue
+
+Alpha verse line one
+Alpha verse line two
+""")
+
+        summary = stage_verse_publication(root)
+        trunk = (root / "limericks.md").read_text(encoding="utf-8")
+        alpha_index = trunk.index('href="/limericks.html#verse-limericks-lim-0002"')
+        zulu_index = trunk.index('href="/limericks.html#verse-limericks-lim-0001"')
+        alpha_fallback = trunk.index("### Alpha Residue")
+        zulu_fallback = trunk.index("### Zulu Residue")
+        check("two inverse-ID fixtures fall back", summary["fallbacks"] == 2)
+        check("trunk index sorts by title before record ID", alpha_index < zulu_index)
+        check("fallback body and TOC order sort by title before record ID", alpha_fallback < zulu_fallback)
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
 def test_normalization_preserves_stanza_boundaries():
     print("== normalization and slug behavior ==")
     left = normalize_verse_text("One  \nTwo\n\n\nThree’\n")
@@ -592,6 +644,8 @@ def main():
     test_untitled_host_copy_uses_trunk_fallback()
     print()
     test_lorelog_derived_duplicate_copy_ownership()
+    print()
+    test_trunk_navigation_uses_title_order()
     print()
     test_normalization_preserves_stanza_boundaries()
     print()

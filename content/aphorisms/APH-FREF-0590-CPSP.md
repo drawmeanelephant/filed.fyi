@@ -1,5 +1,5 @@
 ---
-title: "Complaint Suppression Aphorisms"
+title: "Complaint Suppression"
 id: aphorisms/APH-FREF-0590-CPSP
 parent: aphorisms
 status: published

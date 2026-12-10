@@ -1,5 +1,5 @@
 ---
-title: "Limericks: Devasthanam Officer"
+title: "Devasthanam Officer"
 id: limericks/LIM-LLG-0928-DEVASTHANAM-GOLD
 parent: limericks
 status: archived
@@ -7,7 +7,7 @@ tags: ["limericks", "poetry", "religious-administration", "core-bound"]
 relations: [relates_to=mascots/M-0090]
 ---
 
-# Limericks: Devasthanam Officer
+# Devasthanam Officer
 
 **Core counterpart:** [[mascots/M-0090|Devasthanam Officer]]
 

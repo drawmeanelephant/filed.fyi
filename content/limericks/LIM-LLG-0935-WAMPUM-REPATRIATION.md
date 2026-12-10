@@ -1,5 +1,5 @@
 ---
-title: "Limericks: Wampum Keeper"
+title: "Wampum Keeper"
 id: limericks/LIM-LLG-0935-WAMPUM-REPATRIATION
 parent: limericks
 status: archived
@@ -7,7 +7,7 @@ tags: ["limericks", "poetry", "religious-administration", "core-bound"]
 relations: [relates_to=mascots/M-0090]
 ---
 
-# Limericks: Wampum Keeper
+# Wampum Keeper
 
 **Core counterpart:** [[mascots/M-0090|Wampum Keeper]]
 

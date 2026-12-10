@@ -1,5 +1,5 @@
 ---
-title: "Haikus: Auxiliary Board Secretary"
+title: "Auxiliary Board Secretary"
 id: haikus/HAI-LLG-0932-CONSULTATION-LOOP
 parent: haikus
 status: archived
@@ -7,7 +7,7 @@ tags: ["haikus", "religious-administration", "core-bound"]
 relations: [relates_to=mascots/M-0090, relates_to=lorelog/LLG-0932-CONSULTATION-LOOP]
 ---
 
-# Haikus: Auxiliary Board Secretary
+# Auxiliary Board Secretary
 
 **Core counterpart:** [[mascots/M-0090|Auxiliary Board Secretary]]
 

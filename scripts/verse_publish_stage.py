@@ -854,6 +854,17 @@ def relevel_fallback_body(body: str, internal_labels: set[str]) -> str:
     return "\n".join(output).strip("\n")
 
 
+def verse_navigation_sort_key(item: tuple[VerseRecord, Destination]) -> tuple[str, str, str]:
+    """Sort generated verse navigation by reader-visible title, not archive ID.
+
+    Record IDs remain the canonical ordering and tie-breaker; the publication
+    index is a finding aid, so its primary key is the title a reader scans.
+    """
+
+    verse, _ = item
+    return (verse.title.casefold(), verse.title, verse.record_id)
+
+
 def append_trunk_publication(
     root: Path,
     collection: str,
@@ -870,7 +881,7 @@ def append_trunk_publication(
         f'<nav class="verse-index" data-boris-search-exclude aria-label="{title} index">'
     )
     lines.append("<ul>")
-    for verse, destination in sorted(entries, key=lambda item: item[0].record_id):
+    for verse, destination in sorted(entries, key=verse_navigation_sort_key):
         label = html.escape(verse.title, quote=True)
         href = html.escape(f"/{destination.public_fragment}", quote=True)
         lines.append(f'<li><a href="{href}">{label}</a></li>')
@@ -889,7 +900,7 @@ def append_trunk_publication(
                 "",
             ]
         )
-        for verse, destination in sorted(fallbacks, key=lambda item: item[0].record_id):
+        for verse, destination in sorted(fallbacks, key=verse_navigation_sort_key):
             lines.append(f"### {verse.title} {{#{destination.fragment}}}")
             lines.append("")
             lines.append(f"**Canonical record:** `{verse.record_id}`")

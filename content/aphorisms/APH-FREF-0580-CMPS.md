@@ -1,5 +1,5 @@
 ---
-title: "Compassion Surfaces Aphorisms"
+title: "Compassion Surfaces"
 id: aphorisms/APH-FREF-0580-CMPS
 parent: aphorisms
 status: published

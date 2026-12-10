@@ -1,5 +1,5 @@
 ---
-title: "Haikus: Sea Org Ethics Officer"
+title: "Sea Org Ethics Officer"
 id: haikus/HAI-LLG-0933-ETHICS-RETROACTIVE
 parent: haikus
 status: archived
@@ -7,7 +7,7 @@ tags: ["haikus", "religious-administration", "core-bound"]
 relations: [relates_to=mascots/M-0090, relates_to=lorelog/LLG-0933-ETHICS-RETROACTIVE]
 ---
 
-# Haikus: Sea Org Ethics Officer
+# Sea Org Ethics Officer
 
 **Core counterpart:** [[mascots/M-0090|Sea Org Ethics Officer]]
 

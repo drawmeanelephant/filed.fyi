@@ -1,5 +1,5 @@
 ---
-title: "Limericks: Presbyterian Clerk of Session"
+title: "Presbyterian Clerk of Session"
 id: limericks/LIM-LLG-0923-PHANTOM-CONSENT
 parent: limericks
 status: archived
@@ -7,7 +7,7 @@ tags: ["limericks", "poetry", "religious-administration", "core-bound"]
 relations: [relates_to=mascots/M-0088]
 ---
 
-# Limericks: Presbyterian Clerk of Session
+# Presbyterian Clerk of Session
 
 **Core counterpart:** [[mascots/M-0088|Presbyterian Clerk of Session]]
 

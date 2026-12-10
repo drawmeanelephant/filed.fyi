@@ -20,6 +20,9 @@ python3 scripts/check_collection_counts.py
 echo "==> Checking verse stanzas for missing hard breaks"
 python3 scripts/fix_verse_hard_breaks.py "$CONTENT_DIR" --check
 
+echo "==> Checking verse titles for redundant collection labels"
+python3 scripts/check_verse_titles.py "$CONTENT_DIR"
+
 echo "==> Running Boris graph diagnostics"
 CHECK_REPORT=$(mktemp "${TMPDIR:-/tmp}/filed-boris-check.XXXXXX")
 trap 'rm -f "$CHECK_REPORT"' EXIT

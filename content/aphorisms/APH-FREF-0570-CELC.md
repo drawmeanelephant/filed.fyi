@@ -1,5 +1,5 @@
 ---
-title: "Care Event Lifecycle Aphorisms"
+title: "Care Event Lifecycle"
 id: aphorisms/APH-FREF-0570-CELC
 parent: aphorisms
 status: published

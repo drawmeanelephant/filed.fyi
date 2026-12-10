@@ -1,5 +1,5 @@
 ---
-title: "Haikus: Presbyterian Clerk of Session"
+title: "Presbyterian Clerk of Session"
 id: haikus/HAI-LLG-0923-PHANTOM-CONSENT
 parent: haikus
 status: archived
@@ -7,7 +7,7 @@ tags: ["haikus", "religious-administration", "core-bound"]
 relations: [relates_to=mascots/M-0088, relates_to=lorelog/LLG-0923-PHANTOM-CONSENT]
 ---
 
-# Haikus: Presbyterian Clerk of Session
+# Presbyterian Clerk of Session
 
 **Core counterpart:** [[mascots/M-0088|Presbyterian Clerk of Session]]
 
