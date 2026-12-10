@@ -4,8 +4,8 @@
 Checks the exported relationship surfaces — source-declared ``relations``
 frontmatter carried verbatim inside the RAG working packs (boris-rag schema 2,
 ``<!-- boris-rag-doc: ... -->`` markers), and the ``relations`` field of the
-context bundle's per-page artifacts — against the source of record, and writes
-a Markdown report to ``reports/relationship-integrity.md``.
+context bundle's per-page artifacts — against the source of record. Pass
+``--report PATH`` only when a local Markdown diagnostic artifact is wanted.
 
 Two layers of checking are performed.
 
@@ -43,11 +43,10 @@ Usage
     python3 scripts/validate_relationships.py \
         --content content \
         --rag-dir publish/rag \
-        --context-dir publish/context \
-        [--report reports/relationship-integrity.md]
+        --context-dir publish/context [--report PATH]
 
-Exit status is 1 when any finding is present, 0 otherwise. The report is
-always written.
+Exit status is 1 when any finding is present, 0 otherwise. A report is
+written only when ``--report`` is supplied.
 """
 
 from __future__ import annotations
@@ -405,7 +404,8 @@ def main() -> int:
     parser.add_argument("--content", type=Path, default=Path("content"))
     parser.add_argument("--rag-dir", type=Path, default=Path("publish/rag"))
     parser.add_argument("--context-dir", type=Path, default=Path("publish/context"))
-    parser.add_argument("--report", type=Path, default=Path("reports/relationship-integrity.md"))
+    parser.add_argument("--report", type=Path,
+                        help="optional Markdown diagnostic report path")
     args = parser.parse_args()
 
     try:
@@ -579,17 +579,19 @@ def main() -> int:
     lines.append("```")
     lines.append("")
 
-    args.report.parent.mkdir(parents=True, exist_ok=True)
-    args.report.write_text("\n".join(lines), encoding="utf-8")
+    if args.report is not None:
+        args.report.parent.mkdir(parents=True, exist_ok=True)
+        args.report.write_text("\n".join(lines), encoding="utf-8")
 
+    report_note = f"; report written to {args.report}" if args.report is not None else ""
     print(f"relationship integrity: {status} — {total} finding(s); "
           f"{counts['canonical_exported']} canonical relationship(s) across "
           f"{counts['canonical_records']} record(s) "
           f"({counts['legacy_declared']} legacy declared / "
           f"{counts['legacy_resolved']} resolved / "
           f"{counts['legacy_unresolved']} unresolved / "
-          f"{counts['legacy_ambiguous']} ambiguous); "
-          f"report written to {args.report}")
+          f"{counts['legacy_ambiguous']} ambiguous)"
+          f"{report_note}")
     return 1 if total else 0
 
 

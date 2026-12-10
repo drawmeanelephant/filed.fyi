@@ -51,7 +51,7 @@ This directory contains the Python, Shell, and automation scripts used to build,
 * **Usage**: `./scripts/ensure-boris-content-audit.sh --provision`
 
 ### 📜 `filed-content-audit.sh`
-* **Purpose**: Runs the poetry-policy drift check, builds full-tree and scoped `boris-content-audit` reports under `.tools/content-audit/`, and enforces the committed regression ratchet. Generated reports are local artifacts and are never committed. The wrapper passes explicit revision provenance: `ci:<sha>` in CI, `commit:<sha>` for a clean local worktree, or `commit:<sha>+dirty-worktree` for a dirty local worktree. See `reports/boris-content-audit-integration.md` for lane semantics and upstream caveats, especially [boris-content-audit#3](https://github.com/drawmeanelephant/boris-content-audit/issues/3), [boris-content-audit#4](https://github.com/drawmeanelephant/boris-content-audit/issues/4), and [boris-content-audit#9](https://github.com/drawmeanelephant/boris-content-audit/issues/9).
+* **Purpose**: Runs the poetry-policy drift check, builds full-tree and scoped `boris-content-audit` reports under `.tools/content-audit/`, and enforces the committed regression ratchet. Generated reports are local artifacts and are never committed. The wrapper passes explicit revision provenance: `ci:<sha>` in CI, `commit:<sha>` for a clean local worktree, or `commit:<sha>+dirty-worktree` for a dirty local worktree. Upstream caveats: [boris-content-audit#3](https://github.com/drawmeanelephant/boris-content-audit/issues/3), [boris-content-audit#4](https://github.com/drawmeanelephant/boris-content-audit/issues/4), and [boris-content-audit#9](https://github.com/drawmeanelephant/boris-content-audit/issues/9).
 * **Usage**: `./scripts/filed-content-audit.sh` (add `--provision` when the pinned binary is absent; add `--update-baseline` only when intentionally reviewing and refreshing the ratchet contract)
 
 ### 📜 `check_content_audit_baseline.py`
@@ -123,7 +123,7 @@ This directory contains the Python, Shell, and automation scripts used to build,
 * **Usage**: `python3 scripts/repair_relationships.py --content content --rag-dir publish/rag`
 
 ### 📜 `validate_relationships.py`
-* **Purpose**: Validates relationship integrity across `content/`, `rag/`, and `context/` export directories and generates diagnostic integrity reports.
+* **Purpose**: Validates relationship integrity across `content/`, `rag/`, and `context/` export directories; optionally writes a local diagnostic report when `--report` is supplied.
 * **Usage**: `python3 scripts/validate_relationships.py --content content --rag-dir publish/rag --context-dir publish/context`
 
 ---

@@ -25,8 +25,8 @@ Three structural facts matter for every edit:
 - **Identity comes from paths or explicit `id:` overrides.** IDs are permanent.
   Never rename, renumber, or reuse one.
 
-`experiments/` is not canon. It is limited to publication-support artifacts and
-bounded exchanges with explicit outcomes; read `experiments/README.md` before
+`experiments/` is not canon. It is limited to editable publication-support
+artifacts linked from canonical records; read `experiments/README.md` before
 adding or editing experiment material.
 
 The next two sections explain what Boris actually understands, so that Filed's
@@ -115,8 +115,6 @@ Current upstream caveats are tracked in
 [boris-content-audit#5](https://github.com/drawmeanelephant/boris-content-audit/issues/5),
 [boris-content-audit#9](https://github.com/drawmeanelephant/boris-content-audit/issues/9), and
 [boris#1197](https://github.com/drawmeanelephant/boris/issues/1197).
-`reports/boris-content-audit-integration.md` explains which of those affect
-local telemetry and which are masked by the policy drift check.
 
 When a wrapper disagrees with Boris, determine which rule is actually intended
 before changing content to satisfy the wrapper.
@@ -218,12 +216,13 @@ Recent history follows a consistent pattern. Every substantive change:
    `0.1.NNNNN.task-slug`, and bump the trunk count.
 5. **Commit** with a `maint(area): description (0.1.NNNNN.task-slug)` message,
    e.g. `maint(tags): high-confidence tag hygiene pass (0.1.00024.fnf-mech-016)`.
-6. **Open a PR to `main`.** CI runs two jobs that must both pass:
+6. **Open a PR to `main`.** CI runs three jobs that must all pass:
    - `validate` — provisions Boris, runs provisioner regression tests, runs
      `./bin/validate_graph.sh`, uploads the site artifact.
-   - `publish-export` — runs relationship-repair regressions, runs
-     `./scripts/filed-publish.sh`, and **fails if
-     `reports/relationship-integrity.md` shows FINDINGS**.
+   - `publish-export` — runs relationship-repair regressions and
+     `./scripts/filed-publish.sh`; export validation fails the job directly.
+   - `content-audit` — runs the pinned content-audit regression ratchet and
+     uploads its local report artifacts.
 
 A maintenance docket entry is not a release. `/releases/` records
 archive-state declarations; `/changelog/` records what was actually done.
@@ -309,16 +308,18 @@ Body text in the archival voice. Dry. Records-officer tone.
 ## 7. Git hygiene
 
 **Committed:** `content/`, `themes/`, `scripts/`, `docs/`, `metadata/`,
-`reports/`, `.github/`, `AGENTS.md`, `README.md`, `rules.md`, `wrangler.jsonc`.
+`.github/`, `AGENTS.md`, `README.md`, `rules.md`, `wrangler.jsonc`.
 
 **Never commit** (build artifacts and local state, all gitignored):
 
 ```
-dist/  publish/  site/  out/  outputs/  exports/
+dist/  publish/  site/  out/  outputs/  exports/  reports/
 bin/boris*  .zig-cache/  .zig-global-cache/  .tools/
 filed-boris-2026-08-02/  .freebuff/  .inbox/  *.log  .DS_Store  Thumbs.db
 ```
 
+- `reports/` is local diagnostic output. It is gitignored; operational truth
+  belongs in scripts, docs, or metadata rather than committed report artifacts.
 - `bin/boris*` are local compiler binaries. Provision them with
   `./scripts/ensure-boris.sh`; they must never enter git.
 - `.freebuff/` is local agent workspace state. It is gitignored; leave it out

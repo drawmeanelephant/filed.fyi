@@ -1,10 +1,11 @@
-# Compiled static site distribution folders
+# Compiled static site distribution folders and local diagnostic reports
 dist/
 out/
 outputs/
 publish/
 site/
 exports/
+reports/
 bin/boris*
 .zig-cache/
 .zig-global-cache/
