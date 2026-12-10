@@ -4,7 +4,7 @@ id: lorelog/LLG-0947-BELLWOOD-PLAQUE
 parent: lorelog
 status: published
 tags: ["lorelog", "bellwood-plaque", "unsigned-custody", "lost-property", "memorial-object", "bench", "sun"]
-relations: [relates_to=reference/FREF-0951-UCR, relates_to=mascots/M-0944, relates_to=limericks/LIM-LLG-0947-BELLWOOD-PLAQUE]
+relations: [relates_to=reference/FREF-0951-UCR, relates_to=mascots/M-0944, relates_to=limericks/LIM-LLG-0947-BELLWOOD-PLAQUE, relates_to=haikus/HAI-LLG-0947-BELLWOOD-PLAQUE]
 ---
 
 # Receipt for the Bellwood Bench Plaque
@@ -101,3 +101,4 @@ The sun continues to fall.
 - [[reference/FREF-0951-UCR|Form 5-UCR — Unsigned Custody Receipt]]
 - [[mascots/M-0944|Visitor in Lost Property]]
 - [[limericks/LIM-LLG-0947-BELLWOOD-PLAQUE|Limerick: Bellwood Plaque]]
+- [[haikus/HAI-LLG-0947-BELLWOOD-PLAQUE|Haiku: The Bellwood Plinth]]

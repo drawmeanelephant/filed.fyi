@@ -4,7 +4,7 @@ id: reference/FREF-0936-FKV
 parent: reference
 status: published
 tags: ["reference", "field-kit", "audit-procedure", "form-23-k", "housekeeping"]
-relations: [relates_to=mascots/M-0083, relates_to=mascots/M-0248, relates_to=mascots/M-0019, relates_to=lorelog/LLG-0244-FSC, relates_to=reference/FREF-0939-CSR]
+relations: [relates_to=mascots/M-0083, relates_to=mascots/M-0248, relates_to=mascots/M-0019, relates_to=lorelog/LLG-0244-FSC, relates_to=reference/FREF-0939-CSR, relates_to=limericks/LIM-FREF-0936-FKV]
 ---
 
 # Field Kit Verification
@@ -61,3 +61,4 @@ The table records the condition of the kit at inspection. It does not record whe
 - `mascots/M-0019` — certifying officer
 - `lorelog/LLG-0244-FSC` — shadow form doctrine governing unauthorized copies
 - `reference/FREF-0939-CSR` — authorized countersignature instruments
+- [[limericks/LIM-FREF-0936-FKV|Limerick: The Red Pencil in Form 23-K]]

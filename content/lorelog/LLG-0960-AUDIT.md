@@ -4,7 +4,7 @@ id: lorelog/LLG-0960-AUDIT
 parent: lorelog
 status: published
 tags: ["lorelog", "auditor", "revenue", "purchasing-power", "reconciliation", "capitalization"]
-relations: [relates_to=reference/FREF-0960-XFE, relates_to=reference/FREF-0970-CAPWD, relates_to=reference/FREF-0560-ADJC]
+relations: [relates_to=reference/FREF-0960-XFE, relates_to=reference/FREF-0970-CAPWD, relates_to=reference/FREF-0560-ADJC, relates_to=limericks/LIM-LLG-0960-AUDIT, relates_to=aphorisms/APH-LLG-0960-AUDIT]
 ---
 
 # Auditor Reconciliation of Circulated Purchasing Power
@@ -82,3 +82,5 @@ The demand does not.
 - [[reference/FREF-0960-XFE|Series XFE Financing]]
 - [[reference/FREF-0970-CAPWD|Inherited Capitalization Workbook]]
 - [[reference/FREF-0560-ADJC|Adjacent Correctness]]
+- [[limericks/LIM-LLG-0960-AUDIT|Limerick: Auditor Reconciliation of Circulated Purchasing Power]]
+- [[aphorisms/APH-LLG-0960-AUDIT|Aphorisms: Two Minutes on the Same Paper]]

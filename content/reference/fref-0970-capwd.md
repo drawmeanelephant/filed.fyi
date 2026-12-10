@@ -4,7 +4,7 @@ id: reference/FREF-0970-CAPWD
 parent: reference
 status: published
 tags: ["reference", "capitalization", "workbook", "inheritance", "succession", "rounds"]
-relations: [relates_to=reference/FREF-0960-XFE, relates_to=reference/FREF-0892-EFOS]
+relations: [relates_to=reference/FREF-0960-XFE, relates_to=reference/FREF-0892-EFOS, relates_to=limericks/LIM-FREF-0970-CAPWD]
 ---
 
 # Inherited Capitalization Workbook
@@ -80,3 +80,4 @@ It is a fossil that remains legally warm.
 
 - [[reference/FREF-0960-XFE|Series XFE Financing]]
 - [[reference/FREF-0892-EFOS|Emission Fossils]]
+- [[limericks/LIM-FREF-0970-CAPWD|Limerick: Inherited Capitalization Workbook]]

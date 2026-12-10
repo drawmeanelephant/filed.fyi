@@ -4,7 +4,7 @@ id: lorelog/LLG-0946-SANATORIUM-QUILT
 parent: lorelog
 status: published
 tags: ["lorelog", "conservation", "sanatorium-quilt", "controlled-display", "loan-readiness", "textile-custody", "access"]
-relations: [relates_to=reference/FREF-0950-SCD, relates_to=limericks/LIM-LLG-0946-SANATORIUM-QUILT]
+relations: [relates_to=reference/FREF-0950-SCD, relates_to=limericks/LIM-LLG-0946-SANATORIUM-QUILT, relates_to=aphorisms/APH-LLG-0946-SANATORIUM-QUILT]
 ---
 
 # Conservation Success and the Loan of Object 71-Q
@@ -101,3 +101,4 @@ The next grant application includes funding for a second custom tray, “due to 
 
 - [[reference/FREF-0950-SCD|Stable-for-Controlled-Display Loan Circular]]
 - [[limericks/LIM-LLG-0946-SANATORIUM-QUILT|Limerick: Sanatorium Quilt]]
+- [[aphorisms/APH-LLG-0946-SANATORIUM-QUILT|Aphorisms: The Shape of the Loan]]
