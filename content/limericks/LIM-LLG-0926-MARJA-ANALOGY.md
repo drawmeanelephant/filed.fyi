@@ -1,5 +1,5 @@
 ---
-title: "Limericks: Marja' Office Deputy"
+title: "Marja' Office Deputy"
 id: limericks/LIM-LLG-0926-MARJA-ANALOGY
 parent: limericks
 status: archived
@@ -7,7 +7,7 @@ tags: ["limericks", "poetry", "religious-administration", "core-bound"]
 relations: [relates_to=mascots/M-0090]
 ---
 
-# Limericks: Marja' Office Deputy
+# Marja' Office Deputy
 
 **Core counterpart:** [[mascots/M-0090|Marja' Office Deputy]]
 

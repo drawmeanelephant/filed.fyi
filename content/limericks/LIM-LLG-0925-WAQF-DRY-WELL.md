@@ -1,5 +1,5 @@
 ---
-title: "Limericks: Waqf Administrator"
+title: "Waqf Administrator"
 id: limericks/LIM-LLG-0925-WAQF-DRY-WELL
 parent: limericks
 status: archived
@@ -7,7 +7,7 @@ tags: ["limericks", "poetry", "religious-administration", "core-bound"]
 relations: [relates_to=mascots/M-0090]
 ---
 
-# Limericks: Waqf Administrator
+# Waqf Administrator
 
 **Core counterpart:** [[mascots/M-0090|Waqf Administrator]]
 

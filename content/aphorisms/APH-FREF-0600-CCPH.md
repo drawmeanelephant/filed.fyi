@@ -1,5 +1,5 @@
 ---
-title: "Continuity-Compatible Phrasing Aphorisms"
+title: "Continuity-Compatible Phrasing"
 id: aphorisms/APH-FREF-0600-CCPH
 parent: aphorisms
 status: published

@@ -1,5 +1,5 @@
 ---
-title: "Haikus: Wampum Keeper"
+title: "Wampum Keeper"
 id: haikus/HAI-LLG-0935-WAMPUM-REPATRIATION
 parent: haikus
 status: archived
@@ -7,7 +7,7 @@ tags: ["haikus", "religious-administration", "core-bound"]
 relations: [relates_to=mascots/M-0090, relates_to=lorelog/LLG-0935-WAMPUM-REPATRIATION]
 ---
 
-# Haikus: Wampum Keeper
+# Wampum Keeper
 
 **Core counterpart:** [[mascots/M-0090|Wampum Keeper]]
 

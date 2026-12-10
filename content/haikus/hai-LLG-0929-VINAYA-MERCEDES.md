@@ -1,5 +1,5 @@
 ---
-title: "Haikus: Vinaya Compliance Monk"
+title: "Vinaya Compliance Monk"
 id: haikus/HAI-LLG-0929-VINAYA-MERCEDES
 parent: haikus
 status: archived
@@ -7,7 +7,7 @@ tags: ["haikus", "religious-administration", "core-bound"]
 relations: [relates_to=mascots/M-0090, relates_to=lorelog/LLG-0929-VINAYA-MERCEDES]
 ---
 
-# Haikus: Vinaya Compliance Monk
+# Vinaya Compliance Monk
 
 **Core counterpart:** [[mascots/M-0090|Vinaya Compliance Monk]]
 

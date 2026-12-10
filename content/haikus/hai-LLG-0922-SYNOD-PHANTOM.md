@@ -1,5 +1,5 @@
 ---
-title: "Haikus: Synodal Scribe"
+title: "Synodal Scribe"
 id: haikus/HAI-LLG-0922-SYNOD-PHANTOM
 parent: haikus
 status: archived
@@ -7,7 +7,7 @@ tags: ["haikus", "religious-administration", "core-bound"]
 relations: [relates_to=mascots/M-0087, relates_to=lorelog/LLG-0922-SYNOD-PHANTOM]
 ---
 
-# Haikus: Synodal Scribe
+# Synodal Scribe
 
 **Core counterpart:** [[mascots/M-0087|Synodal Scribe]]
 

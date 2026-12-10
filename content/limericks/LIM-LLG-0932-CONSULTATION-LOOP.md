@@ -1,5 +1,5 @@
 ---
-title: "Limericks: Auxiliary Board Secretary"
+title: "Auxiliary Board Secretary"
 id: limericks/LIM-LLG-0932-CONSULTATION-LOOP
 parent: limericks
 status: archived
@@ -7,7 +7,7 @@ tags: ["limericks", "poetry", "religious-administration", "core-bound"]
 relations: [relates_to=mascots/M-0090]
 ---
 
-# Limericks: Auxiliary Board Secretary
+# Auxiliary Board Secretary
 
 **Core counterpart:** [[mascots/M-0090|Auxiliary Board Secretary]]
 

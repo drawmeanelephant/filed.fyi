@@ -1,5 +1,5 @@
 ---
-title: "Limericks: Curial Archivist"
+title: "Curial Archivist"
 id: limericks/LIM-LLG-0921-CURIA-ARCHIVE
 parent: limericks
 status: archived
@@ -7,7 +7,7 @@ tags: ["limericks", "poetry", "religious-administration", "core-bound"]
 relations: [relates_to=mascots/M-0086]
 ---
 
-# Limericks: Curial Archivist
+# Curial Archivist
 
 **Core counterpart:** [[mascots/M-0086|Curial Archivist]]
 

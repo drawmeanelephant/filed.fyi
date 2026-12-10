@@ -1,5 +1,5 @@
 ---
-title: "Haikus: Subak Scribe"
+title: "Subak Scribe"
 id: haikus/HAI-LLG-0936-SUBAK-CALENDAR
 parent: haikus
 status: archived
@@ -7,7 +7,7 @@ tags: ["haikus", "religious-administration", "core-bound"]
 relations: [relates_to=mascots/M-0090, relates_to=lorelog/LLG-0936-SUBAK-CALENDAR]
 ---
 
-# Haikus: Subak Scribe
+# Subak Scribe
 
 **Core counterpart:** [[mascots/M-0090|Subak Scribe]]
 

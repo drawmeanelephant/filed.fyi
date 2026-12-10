@@ -1,5 +1,5 @@
 ---
-title: "Limericks: SGPC Executive Officer"
+title: "SGPC Executive Officer"
 id: limericks/LIM-LLG-0931-SGPC-DYNASTY
 parent: limericks
 status: archived
@@ -7,7 +7,7 @@ tags: ["limericks", "poetry", "religious-administration", "core-bound"]
 relations: [relates_to=mascots/M-0090]
 ---
 
-# Limericks: SGPC Executive Officer
+# SGPC Executive Officer
 
 **Core counterpart:** [[mascots/M-0090|SGPC Executive Officer]]
 

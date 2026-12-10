@@ -1,5 +1,5 @@
 ---
-title: "Limericks: DOCT Seam"
+title: "DOCT Seam"
 id: limericks/LIM-SEAM-DOCT
 parent: limericks
 status: archived
@@ -7,7 +7,7 @@ tags: ["limericks", "poetry", "religious-administration", "core-bound"]
 relations: [relates_to=mascots/M-0090, relates_to=reference/FREF-0920-RAB]
 ---
 
-# Limericks: DOCT Seam
+# DOCT Seam
 
 **Core counterpart:** [[reference/FREF-0920-RAB|Religious Administrative Bureaucracy]]  
 **Seam registry:** [[mascots/M-0090|Religious Administrative Seams]]  

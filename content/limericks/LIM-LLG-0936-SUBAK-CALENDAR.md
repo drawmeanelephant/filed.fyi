@@ -1,5 +1,5 @@
 ---
-title: "Limericks: Subak Scribe"
+title: "Subak Scribe"
 id: limericks/LIM-LLG-0936-SUBAK-CALENDAR
 parent: limericks
 status: archived
@@ -7,7 +7,7 @@ tags: ["limericks", "poetry", "religious-administration", "core-bound"]
 relations: [relates_to=mascots/M-0090]
 ---
 
-# Limericks: Subak Scribe
+# Subak Scribe
 
 **Core counterpart:** [[mascots/M-0090|Subak Scribe]]
 

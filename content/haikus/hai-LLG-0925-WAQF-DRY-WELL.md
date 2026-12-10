@@ -1,5 +1,5 @@
 ---
-title: "Haikus: Waqf Administrator"
+title: "Waqf Administrator"
 id: haikus/HAI-LLG-0925-WAQF-DRY-WELL
 parent: haikus
 status: archived
@@ -7,7 +7,7 @@ tags: ["haikus", "religious-administration", "core-bound"]
 relations: [relates_to=mascots/M-0090, relates_to=lorelog/LLG-0925-WAQF-DRY-WELL]
 ---
 
-# Haikus: Waqf Administrator
+# Waqf Administrator
 
 **Core counterpart:** [[mascots/M-0090|Waqf Administrator]]
 

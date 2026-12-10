@@ -1,5 +1,5 @@
 ---
-title: "Haikus: Curial Archivist"
+title: "Curial Archivist"
 id: haikus/HAI-LLG-0921-CURIA-ARCHIVE
 parent: haikus
 status: archived
@@ -7,7 +7,7 @@ tags: ["haikus", "religious-administration", "core-bound"]
 relations: [relates_to=mascots/M-0086, relates_to=lorelog/LLG-0921-CURIA-ARCHIVE]
 ---
 
-# Haikus: Curial Archivist
+# Curial Archivist
 
 **Core counterpart:** [[mascots/M-0086|Curial Archivist]]
 

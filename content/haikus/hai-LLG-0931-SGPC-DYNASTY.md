@@ -1,5 +1,5 @@
 ---
-title: "Haikus: SGPC Executive Officer"
+title: "SGPC Executive Officer"
 id: haikus/HAI-LLG-0931-SGPC-DYNASTY
 parent: haikus
 status: archived
@@ -7,7 +7,7 @@ tags: ["haikus", "religious-administration", "core-bound"]
 relations: [relates_to=mascots/M-0090, relates_to=lorelog/LLG-0931-SGPC-DYNASTY]
 ---
 
-# Haikus: SGPC Executive Officer
+# SGPC Executive Officer
 
 **Core counterpart:** [[mascots/M-0090|SGPC Executive Officer]]
 

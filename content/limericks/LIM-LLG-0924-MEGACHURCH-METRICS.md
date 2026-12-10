@@ -1,5 +1,5 @@
 ---
-title: "Limericks: Megachurch Metrics Pastor"
+title: "Megachurch Metrics Pastor"
 id: limericks/LIM-LLG-0924-MEGACHURCH-METRICS
 parent: limericks
 status: archived
@@ -7,7 +7,7 @@ tags: ["limericks", "poetry", "religious-administration", "core-bound"]
 relations: [relates_to=mascots/M-0089]
 ---
 
-# Limericks: Megachurch Metrics Pastor
+# Megachurch Metrics Pastor
 
 **Core counterpart:** [[mascots/M-0089|Megachurch Metrics Pastor]]
 

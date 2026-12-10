@@ -1,5 +1,5 @@
 ---
-title: "Limericks: Cargo Cult Clerk"
+title: "Cargo Cult Clerk"
 id: limericks/LIM-LLG-0934-CARGO-REQUISITION
 parent: limericks
 status: archived
@@ -7,7 +7,7 @@ tags: ["limericks", "poetry", "religious-administration", "core-bound"]
 relations: [relates_to=mascots/M-0090]
 ---
 
-# Limericks: Cargo Cult Clerk
+# Cargo Cult Clerk
 
 **Core counterpart:** [[mascots/M-0090|Cargo Cult Clerk]]
 
