@@ -1,0 +1,66 @@
+name: FAP application
+description: Apply for an FAP honorific citation. Pseudonyms are welcome.
+title: "FAP application"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This application is public.** Anyone can read everything entered here and follow the evidence links. Do not include your legal name unless you choose it as your public handle, contact details, private correspondence, or any other sensitive information. Pseudonyms are welcome.
+
+        Provide only public evidence and the short account needed for one decision. Read the [FAP charter](https://filed.fyi/reference/FREF-0955-FAP.html) before applying. There is no response deadline, waitlist, renewal, or activity requirement.
+  - type: input
+    id: citation-name
+    attributes:
+      label: Name or handle for citation
+      description: A pseudonym or handle is welcome. If accepted, this is the name used on the public roster.
+      placeholder: Your public name or handle
+    validations:
+      required: true
+  - type: dropdown
+    id: requested-tier
+    attributes:
+      label: Requested tier
+      description: Tiers are honorific distinctions only. Every tier has the same access, benefits, and absence of duties. Choose "No preference" if you want the evidence to determine the tier.
+      options:
+        - No preference
+        - Fellow
+        - Senior Fellow
+        - Distinguished Fellow
+      default: 0
+    validations:
+      required: true
+  - type: textarea
+    id: public-evidence
+    attributes:
+      label: Public evidence links
+      description: Enter up to five public URLs, one per line. Link directly to work that supports your account, such as records, corrections, commits, issues, pull requests, guides, or other public contributions. Do not link to private material or include personal data.
+      placeholder: |
+        https://example.org/public-contribution
+        https://github.com/example/project/pull/123
+    validations:
+      required: true
+  - type: textarea
+    id: contribution
+    attributes:
+      label: What you did and why it mattered
+      description: Give a short, specific account of your contribution and connect it to the evidence above. A few sentences are enough. Do not repeat private or sensitive information.
+      placeholder: I corrected, maintained, explained, or otherwise cared for...
+    validations:
+      required: true
+  - type: textarea
+    id: continuity-context
+    attributes:
+      label: Sustained, shared, or cross-collection context (optional)
+      description: If useful for the tier decision, briefly describe how long you have contributed, how you have helped other people use or maintain the work, or how the contribution reaches across collections or communities. Leave blank if it does not apply.
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Confirmations
+      description: Both confirmations are required.
+      options:
+        - label: I confirm that this application and its public evidence are accurate, and that I have not included sensitive or private information.
+          required: true
+        - label: I have read the charter and agree to its conduct and affiliation rules, including truthful use of the honorific and public roster citation.
+          required: true

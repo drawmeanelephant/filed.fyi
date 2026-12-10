@@ -5,7 +5,7 @@
 **Repair:** `scripts/repair_relationships.py`  
 **Validation:** `scripts/validate_relationships.py`  
 **Recovery:** `metadata/relationship-map.jsonl` + `metadata/relationship-recovery.json` (provenance commit `6abe4416`)  
-**Generated:** 2026-12-06
+**Generated:** 2026-12-09
 
 ## Relationship export
 
@@ -22,7 +22,7 @@
 | Structural-only excluded (parentEntry) | 1632 |
 | Current-source relationships discovered | 1095 |
 | RAG pack relations exported | 1085 |
-| RAG documents seen in packs | 2689 |
+| RAG documents seen in packs | 2692 |
 | Context relationships exported | 3280 |
 | Unresolved current-source declarations | 0 |
 
