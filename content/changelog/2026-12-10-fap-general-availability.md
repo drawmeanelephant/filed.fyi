@@ -9,7 +9,7 @@ tags: ["changelog", "reference", "posts", "ambassador", "charter", "affiliation"
 
 **Maintenance ID:** 0.1.00320.fap-general-availability
 **Date:** 2026-12-10
-**Scope:** `content/reference/`, `content/posts/`, page-owned FAP assets, `.github/ISSUE_TEMPLATE/`, `docs/`, one Cantilever responsive-image rule, affected trunk counts and README totals, and this docket.
+**Scope:** `content/reference/`, `content/posts/`, page-owned FAP assets, `.github/ISSUE_TEMPLATE/`, `.github/workflows/deploy.yml`, `docs/`, one Cantilever responsive-image rule, affected trunk counts and README totals, and this docket.
 
 ## What changed
 
@@ -20,6 +20,7 @@ tags: ["changelog", "reference", "posts", "ambassador", "charter", "affiliation"
 - `docs/fap-onboarding.md`. Public self-service guide for accepted ambassadors: equal tiers and benefits, truthful affiliation wording, marks and a three-field certificate, conduct without reporting, one-message withdrawal with a same-message preserve-or-omit choice, and historical-only emeritus status.
 - `docs/fap-identity.md`. Seal geometry, Cantilever colour values, typography, clear space, minimum sizes, backgrounds, certificate fields, misuse, and text-only affiliation.
 - `content/posts/FFP-0386.md`, `posts/FFP-0386` "The Filed Ambassador Program Is Open". Public announcement linking the charter and live issue-form route.
+- `.github/workflows/deploy.yml`. Pull requests now run the graph gate and static build without publishing. The Cloudflare Pages deploy step is restricted to non-PR events on `refs/heads/main`, so a feature branch cannot reach production merely by opening a PR.
 - Trunk `Count:` lines updated: reference 168 -> 169, posts 9 -> 10, changelog 270 -> 272 after integrating the concurrent experiments-area-hygiene docket. README totals updated to 2,693 pages and 2,682 satellites after the same integration.
 
 ## What was deliberately left alone
