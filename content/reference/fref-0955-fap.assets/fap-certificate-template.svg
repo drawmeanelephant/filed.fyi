@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1131" viewBox="0 0 1600 1131" role="img" aria-labelledby="title desc">
+  <title id="title">FAP certificate template</title>
+  <desc id="desc">Editable landscape certificate for the Filed Ambassador Program. Replace the bracketed name, tier, and appointment-year fields. A small filing seal sits at the upper left. No scripts or remote references.</desc>
+  <rect width="1600" height="1131" fill="#f4f0e7"/>
+  <rect x="44" y="44" width="1512" height="1043" fill="none" stroke="#1f2824" stroke-width="4"/>
+  <rect x="60" y="60" width="1480" height="1011" fill="none" stroke="#1f2824" stroke-width="1"/>
+  <path d="M60 176H1540" fill="none" stroke="#b24d35" stroke-width="4"/>
+  <path d="M60 956H1540" fill="none" stroke="#b24d35" stroke-width="4"/>
+  <g transform="translate(118 96) scale(0.21875)">
+    <rect width="512" height="512" fill="#f4f0e7"/>
+    <rect x="16" y="16" width="480" height="480" fill="none" stroke="#1f2824" stroke-width="3"/>
+    <rect x="27" y="27" width="458" height="458" fill="none" stroke="#1f2824" stroke-width="1"/>
+    <path d="M27 112H485" fill="none" stroke="#b24d35" stroke-width="3"/>
+    <path d="M27 400H485" fill="none" stroke="#b24d35" stroke-width="3"/>
+    <text x="256" y="78" text-anchor="middle" fill="#1f2824" font-family="'Plus Jakarta Sans', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="4.5">FILED &amp; FORGOTTEN</text>
+    <text x="256" y="280" text-anchor="middle" fill="#1f2824" font-family="'Crimson Pro', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif" font-size="158" font-weight="600" letter-spacing="2">FAP</text>
+    <path d="M96 310H416" fill="none" stroke="#1f2824" stroke-width="2"/>
+    <path d="M96 319H416" fill="none" stroke="#b24d35" stroke-width="2"/>
+    <path d="M256 344L268 356L256 368L244 356Z" fill="#b24d35"/>
+    <text x="256" y="456" text-anchor="middle" fill="#1f2824" font-family="'Plus Jakarta Sans', 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="600" letter-spacing="8">AMBASSADOR</text>
+  </g>
+  <text x="800" y="142" text-anchor="middle" fill="#1f2824" font-family="'Plus Jakarta Sans', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="10">FILED &amp; FORGOTTEN</text>
+  <text x="800" y="290" text-anchor="middle" fill="#1f2824" font-family="'Crimson Pro', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif" font-size="70" font-weight="600">Filed Ambassador Program</text>
+  <text x="800" y="360" text-anchor="middle" fill="#46514a" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, monospace" font-size="24" letter-spacing="4">CERTIFICATE OF AFFILIATION</text>
+  <text x="800" y="480" text-anchor="middle" fill="#1f2824" font-family="'Plus Jakarta Sans', 'Helvetica Neue', Arial, sans-serif" font-size="30">This certifies that</text>
+  <text x="800" y="574" text-anchor="middle" fill="#1f2824" font-family="'Crimson Pro', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif" font-size="82" font-weight="600">[NAME]</text>
+  <path d="M400 610H1200" fill="none" stroke="#1f2824" stroke-width="2"/>
+  <text x="800" y="690" text-anchor="middle" fill="#1f2824" font-family="'Plus Jakarta Sans', 'Helvetica Neue', Arial, sans-serif" font-size="32">is entered in the roll as</text>
+  <text x="800" y="778" text-anchor="middle" fill="#1f2824" font-family="'Crimson Pro', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif" font-size="64" font-weight="600">[TIER]</text>
+  <text x="800" y="848" text-anchor="middle" fill="#1f2824" font-family="'Plus Jakarta Sans', 'Helvetica Neue', Arial, sans-serif" font-size="32">appointed [YYYY]</text>
+  <path d="M200 902H1400" fill="none" stroke="#b24d35" stroke-width="2"/>
+  <text x="800" y="1006" text-anchor="middle" fill="#46514a" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, monospace" font-size="22" letter-spacing="2">ENTERED IN THE ROLL · HONORIFIC ONLY · NO DUTIES ATTACHED</text>
+</svg>

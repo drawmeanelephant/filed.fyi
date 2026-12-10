@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Filed Ambassador Program social card</title>
+  <desc id="desc">Archive-paper card with the FAP filing seal at left. At right, the words Filed and Forgotten, Filed Ambassador Program, and the line Recognition entered in the roll. No duties attached.</desc>
+  <rect width="1200" height="630" fill="#f4f0e7"/>
+  <rect x="28" y="28" width="1144" height="574" fill="none" stroke="#1f2824" stroke-width="2"/>
+  <g transform="translate(74 109) scale(0.8125)">
+    <rect width="512" height="512" fill="#f4f0e7"/>
+    <rect x="16" y="16" width="480" height="480" fill="none" stroke="#1f2824" stroke-width="3"/>
+    <rect x="27" y="27" width="458" height="458" fill="none" stroke="#1f2824" stroke-width="1"/>
+    <path d="M27 112H485" fill="none" stroke="#b24d35" stroke-width="3"/>
+    <path d="M27 400H485" fill="none" stroke="#b24d35" stroke-width="3"/>
+    <text x="256" y="78" text-anchor="middle" fill="#1f2824" font-family="'Plus Jakarta Sans', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="4.5">FILED &amp; FORGOTTEN</text>
+    <text x="256" y="280" text-anchor="middle" fill="#1f2824" font-family="'Crimson Pro', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif" font-size="158" font-weight="600" letter-spacing="2">FAP</text>
+    <path d="M96 310H416" fill="none" stroke="#1f2824" stroke-width="2"/>
+    <path d="M96 319H416" fill="none" stroke="#b24d35" stroke-width="2"/>
+    <path d="M256 344L268 356L256 368L244 356Z" fill="#b24d35"/>
+    <text x="256" y="456" text-anchor="middle" fill="#1f2824" font-family="'Plus Jakarta Sans', 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="600" letter-spacing="8">AMBASSADOR</text>
+  </g>
+  <path d="M560 109V521" fill="none" stroke="#ddd8cd" stroke-width="2"/>
+  <text x="624" y="176" fill="#46514a" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, monospace" font-size="24" letter-spacing="3">FILED &amp; FORGOTTEN</text>
+  <text x="620" y="276" fill="#1f2824" font-family="'Crimson Pro', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif" font-size="64" font-weight="600">Filed Ambassador</text>
+  <text x="620" y="354" fill="#1f2824" font-family="'Crimson Pro', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif" font-size="64" font-weight="600">Program</text>
+  <path d="M624 410H1080" fill="none" stroke="#b24d35" stroke-width="3"/>
+  <text x="624" y="474" fill="#46514a" font-family="'Plus Jakarta Sans', 'Helvetica Neue', Arial, sans-serif" font-size="28">Recognition entered in the roll.</text>
+  <text x="624" y="520" fill="#46514a" font-family="'Plus Jakarta Sans', 'Helvetica Neue', Arial, sans-serif" font-size="28">No duties attached.</text>
+</svg>
