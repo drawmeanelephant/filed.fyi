@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">FAP filing seal, dark</title>
+  <desc id="desc">Rectangular filing seal of Filed and Forgotten. The letters FAP stand above a ruled accession line, framed by the words Filed and Forgotten and Ambassador. Archive-paper lettering on ink with a lightened vermilion rule.</desc>
+  <rect width="512" height="512" fill="#1f2824"/>
+  <rect x="16" y="16" width="480" height="480" fill="none" stroke="#f4f0e7" stroke-width="3"/>
+  <rect x="27" y="27" width="458" height="458" fill="none" stroke="#f4f0e7" stroke-width="1"/>
+  <path d="M27 112H485" fill="none" stroke="#d67a60" stroke-width="3"/>
+  <path d="M27 400H485" fill="none" stroke="#d67a60" stroke-width="3"/>
+  <text x="256" y="78" text-anchor="middle" fill="#f4f0e7" font-family="'Plus Jakarta Sans', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="4.5">FILED &amp; FORGOTTEN</text>
+  <text x="256" y="280" text-anchor="middle" fill="#f4f0e7" font-family="'Crimson Pro', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif" font-size="158" font-weight="600" letter-spacing="2">FAP</text>
+  <path d="M96 310H416" fill="none" stroke="#f4f0e7" stroke-width="2"/>
+  <path d="M96 319H416" fill="none" stroke="#d67a60" stroke-width="2"/>
+  <path d="M256 344L268 356L256 368L244 356Z" fill="#d67a60"/>
+  <text x="256" y="456" text-anchor="middle" fill="#f4f0e7" font-family="'Plus Jakarta Sans', 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="600" letter-spacing="8">AMBASSADOR</text>
+</svg>
