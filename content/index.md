@@ -29,4 +29,4 @@ There is no onboarding. Only gradual recognition. You may proceed in any order, 
 
 - The **[[mascots|Mascot Archive]]** will misidentify you eventually.
 - The **[[lorelog|Lorelog]]** will contain at least one version of your visit that did not happen.
-- The **[[haikus|Haikus]]** and **[[limericks|Limericks]]** preserve the recovered verse.
+- The **[[haikus|Haikus]]**, **[[limericks|Limericks]]**, **[[virelais|Virelais]]**, and **[[epitaphs|Epitaphs]]** preserve the recovered verse.

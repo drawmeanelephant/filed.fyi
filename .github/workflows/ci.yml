@@ -31,6 +31,15 @@ jobs:
       - name: Run Boris provisioner regression tests
         run: python3 scripts/test_ensure_boris.py
 
+      - name: Run verse publication regressions
+        run: |
+          python3 scripts/test_new_verse_forms.py
+          python3 scripts/test_verse_publish_stage.py
+          python3 scripts/test_verse_publication_check.py
+          python3 scripts/test_verse_stage.py
+          python3 scripts/test_verse_residue.py
+          python3 scripts/test_verse_titles.py
+
       - name: Run Filed gate
         env:
           BORIS_JOBS: ${{ env.BORIS_JOBS }}

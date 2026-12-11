@@ -110,6 +110,7 @@ omission is fine.**
 | Aphorism(s) | `content/aphorisms/APH-NNN.slug.md` per mascot; `APH-FREF-NNNN-…` per reference | Short, dry, one observation each. Not miniature essays. |
 | Limerick | `content/limericks/LIM-LLG-NNNN-SLUG.md` per lorelog | AABBA, hard breaks (two trailing spaces) on every line, final line is the punch. No explanatory prose sections. |
 | Haiku | `content/haikus/hai-NNN-slug.md` per mascot | Match the seasonal/observational register of existing haiku. |
+| Virelai and epitaph | `content/virelais/` and `content/epitaphs/` | Optional while the pilot is reviewed. See `docs/verse-forms.md` for form, ownership, and placeholder conventions. |
 | Maintenance docket | `content/changelog/YYYY-MM-DD-slug.md` | One per batch. Count progression must be accurate per collection. |
 
 Non-negotiable mechanics for every batch:

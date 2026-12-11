@@ -70,6 +70,8 @@ def fixture(
     write(html_dir / "aphorisms.html", "<html><body>Aphorisms</body></html>\n")
     write(html_dir / "haikus.html", '<html><body><a href="/mascots/M-0001.html#test-haiku">Test Haiku</a></body></html>\n')
     write(html_dir / "limericks.html", "<html><body>Limericks</body></html>\n")
+    write(html_dir / "epitaphs.html", "<html><body>Epitaphs</body></html>\n")
+    write(html_dir / "virelais.html", "<html><body>Virelais</body></html>\n")
     relation_html = "" if missing_relation else """<section class="semantic-relations" aria-label="Semantic relations">
 <ul>
 <li data-relation-kind="relates_to" class="semantic-relation--relates_to"><a href="../mascots/M-0001.html">Test Host</a></li>
@@ -220,6 +222,20 @@ def main():
     )
     check("standalone aphorism HTML detected",
           any("standalone aphorisms HTML file" in finding for finding in aphorism_html_findings))
+
+    for collection in ("epitaphs", "virelais"):
+        findings = run_output_mutation(
+            lambda html_dir: write(html_dir / collection / "stale.html", "stale")
+        )
+        check(f"standalone {collection} HTML detected",
+              any(f"standalone {collection} HTML file" in finding for finding in findings))
+        findings = run_redirect_mutation(
+            lambda path: path.write_text(
+                f"/{collection}/NEW-1 /mascots/M-0001#test-haiku 301\n"
+                + path.read_text(encoding="utf-8"), encoding="utf-8")
+        )
+        check(f"unnecessary {collection} redirect rejected",
+              any("unexpected verse redirect rule" in finding for finding in findings))
 
     def add_aphorism_search_document(html_dir):
         search_path = html_dir / "_boris" / "search" / "search-index.json"

@@ -2,7 +2,8 @@
 """verse_stage.py — Stage the verse residue panel into Markdown BEFORE Boris renders.
 
 Boris renders each record's appended poetry ("## Related Aphorisms", "##
-Related Haikus", "## Related Limericks") as flat <h2> sections at the tail of
+Related Haikus", "## Related Limericks", "## Related Epitaphs", and
+"## Related Virelais") as flat <h2> sections at the tail of
 the article. That produces a broken outline (repeated <h2> at the same level,
 a stray nested "Haikus" <h2>, and a TOC rail that lists every verse heading).
 
@@ -14,7 +15,7 @@ and therefore certifies exactly the bytes that get deployed:
   * the verse region is wrapped in one <section class="verse-residue"> with an
     <h2 id="verse-residue"> "Related residue" heading, keeping the core record
     first and primary;
-  * the three "Related X" labels become labelled <p> elements (no heading,
+  * the "Related X" labels become labelled <p> elements (no heading,
     no id, so Boris's TOC lists a single "Related residue" entry, the search
     index stores no orphan verse fragments, and the label text stays
     searchable inside the panel section);
@@ -49,7 +50,7 @@ from pathlib import Path
 # "## Related Aphorisms {#related-aphorisms}") so a future content edit
 # cannot silently escape the region and re-broken the outline.
 VERSE_HEAD_RE = re.compile(
-    r"^##[ \t]+Related (?:Aphorisms|Haikus|Limericks)(?:\s*\{#[A-Za-z0-9][A-Za-z0-9_-]*\})?\s*$"
+    r"^##[ \t]+Related (?:Aphorisms|Haikus|Limericks|Epitaphs|Virelais)(?:\s*\{#[A-Za-z0-9][A-Za-z0-9_-]*\})?\s*$"
 )
 
 
