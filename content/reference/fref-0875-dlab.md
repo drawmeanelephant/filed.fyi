@@ -4,6 +4,7 @@ id: reference/FREF-0875-DLAB
 parent: reference
 status: published
 tags: ["reference", "dead-labor", "queue-theatre", "inherited-basis", "obligation-residue", "compatibility-burden", "work-without-workers", "managed-absence", "successor-drift", "continuity-language", "reporting-without-relief", "core-doctrines"]
+relations: [relates_to=aphorisms/APH-FREF-0875-DLAB-DEAD-LABOR]
 ---
 
 # Dead Labor
@@ -242,6 +243,10 @@ Where the surviving surface is primarily the queue and its dramaturgy, route out
 Some systems do not keep working because the work is still there. They keep working because the expectation of work was preserved more carefully than the people, time, or structure that once made it possible.
 
 ## Related Aphorisms
+
+### The Missing Hands
+
+The queue kept accepting requests. The remaining staff inherited both the work and its missing hands.
 
 
 ### Dead Labor {#dead-labor-2}

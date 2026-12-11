@@ -4,7 +4,7 @@ id: lorelog/LLG-0941-VEST-QUORUM
 parent: lorelog
 status: published
 tags: ["lorelog", "failure-signature", "attendance", "badge-collision", "deduplication", "stealth-mode", "waitlist-loop", "networking-mixer"]
-relations: [relates_to=lorelog/LLG-0386-LODGE-MERGE, relates_to=limericks/LIM-LLG-0941-VEST-QUORUM, relates_to=haikus/HAI-LLG-0941-VEST-QUORUM]
+relations: [relates_to=lorelog/LLG-0386-LODGE-MERGE, relates_to=limericks/LIM-LLG-0941-VEST-QUORUM, relates_to=haikus/HAI-LLG-0941-VEST-QUORUM, relates_to=aphorisms/APH-LLG-0941-VEST-QUORUM]
 ---
 
 # Badge Reader Deduplication at Founder Run Club — Four Hundred Attendees Resolved to One Record
@@ -57,3 +57,9 @@ The organisers reported the event as "sold out" and as "intimate." **Both descri
 - [[lorelog/LLG-0386-LODGE-MERGE|LLG-0386]], attendance that survives merger, in the other direction
 - [[limericks/LIM-LLG-0941-VEST-QUORUM|Limerick: Vest Quorum]]
 - [[haikus/HAI-LLG-0941-VEST-QUORUM|Haiku: A Vest in Lost Property]]
+
+## Related Aphorisms
+
+### The Navy Vest
+
+Four hundred claimants described the same vest correctly. There was one vest.

@@ -4,7 +4,7 @@ id: reference/FREF-0932-TDC
 parent: reference
 status: published
 tags: ["reference", "tribunal-adjacent", "disposition-codes", "docket-log", "religious-administration"]
-relations: [relates_to=reference/FREF-0924-TDL, relates_to=mascots/M-0409, relates_to=haikus/HAI-FREF-0932-TDC]
+relations: [relates_to=reference/FREF-0924-TDL, relates_to=mascots/M-0409, relates_to=haikus/HAI-FREF-0932-TDC, relates_to=aphorisms/APH-FREF-0932-TDC]
 ---
 
 # Tribunal Disposition Codes
@@ -38,3 +38,9 @@ The controlled vocabulary stamped on matters in the [[reference/FREF-0924-TDL|Tr
 - [[reference/FREF-0924-TDL|Tribunal Docket Log]] — log of record
 - [[mascots/M-0409|Ledger Snarl]] — arbiter of the FROZEN docket
 - [[haikus/HAI-FREF-0932-TDC|Both Leaves Valid]] — a companion haiku
+
+## Related Aphorisms
+
+### Field Six
+
+The matter left without a code. The clerk added a field for the next departure.

@@ -4,7 +4,7 @@ id: reference/FREF-0935-DDC
 parent: reference
 status: published
 tags: ["reference", "deaccession", "disposal-codes", "housekeeping", "disposition-codes"]
-relations: [relates_to=mascots/M-0072, relates_to=mascots/M-0434, relates_to=reference/FREF-0923-MANENE-PROTOCOL, relates_to=reference/FREF-0815-MAP, relates_to=reference/FREF-0939-CSR, relates_to=limericks/LIM-FREF-0935-DDC]
+relations: [relates_to=mascots/M-0072, relates_to=mascots/M-0434, relates_to=reference/FREF-0923-MANENE-PROTOCOL, relates_to=reference/FREF-0815-MAP, relates_to=reference/FREF-0939-CSR, relates_to=limericks/LIM-FREF-0935-DDC, relates_to=aphorisms/APH-FREF-0935-DDC]
 ---
 
 # Deaccession Disposal Codes
@@ -48,3 +48,9 @@ The codes describe custody, not fate. A record's code states where the desk beli
 - `reference/FREF-0815-MAP` — classification authority for annexed states
 - `reference/FREF-0939-CSR` — countersignature authority for SHADOW-RETAINED
 - [[limericks/LIM-FREF-0935-DDC|Limerick: The Release Candle]]
+
+## Related Aphorisms
+
+### The Release Inspection
+
+The release candle is inspected every year. It has never been needed at the door.

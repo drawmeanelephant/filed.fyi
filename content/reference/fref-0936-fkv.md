@@ -4,7 +4,7 @@ id: reference/FREF-0936-FKV
 parent: reference
 status: published
 tags: ["reference", "field-kit", "audit-procedure", "form-23-k", "housekeeping"]
-relations: [relates_to=mascots/M-0083, relates_to=mascots/M-0248, relates_to=mascots/M-0019, relates_to=lorelog/LLG-0244-FSC, relates_to=reference/FREF-0939-CSR, relates_to=limericks/LIM-FREF-0936-FKV]
+relations: [relates_to=mascots/M-0083, relates_to=mascots/M-0248, relates_to=mascots/M-0019, relates_to=lorelog/LLG-0244-FSC, relates_to=reference/FREF-0939-CSR, relates_to=limericks/LIM-FREF-0936-FKV, relates_to=aphorisms/APH-FREF-0936-FKV]
 ---
 
 # Field Kit Verification
@@ -62,3 +62,9 @@ The table records the condition of the kit at inspection. It does not record whe
 - `lorelog/LLG-0244-FSC` — shadow form doctrine governing unauthorized copies
 - `reference/FREF-0939-CSR` — authorized countersignature instruments
 - [[limericks/LIM-FREF-0936-FKV|Limerick: The Red Pencil in Form 23-K]]
+
+## Related Aphorisms
+
+### Last Confident Sighting
+
+The missing pencil was last seen where the officer was confident. Retrieval requires a separate decision.

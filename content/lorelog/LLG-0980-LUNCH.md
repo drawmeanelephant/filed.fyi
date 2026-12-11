@@ -4,7 +4,7 @@ id: lorelog/LLG-0980-LUNCH
 parent: lorelog
 status: published
 tags: ["lorelog", "hospitality", "capital-formation", "succession", "sales", "transfer-file"]
-relations: [relates_to=reference/FREF-0980-FCOM, relates_to=reference/FREF-0990-WLCH, relates_to=reference/FREF-0970-CAPWD, relates_to=lorelog/LLG-0970-PAYMENT, relates_to=limericks/LIM-LLG-0980-LUNCH, relates_to=haikus/HAI-LLG-0980-LUNCH]
+relations: [relates_to=reference/FREF-0980-FCOM, relates_to=reference/FREF-0990-WLCH, relates_to=reference/FREF-0970-CAPWD, relates_to=lorelog/LLG-0970-PAYMENT, relates_to=limericks/LIM-LLG-0980-LUNCH, relates_to=haikus/HAI-LLG-0980-LUNCH, relates_to=aphorisms/APH-LLG-0980-LUNCH]
 ---
 
 # Good at Lunch
@@ -106,3 +106,9 @@ The senior waiter continues to work the lunch service. He has never been given t
 - [[lorelog/LLG-0970-PAYMENT|Unprecedented Customer Payment]]
 - [[limericks/LIM-LLG-0980-LUNCH|Limerick: Good at Lunch]]
 - [[haikus/HAI-LLG-0980-LUNCH|Haiku: Pargeter’s Copies]]
+
+## Related Aphorisms
+
+### The Waiter’s Training
+
+The waiter knew which guests to keep apart. The succession plan belonged to the sales office.

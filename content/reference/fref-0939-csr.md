@@ -4,7 +4,7 @@ id: reference/FREF-0939-CSR
 parent: reference
 status: published
 tags: ["reference", "countersignature", "seal-registry", "signing-authority", "housekeeping"]
-relations: [relates_to=mascots/M-0077, relates_to=mascots/M-0076, relates_to=mascots/M-0677, relates_to=mascots/M-0084, relates_to=mascots/M-0299, relates_to=mascots/M-0249, relates_to=mascots/M-0248, relates_to=mascots/M-0083, relates_to=mascots/M-0019, relates_to=haikus/HAI-FREF-0939-CSR]
+relations: [relates_to=mascots/M-0077, relates_to=mascots/M-0076, relates_to=mascots/M-0677, relates_to=mascots/M-0084, relates_to=mascots/M-0299, relates_to=mascots/M-0249, relates_to=mascots/M-0248, relates_to=mascots/M-0083, relates_to=mascots/M-0019, relates_to=haikus/HAI-FREF-0939-CSR, relates_to=aphorisms/APH-FREF-0939-CSR]
 ---
 
 # Countersignature Registry
@@ -66,3 +66,9 @@ The registry records which marks are recognized, not which were earned. A status
 - `mascots/M-0248` — stamp beneath the visible form layer
 - `mascots/M-0083` — the seal that audits seals
 - [[haikus/HAI-FREF-0939-CSR|Haiku: Resin Pending]]
+
+## Related Aphorisms
+
+### The Second Mark
+
+A mark struck in error remains certified. The error receives a mark of its own.

@@ -4,6 +4,7 @@ id: reference/FREF-0250-PRDM
 parent: reference
 status: archived
 tags: ["reference", "parade-committee", "route-doctrine", "banner-authority", "regalia-custody", "heritage-drift", "eagleton-proclamation-clerk", "ribbonward-cordialis"]
+relations: [relates_to=aphorisms/APH-FREF-0250-PRDM-SASH]
 ---
 
 # Procession Route Dignity and Marshal Regalia Memorandum
@@ -73,6 +74,10 @@ The archive recommends they survive the feeling.
 - Any route justified only by how disappointing the photographs would otherwise look should be marked sentimental and reviewed again.
 
 ## Related Aphorisms
+
+### The Sash and the Sheet
+
+The sash has slept in the same cupboard for years. The nomination sheet is still needed in the morning.
 
 
 ### Procession Route Dignity

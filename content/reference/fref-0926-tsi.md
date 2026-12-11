@@ -4,7 +4,7 @@ id: reference/FREF-0926-TSI
 parent: reference
 status: published
 tags: ["reference", "trust-surface", "inspection-log", "religious-administration", "rot-protocol"]
-relations: [relates_to=reference/FREF-0823-TSRT, relates_to=reference/FREF-0922-CVS, relates_to=mascots/M-0091, relates_to=haikus/HAI-FREF-0926-TSI]
+relations: [relates_to=reference/FREF-0823-TSRT, relates_to=reference/FREF-0922-CVS, relates_to=mascots/M-0091, relates_to=haikus/HAI-FREF-0926-TSI, relates_to=aphorisms/APH-FREF-0926-TSI]
 ---
 
 # Trust Surface Inspection Log
@@ -51,3 +51,9 @@ The class names the mark's condition at inspection, not the office that holds it
 - `reference/FREF-0922-CVS` — the log that chases the vector
 - `mascots/M-0091` — the signature that migrates
 - [[haikus/HAI-FREF-0926-TSI|Unverified Water Bill]] — a companion haiku
+
+## Related Aphorisms
+
+### Two Sound Columns
+
+Both columns verified. The seal did not need to tell them apart.

@@ -4,7 +4,7 @@ id: lorelog/LLG-0944-EMPTY-CHAPEL-KEEPER
 parent: lorelog
 status: published
 tags: ["lorelog", "empty-chapel", "parish-administration", "hospitality-register", "ritual-custody", "caretaking", "attendance-ledger"]
-relations: [relates_to=reference/FREF-0190-SLHR, relates_to=reference/FREF-0210-CBHN, relates_to=limericks/LIM-LLG-0944-EMPTY-CHAPEL, relates_to=haikus/HAI-LLG-0944-EMPTY-CHAPEL-KEEPER]
+relations: [relates_to=reference/FREF-0190-SLHR, relates_to=reference/FREF-0210-CBHN, relates_to=limericks/LIM-LLG-0944-EMPTY-CHAPEL, relates_to=haikus/HAI-LLG-0944-EMPTY-CHAPEL-KEEPER, relates_to=aphorisms/APH-LLG-0944-EMPTY-CHAPEL-KEEPER]
 ---
 
 # Empty-Chapel Keeper — Hospitality Register Continued
@@ -96,3 +96,9 @@ At noon empty what remains. Enter offered, received or spilled in the #hospitali
 - [[reference/FREF-0210-CBHN|Civic Benevolence Handling Notes]], memorial presence and auxiliary labor
 - [[limericks/LIM-LLG-0944-EMPTY-CHAPEL|Limerick: Empty-Chapel Keeper]]
 - [[haikus/HAI-LLG-0944-EMPTY-CHAPEL-KEEPER|Haiku: Tea at the Empty Chapel]]
+
+## Related Aphorisms
+
+### The Hospitality Column
+
+A cup of tea can be received without making a congregation.

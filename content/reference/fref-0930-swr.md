@@ -4,7 +4,7 @@ id: reference/FREF-0930-SWR
 parent: reference
 status: published
 tags: ["reference", "trust-surface", "verification-office", "scoring-rubric", "religious-administration"]
-relations: [relates_to=reference/FREF-0823-TSRT, relates_to=reference/FREF-0926-TSI, relates_to=mascots/M-0019, relates_to=aphorisms/APH-FREF-0930-SWR]
+relations: [relates_to=reference/FREF-0823-TSRT, relates_to=reference/FREF-0926-TSI, relates_to=mascots/M-0019, relates_to=aphorisms/APH-FREF-0930-SWR, relates_to=aphorisms/APH-FREF-0930-SWR-CALIBRATION]
 ---
 
 # Seal Weighting Rubric — Residual Surface Scoring v2.0
@@ -69,3 +69,9 @@ the [[reference/FREF-0926-TSI|Trust Surface Inspection Log]].
 - `reference/FREF-0926-TSI` — inspection log applying these scores
 - `mascots/M-0019` — grading officer of record
 - [[aphorisms/APH-FREF-0930-SWR|Aphorisms: The Seal on the Question]]
+
+## Related Aphorisms
+
+### Calibration Afternoon
+
+The rubric declined to grade its own countersignature. The decline was filed as seventy.

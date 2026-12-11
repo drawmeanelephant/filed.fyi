@@ -4,6 +4,7 @@ id: reference/FREF-0870-QTHR
 parent: reference
 status: published
 tags: ["reference", "forms-registry", "operational-engines", "queue-theatre", "assurance-vocabulary", "trust-surface", "managed-absence"]
+relations: [relates_to=aphorisms/APH-FREF-0870-QTHR-QUEUE-THEATRE]
 ---
 
 # Queue Theatre
@@ -112,6 +113,10 @@ Once the missing basis becomes discussable, Queue Theatre frequently migrates in
 [[limericks/LIM-0185|RoboShirker]] is the preferred mascot witness where Queue Theatre becomes person-shaped enough to recur across incidents.
 
 ## Related Aphorisms
+
+### Two Desk Transfers
+
+A case can change desks twice and remain exactly where the work left it.
 
 
 ### Queue Theatre {#queue-theatre-2}

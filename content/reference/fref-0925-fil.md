@@ -4,7 +4,7 @@ id: reference/FREF-0925-FIL
 parent: reference
 status: published
 tags: ["reference", "forms-registry", "intake-log", "managed-absence", "rot-protocol"]
-relations: [relates_to=reference/FREF-0020-MAPS, relates_to=lorelog/LLG-0218-FSD, relates_to=mascots/M-0073, relates_to=limericks/LIM-FREF-0925-FIL]
+relations: [relates_to=reference/FREF-0020-MAPS, relates_to=lorelog/LLG-0218-FSD, relates_to=mascots/M-0073, relates_to=limericks/LIM-FREF-0925-FIL, relates_to=aphorisms/APH-FREF-0925-FIL]
 ---
 
 # Forms Intake Log
@@ -70,3 +70,9 @@ Allow ~{1%intake cycle} for the stamp to dry. Leave the row in place if the obje
 - `lorelog/LLG-0218-FSD` — amendment-echo incident of record
 - `mascots/M-0073` — purge authority of record
 - [[limericks/LIM-FREF-0925-FIL|Limerick: An Unsigned Purge]]
+
+## Related Aphorisms
+
+### The Tray and the Receipt
+
+The tray admitted an unsigned purge receipt. Intake kept its line.

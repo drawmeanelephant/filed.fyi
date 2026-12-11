@@ -4,6 +4,7 @@ id: reference/FREF-0240-CMRC
 parent: reference
 status: archived
 tags: ["reference", "ribbon-custody", "artifact-continuity", "dedication-weekend", "chamber-ceremony", "shared-certainty", "ribbonward-cordialis"]
+relations: [relates_to=aphorisms/APH-FREF-0240-CMRC-JOINT-SEAL]
 ---
 
 # Commemorative Ribbon Custody and Shared Continuity Circular
@@ -66,6 +67,10 @@ This condition is not ideal.
 It is, however, highly fileable.
 
 ## Related Aphorisms
+
+### The Joint Seal
+
+The ribbon can travel under a joint seal. The stories do not have to agree on where it began.
 
 
 ### Commemorative Ribbon Custody

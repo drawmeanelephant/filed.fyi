@@ -63,3 +63,19 @@ A score certifies the desk's condition at inspection. It does not certify that w
 - `lorelog/LLG-0387-SURV-NOP` — governing precedent on observed versus documentable practice
 - `lorelog/LLG-0352-DOGE-RUBRIC` — sister instrument, emotional-evidence jurisdiction
 - [[limericks/LIM-FREF-0938-HCR|Limerick: The Desk at Twenty-Four]]
+
+## Related Limericks
+
+### The Desk at Twenty-Four
+
+They scored my desk twenty-four.  
+I offered to clear the top drawer.  
+“Leave the layers,” they said,  
+“To be dated and read.”  
+Now I file all my work on the floor.  
+
+A clerk had a desk in a state,  
+With a stain no one ventured to rate.  
+The inspector bent low,  
+Said, “It’s damp down below,”  
+And scored it a sixty-nine straight.  

@@ -4,7 +4,7 @@ id: reference/FREF-0980-FCOM
 parent: reference
 status: published
 tags: ["reference", "financing", "committee", "authority", "governance", "operating-income"]
-relations: [relates_to=reference/FREF-0960-XFE, relates_to=reference/FREF-0560-ADJC, relates_to=lorelog/LLG-0980-LUNCH, relates_to=aphorisms/APH-FREF-0980-FCOM]
+relations: [relates_to=reference/FREF-0960-XFE, relates_to=reference/FREF-0560-ADJC, relates_to=lorelog/LLG-0980-LUNCH, relates_to=aphorisms/APH-FREF-0980-FCOM, relates_to=aphorisms/APH-FREF-0980-FCOM-PAPERS-OUT-OF-ORDER]
 ---
 
 # Financing Committee Delegated Authority
@@ -68,3 +68,9 @@ The vote in favor of proceeding was unanimous.
 - [[lorelog/LLG-0980-LUNCH|Good at Lunch]]
 - [[reference/FREF-0560-ADJC|Adjacent Correctness]]
 - [[aphorisms/APH-FREF-0980-FCOM|On the Landing]] — a companion aphorism
+
+## Related Aphorisms
+
+### Papers Out of Order
+
+The committee could consider a good lunch. The restaurant’s income was outside its remit.

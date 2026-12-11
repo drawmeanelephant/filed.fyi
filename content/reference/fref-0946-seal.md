@@ -107,3 +107,19 @@ No document has been compared with the matrix of record.
 - [[reference/FREF-0240-CMRC|Commemorative Ribbon Custody]], shared-certainty custody
 - [[aphorisms/APH-FREF-0946-SEAL|Aphorisms: Form 17-B]]
 - [[limericks/LIM-FREF-0946-SEAL|Field Eight Was Printed]] — a companion limerick
+
+## Related Limericks
+
+### Field Eight Was Printed
+
+We sent off the die to compare.  
+The one that came back was a spare.  
+The box bore a tick.  
+I signed for it quick.  
+The printer had taken due care.  
+
+The custodian polished the seal,  
+Till the clerk came to give it a feel.  
+With no sample in sight,  
+They initialled it right,  
+And declared the impression was real.  

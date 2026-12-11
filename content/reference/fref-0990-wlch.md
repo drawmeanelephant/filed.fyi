@@ -4,7 +4,7 @@ id: reference/FREF-0990-WLCH
 parent: reference
 status: published
 tags: ["reference", "restaurant", "profitability", "commercial-purpose", "support-eligibility", "network"]
-relations: [relates_to=reference/FREF-0980-FCOM, relates_to=lorelog/LLG-0970-PAYMENT, relates_to=lorelog/LLG-0980-LUNCH, relates_to=reference/FREF-0560-ADJC, relates_to=limericks/LIM-FREF-0990-WLCH]
+relations: [relates_to=reference/FREF-0980-FCOM, relates_to=lorelog/LLG-0970-PAYMENT, relates_to=lorelog/LLG-0980-LUNCH, relates_to=reference/FREF-0560-ADJC, relates_to=limericks/LIM-FREF-0990-WLCH, relates_to=aphorisms/APH-FREF-0990-WLCH]
 ---
 
 # The Working Lunch
@@ -90,3 +90,9 @@ Recover costs by charging the meal to the formation account supporting the next 
 - [[lorelog/LLG-0970-PAYMENT|Unprecedented Customer Payment]]
 - [[reference/FREF-0560-ADJC|Adjacent Correctness]]
 - [[limericks/LIM-FREF-0990-WLCH|Limerick: The Rent on the Pie]]
+
+## Related Aphorisms
+
+### Enterprise Necessity
+
+The restaurant must keep its reduced rent to make a profit. A profit may cost it the reduced rent.
