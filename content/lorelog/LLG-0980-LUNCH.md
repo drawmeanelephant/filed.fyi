@@ -112,3 +112,26 @@ The senior waiter continues to work the lunch service. He has never been given t
 ### The Waiter’s Training
 
 The waiter knew which guests to keep apart. The succession plan belonged to the sales office.
+
+## Related Virelais
+
+### The Unshared File {#virelai-llg-0980-lunch}
+
+The coffee came before the call;  
+The copies did not tell it all.
+
+The office copied what was there;  
+The waiter knew to split a pair;  
+The sales desk kept the protocol;  
+He had not seen the file at all.
+
+The coffee came before the call;  
+The copies did not tell it all.
+
+## Related Epitaphs
+
+### For a Proposed Year {#epitaph-llg-0980-lunch}
+
+For the proposed year of lunches.  
+Two hundred and forty covers were costed.  
+Six meetings were allotted.

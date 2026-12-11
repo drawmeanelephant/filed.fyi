@@ -108,3 +108,26 @@ Room status: unchanged.
 - [[reference/FREF-0945-44FEL|Form 44-FEL]], elapsed-time compliance instrument
 - [[aphorisms/APH-FREF-0947-KCL|Aphorisms: Form 7-K]]
 - [[limericks/LIM-FREF-0947-KCL|No Quorum Below]] — a companion limerick
+
+## Related Virelais
+
+### Four Keys {#virelai-fref-0947-kcl}
+
+Four keys are counted every year;  
+No lock remains to answer here.
+
+The third was absent from its place;  
+The winter coat supplied the trace;  
+The witness signs when keys appear;  
+The room is entered as last year.
+
+Four keys are counted every year;  
+No lock remains to answer here.
+
+## Related Epitaphs
+
+### For Room 312 {#epitaph-fref-0947-kcl}
+
+For Room 312.  
+Four keys remain in custody.  
+No lock remains to test them.

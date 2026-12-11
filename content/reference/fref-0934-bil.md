@@ -52,3 +52,26 @@ The ledger records the arrival of generosity, not its fulfillment. A row marked 
 - `reference/FREF-0942-FPS` — assessment schedule for contested intent
 - [[aphorisms/APH-FREF-0934-BIL|Aphorisms: Conditions on the Gift]]
 - [[limericks/LIM-FREF-0934-BIL|Keep Warm]] — a companion limerick
+
+## Related Virelais
+
+### Conditions on Arrival {#virelai-fref-0934-bil}
+
+The gift came in; its terms came too;  
+The row recorded what it knew.
+
+A former clerk had left a will;  
+The dust must reach the records still;  
+The clerk could read the terms all through;  
+That did not make the terms come true.
+
+The gift came in; its terms came too;  
+The row recorded what it knew.
+
+## Related Epitaphs
+
+### For a Returned Gift {#epitaph-fref-0934-bil}
+
+For a returned gift.  
+The return is recorded.  
+The entry remains in the ledger.
