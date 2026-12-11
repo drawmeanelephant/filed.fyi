@@ -240,3 +240,18 @@ A perfectly captured cold fact.
 The listener sighed,  
 But the pathway had died,  
 And the ledger requires no act.
+
+## Related Virelais
+
+### The Statement Filed Alone {#virelai-llg-0864-wrc}
+
+We have preserved what we have heard.  
+The file contains your every word.
+
+I brought the sheet in on its own.  
+The other form was never shown.  
+The summary says care occurred.  
+The witness has not been referred.
+
+We have preserved what we have heard.  
+The file contains your every word.

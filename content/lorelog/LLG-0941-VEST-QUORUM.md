@@ -63,3 +63,18 @@ The organisers reported the event as "sold out" and as "intimate." **Both descri
 ### The Navy Vest
 
 Four hundred claimants described the same vest correctly. There was one vest.
+
+## Related Virelais
+
+### One Coffee on the Sheet {#virelai-llg-0941-vest-quorum}
+
+One guest was counted at the meet.  
+One coffee makes the count complete.
+
+The turnstile counted every pass.  
+One fleece was claimed en masse.  
+Four hundred names, a single seat.  
+One coffee made the count complete.
+
+One guest was counted at the meet.  
+One coffee makes the count complete.

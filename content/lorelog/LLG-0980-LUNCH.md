@@ -135,3 +135,9 @@ The copies did not tell it all.
 For the proposed year of lunches.  
 Two hundred and forty covers were costed.  
 Six meetings were allotted.
+
+### For an Unserved Year {#epitaph-llg-0980-lunch-unserved-year}
+
+One year at the table, costed at 240 covers.  
+Six meetings were allowed instead.  
+The waiter was not on the list.

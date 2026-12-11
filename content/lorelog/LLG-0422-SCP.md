@@ -101,3 +101,11 @@ Of errors we failed to abate.
 The ritual sweep,  
 Allows us to sleep,  
 While logging the failures of state.
+
+## Related Epitaphs
+
+### For the Removal Date {#epitaph-llg-0422-scp}
+
+It was called temporary when the support went in.  
+No removal date appears in the record.  
+The support remains.

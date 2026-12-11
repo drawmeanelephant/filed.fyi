@@ -57,3 +57,13 @@ The class names the mark's condition at inspection, not the office that holds it
 ### Two Sound Columns
 
 Both columns verified. The seal did not need to tell them apart.
+
+## Related Limericks
+
+### Called as a Witness {#called-as-a-witness}
+
+The title desk gave me a pair.  
+Same plot. Both impressions were fair.  
+I tested the wax.  
+No bubbles, no cracks.  
+The land wasn’t asked to be there.  

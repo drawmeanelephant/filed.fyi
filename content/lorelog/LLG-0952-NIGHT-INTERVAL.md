@@ -96,3 +96,18 @@ Rota: unchanged.
 - [[limericks/LIM-LLG-0952-NIGHT-INTERVAL|Limerick: The Night Interval]]
 - [[haikus/HAI-LLG-0952-NIGHT-INTERVAL|Haiku: The Night Interval]]
 - [[aphorisms/APH-LLG-0952-NIGHT-INTERVAL|Aphorisms: The Night Interval]]
+
+## Related Virelais
+
+### The Morning Call {#virelai-llg-0952-night-interval}
+
+The morning call is marked complete.  
+The evening call is on the sheet.
+
+The last turn’s mine before the light.  
+The box for family says I might  
+Be called. By eight she’s clean and neat.  
+I’m working where the children eat.
+
+The morning call is marked complete.  
+The evening call is on the sheet.

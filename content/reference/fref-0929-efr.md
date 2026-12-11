@@ -70,3 +70,11 @@ is not the same service as retaining a record.
 - `reference/FREF-0921-BPL` — reanimation pool of record
 - [[haikus/HAI-FREF-0929-EFR|Seventy Will Do]] — a companion haiku
 - [[limericks/LIM-FREF-0929-EFR|Twenty-Nine]] — a companion limerick
+
+## Related Epitaphs
+
+### For the Consent Field {#epitaph-fref-0929-efr}
+
+Here lies the consent field.  
+It was trialled, then retired.  
+Every record answered in silence.

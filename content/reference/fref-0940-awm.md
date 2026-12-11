@@ -48,3 +48,11 @@ The table records what changed when consequence was briefly suspended. It does n
 - `lorelog/LLG-0451-JIGGLER-EMPATHEGY-BRIDGE` — doctrinal kin: adaptation to whatever is measured
 - [[aphorisms/APH-FREF-0940-AWM|Aphorisms: What Amnesty Counted]]
 - [[limericks/LIM-FREF-0940-AWM|An Encouraging Quantity]] — a companion limerick
+
+## Related Epitaphs
+
+### For the Filing Amnesty {#epitaph-fref-0940-awm}
+
+Five working days. The files observed the weekend.  
+Ordinary rules resumed.  
+There is no AFTER column.

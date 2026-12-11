@@ -130,4 +130,17 @@ Seal the cabinet
 
 ## Related Limericks
 
+## Related Virelais
 
+### The Old In-Tray {#virelai-llg-0447-sla}
+
+The launch is going well, they say.  
+The fallback stays another day.
+
+The new book came in cleaner blue.  
+The old slip gets the caller through.  
+I could send it the listed way.  
+My hand goes to the old in-tray.
+
+The launch is going well, they say.  
+The fallback stays another day.

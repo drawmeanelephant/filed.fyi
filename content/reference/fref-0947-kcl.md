@@ -131,3 +131,9 @@ No lock remains to answer here.
 For Room 312.  
 Four keys remain in custody.  
 No lock remains to test them.
+
+### Attestation for Room 312 {#epitaph-fref-0947-kcl-attestation}
+
+West Wing, demolished 1984.  
+The room is attested annually in the present tense.  
+Do not polish the numbers off.

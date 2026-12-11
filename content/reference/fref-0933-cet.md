@@ -42,3 +42,13 @@ The table does not claim the stamp is worthless. It records what the stamp weigh
 ### Cost of the Witness
 
 The countersignature costs one afternoon, on average. The table has no column for evenings.
+
+## Related Limericks
+
+### The Evening Column {#the-evening-column}
+
+The table can price what I sign.  
+It says ‘one afternoon’ on that line.  
+I let myself in.  
+The soup has a skin.  
+The hours it leaves out are mine.  

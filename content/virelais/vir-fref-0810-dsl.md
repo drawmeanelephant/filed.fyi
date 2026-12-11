@@ -1,21 +1,21 @@
 ---
-title: "Verse Held in Place"
+title: "Sign In as Before"
 id: virelais/VIR-FREF-0810-DSL
 parent: virelais
 status: published
-tags: ["virelais", "placeholder"]
+tags: ["virelais", "hand-written"]
 relations: [relates_to=reference/FREF-0810-DSL]
 ---
 
-# Verse Held in Place
+# Sign In as Before
 
-This verse is held in place for now;  
-A better one is owed somehow.
+Sign in the way you did before.  
+You need not come to our front door.
 
-The clerk has noted, with due care,  
-The proper lines are not yet there;  
-Another hand may yet allow  
-A fitter verse to take its bow.
+The lessons still direct someone  
+To use a host whose work is done.  
+The help sheets name it as before;  
+Its shell receives the work no more.
 
-This verse is held in place for now;  
-A better one is owed somehow.
+Sign in the way you did before.  
+You need not come to our front door.

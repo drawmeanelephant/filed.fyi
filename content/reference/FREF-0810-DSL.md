@@ -292,15 +292,15 @@ The work it once received did not.
 
 ## Related Virelais
 
-### Verse Held in Place {#virelai-fref-0810-dsl}
+### Sign In as Before {#virelai-fref-0810-dsl}
 
-This verse is held in place for now;  
-A better one is owed somehow.
+Sign in the way you did before.  
+You need not come to our front door.
 
-The clerk has noted, with due care,  
-The proper lines are not yet there;  
-Another hand may yet allow  
-A fitter verse to take its bow.
+The lessons still direct someone  
+To use a host whose work is done.  
+The help sheets name it as before;  
+Its shell receives the work no more.
 
-This verse is held in place for now;  
-A better one is owed somehow.
+Sign in the way you did before.  
+You need not come to our front door.
