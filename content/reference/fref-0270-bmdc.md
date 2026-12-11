@@ -4,6 +4,7 @@ id: reference/FREF-0270-BMDC
 parent: reference
 status: archived
 tags: ["reference", "luncheon-assent", "honorary-absence", "pancake-breakfast", "dashboard-bands", "benevolence-metrics"]
+relations: [relates_to=aphorisms/APH-FREF-0270-BMDC-BREAKFAST]
 ---
 
 # Room
@@ -209,6 +210,10 @@ Margin note, written later in another hand:
 >  They are only asked to be honest about where kindness started paying the bills.”
 
 ## Related Aphorisms
+
+### After the Announcement
+
+Four scholarships were announced; two had cleared. Additional muffins helped cover the difference.
 
 
 ### Benevolence Metrics Calibration

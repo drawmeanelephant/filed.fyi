@@ -4,6 +4,7 @@ id: reference/FREF-0195-FWRU
 parent: reference
 status: archived
 tags: ["reference", "CAB", "emergency-change", "freeze-window", "recognizable-urgency"]
+relations: [relates_to=aphorisms/APH-FREF-0195-FWRU-TWO-DECISIONS]
 ---
 
 # Freeze Windows and Recognizable Urgency
@@ -32,6 +33,10 @@ Review both entries after ~{1%change cycle}. Do not describe the delay as an imp
 ```
 
 ## Related Aphorisms
+
+### The Earlier Decision
+
+The minutes can keep the refusal beside the later approval. They cannot return the intervening hours.
 
 
 ### Freeze Windows and Recognizable Urgency {#freeze-windows-and-recognizable-urgency-2}

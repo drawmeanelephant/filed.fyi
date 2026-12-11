@@ -4,6 +4,7 @@ id: reference/FREF-0650-PBC
 parent: reference
 status: archived
 tags: ["reference", "assurance-lexicon"]
+relations: [relates_to=aphorisms/APH-FREF-0650-PBC-ASSURANCE-LEXICON]
 ---
 
 # Phrasebook Clarification (PBC)
@@ -74,6 +75,10 @@ The Committee's response note: *"Perception of burden increased. Continuity narr
 Cross-system audit note appended post-closure indicates that phrasebook compliance not only affects `COMA-19` eligibility but also correlates with downstream resource prioritization signals in unrelated allocation and empathy scoring systems. Requests encoded in continuity-compatible phrasing exhibit higher persistence across scheduling, allocation, and escalation systems regardless of underlying operational strain. This correlation is recorded as non-causal in COMA, and as structurally informative in SOMA. DXS commentary later identified this effect as a form of linguistic selection pressure operating across rest eligibility pathways.
 
 ## Related Aphorisms
+
+### A Request in Translation
+
+The request for rest survived translation. The exhaustion did not.
 
 
 ### Phrasebook Clarification (PBC) {#phrasebook-clarification-pbc-2}

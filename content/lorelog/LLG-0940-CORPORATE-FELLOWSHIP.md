@@ -4,7 +4,7 @@ id: lorelog/LLG-0940-CORPORATE-FELLOWSHIP
 parent: lorelog
 status: published
 tags: ["lorelog", "corporate-fellowship", "managed-absence", "social-club", "exhumation-protocol", "care-theatre", "membership-theatre", "directive-conflict"]
-relations: [relates_to=mascots/M-0092, relates_to=reference/FREF-0815-MAP, relates_to=reference/FREF-0923-MANENE-PROTOCOL, relates_to=reference/FREF-0370-DCST, relates_to=reference/FREF-0945-44FEL, relates_to=lorelog/LLG-0386-LODGE-MERGE, relates_to=lorelog/LLG-0939-CORPORATE-MANENE, relates_to=haikus/HAI-LLG-0940-CORPORATE-FELLOWSHIP]
+relations: [relates_to=mascots/M-0092, relates_to=reference/FREF-0815-MAP, relates_to=reference/FREF-0923-MANENE-PROTOCOL, relates_to=reference/FREF-0370-DCST, relates_to=reference/FREF-0945-44FEL, relates_to=lorelog/LLG-0386-LODGE-MERGE, relates_to=lorelog/LLG-0939-CORPORATE-MANENE, relates_to=haikus/HAI-LLG-0940-CORPORATE-FELLOWSHIP, relates_to=aphorisms/APH-LLG-0940-CORPORATE-FELLOWSHIP]
 ---
 
 # Corporate Fellowship Charter — Executive Social Club Under Managed Absence
@@ -131,3 +131,9 @@ Rows are retained after transfer or removal. The roll is a certificate index, no
 **Certified by:** Secretary of Continuous Attendance (Form 51-E-MN)  
 **Dashboard verified by:** Director of Metrics Theatre (C.U.N.T.I.E.R. instance 0x7F)  
 **Date:** 2026-11-25
+
+## Related Aphorisms
+
+### Recognition
+
+The Fellowship can recognize a member before telling them they belong.

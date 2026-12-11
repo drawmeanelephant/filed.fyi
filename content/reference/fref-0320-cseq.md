@@ -4,6 +4,7 @@ id: reference/FREF-0320-CSEQ
 parent: reference
 status: archived
 tags: ["reference"]
+relations: [relates_to=aphorisms/APH-FREF-0320-CSEQ-CERTIFICATE]
 ---
 
 # Cross-System Equivalency Card
@@ -79,6 +80,10 @@ A temperature pleads.
 The outcome is always the same.
 
 ## Related Aphorisms
+
+### The Older Agreement
+
+The certificate says someone once agreed. It does not say they would agree today.
 
 
 ### Cross-System Equivalency

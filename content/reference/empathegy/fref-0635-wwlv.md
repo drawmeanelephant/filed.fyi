@@ -4,6 +4,7 @@ id: reference/FREF-0635-WWLV
 parent: reference
 status: published
 tags: ["reference", "empathegy", "witness", "leverage-gap", "custody-routing", "testimony-handling"]
+relations: [relates_to=aphorisms/APH-FREF-0635-WWLV-TESTIMONY-HANDLING]
 ---
 
 # Witness Without Leverage — Handling Note
@@ -159,6 +160,10 @@ not completed care.
 - **Minutes Without Motion** (mascot 327) — behavioral expression of the same routing failure; mascot is the failure signature, this note is the routing doctrine
 
 ## Related Aphorisms
+
+### The Other Office
+
+The listening board kept every word. The authority to act was held in another office.
 
 
 ### Witness Without Leverage — Handling Note {#witness-without-leverage-handling-note-2}

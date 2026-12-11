@@ -4,6 +4,7 @@ id: reference/FREF-0330-TSAC
 parent: reference
 status: archived
 tags: ["reference"]
+relations: [relates_to=aphorisms/APH-FREF-0330-TSAC-MISSING-OBLIGATION]
 ---
 
 # Mandate
@@ -172,6 +173,10 @@ The danger equated,
 To falling into an abyss.
 
 ## Related Aphorisms
+
+### The Missing Obligation
+
+The exercise asks which obligation disappeared between drafts. No exam asks whether anyone found it.
 
 
 ### Training Specimen Curriculum

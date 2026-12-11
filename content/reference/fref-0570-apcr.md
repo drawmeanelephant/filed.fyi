@@ -4,6 +4,7 @@ id: reference/FREF-0570-APCR
 parent: reference
 status: published
 tags: ["reference", "artifact-provenance", "ceremonial-use", "repeated-handling", "seal-loops", "ritual-authority"]
+relations: [relates_to=aphorisms/APH-FREF-0570-APCR-CEREMONIAL-USE]
 ---
 
 # Artifact Provenance Under Repeated Ceremonial Use
@@ -212,6 +213,10 @@ Disallowed phrases:
 In this archive, some objects are not made once. They are made again each time they are carried forward under seal, under glass, under citation, or under the watch of someone who no longer remembers the first reason they mattered.
 
 ## Related Aphorisms
+
+### The Retired Ribbon
+
+The ribbon was retired from service. It still decides where everyone stands for the photograph.
 
 
 ### Artifact Provenance Under Repeated Ceremonial Use {#artifact-provenance-under-repeated-ceremonial-use-2}

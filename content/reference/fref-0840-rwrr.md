@@ -4,7 +4,7 @@ id: reference/FREF-0840-RWRR
 parent: reference
 status: published
 tags: ["reference", "replacement-without-release", "doctrine", "refuge-classification", "shadow-deprecation", "legacy-retention", "governance-loop", "continuity-theatre", "archival-residue", "decommission-plan", "versioning-drift", "core-doctrines"]
-relations: [relates_to=reference/FREF-0890-BVEC, relates_to=reference/FREF-0892-EFOS, relates_to=reference/FREF-0894-SPLT, relates_to=reference/FREF-0896-EMEM, relates_to=reference/FREF-0898-SKIP, relates_to=reference/FREF-0815-MAP, relates_to=reference/FREF-0920-RAB, relates_to=lorelog/LLG-0414-WAD, relates_to=mascots/M-0435]
+relations: [relates_to=reference/FREF-0890-BVEC, relates_to=reference/FREF-0892-EFOS, relates_to=reference/FREF-0894-SPLT, relates_to=reference/FREF-0896-EMEM, relates_to=reference/FREF-0898-SKIP, relates_to=reference/FREF-0815-MAP, relates_to=reference/FREF-0920-RAB, relates_to=lorelog/LLG-0414-WAD, relates_to=mascots/M-0435, relates_to=aphorisms/APH-FREF-0840-RWRR-REPLACEMENT-WITHOUT-RELEASE]
 ---
 
 # Replacement Without Release
@@ -270,6 +270,10 @@ What should have been retired survives as inherited basis.
 The archive records this condition as replacement without release.
 
 ## Related Aphorisms
+
+### The Successor Exception
+
+The replacement has a name for the exception. The exception still carries the work.
 
 
 ### Replacement Without Release Routing Note

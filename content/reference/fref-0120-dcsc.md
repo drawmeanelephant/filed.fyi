@@ -4,6 +4,7 @@ id: reference/FREF-0120-DCSC
 parent: reference
 status: archived
 tags: ["reference"]
+relations: [relates_to=aphorisms/APH-FREF-0120-DCSC-OWNERSHIP]
 ---
 
 # Success Class Consolidation Card
@@ -90,6 +91,10 @@ The backups forevered,
 While management fired the staff.
 
 ## Related Aphorisms
+
+### A Path Through Ownership
+
+Three roles can decline sole ownership and still make a path look covered.
 
 
 ### Success Class Consolidation Card {#success-class-consolidation-card-2}

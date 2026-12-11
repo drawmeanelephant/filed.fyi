@@ -4,7 +4,7 @@ id: reference/FREF-0941-UNL
 parent: reference
 status: published
 tags: ["reference", "undeliverable-notices", "courier-log", "returned-mail", "append-only"]
-relations: [relates_to=mascots/M-0060, relates_to=mascots/M-0020, relates_to=mascots/M-0432, relates_to=mascots/M-0305, relates_to=mascots/M-0202, relates_to=limericks/LIM-FREF-0941-UNL]
+relations: [relates_to=mascots/M-0060, relates_to=mascots/M-0020, relates_to=mascots/M-0432, relates_to=mascots/M-0305, relates_to=mascots/M-0202, relates_to=limericks/LIM-FREF-0941-UNL, relates_to=aphorisms/APH-FREF-0941-UNL]
 ---
 
 # Undeliverable Notice Log
@@ -64,3 +64,9 @@ Keep the notice available at #Window 4{} for its intended recipient. Collection 
 - `mascots/M-0305` — receives quorum mail for the procedurally departed
 - `mascots/M-0202` — addressee of record for the Vault of Unbalanced Books
 - [[limericks/LIM-FREF-0941-UNL|Limerick: Invitation to the Log’s Retirement]]
+
+## Related Aphorisms
+
+### The Return Journey
+
+The courier brought the notice back. The sending office had already completed delivery.

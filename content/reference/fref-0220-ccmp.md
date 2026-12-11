@@ -4,6 +4,7 @@ id: reference/FREF-0220-CCMP
 parent: reference
 status: archived
 tags: ["reference", "civic-benevolence", "memorial-presence", "quorum", "chapter-doctrine"]
+relations: [relates_to=aphorisms/APH-FREF-0220-CCMP-ROLL-AND-BALLOT]
 ---
 
 # Chapter Courtesy and Memorial Presence Guidance
@@ -17,6 +18,10 @@ Memorial standing may inform quorum descriptively but should not be used to pass
 Duplicate attendance created by merger, cross-dues history, or shared auxiliary work is to be logged as overlap rather than fraud unless accompanied by active grant extraction.
 
 ## Related Aphorisms
+
+### The Roll and the Ballot
+
+The roll can keep the names. The ballot needs to know who can raise a hand.
 
 
 ### Chapter Courtesy and Memorial Presence

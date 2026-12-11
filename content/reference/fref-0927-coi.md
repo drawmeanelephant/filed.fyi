@@ -4,7 +4,7 @@ id: reference/FREF-0927-COI
 parent: reference
 status: published
 tags: ["reference", "verification-office", "certification-registry", "religious-administration", "index-of-signatures"]
-relations: [relates_to=mascots/M-0019, relates_to=mascots/M-0092, relates_to=mascots/M-0409, relates_to=aphorisms/APH-FREF-0927-COI]
+relations: [relates_to=mascots/M-0019, relates_to=mascots/M-0092, relates_to=mascots/M-0409, relates_to=aphorisms/APH-FREF-0927-COI, relates_to=aphorisms/APH-FREF-0927-COI-MARK-ON-FILE]
 ---
 
 # Certifying Officers Index
@@ -51,3 +51,9 @@ Each row pairs one mark to one witness record. The index is additive: entries ma
 - [[mascots/M-0409|Ledger Snarl]] — presiding arbiter, Merge Tribunal
 - `reference/FREF-0926-TSI` — inspections of the marks listed here
 - [[aphorisms/APH-FREF-0927-COI|Aphorisms: Marks and Their Offices]]
+
+## Related Aphorisms
+
+### The Mark on File
+
+The index can find the mark. The officer who made it is a different inquiry.
