@@ -4,7 +4,7 @@ id: reference/FREF-0923-MANENE-PROTOCOL
 parent: reference
 status: published
 tags: ["reference", "religious-administration", "managed-absence", "corporate-manene", "exhumation-protocol"]
-relations: [relates_to=mascots/M-0092, relates_to=lorelog/LLG-0939-CORPORATE-MANENE, relates_to=reference/FREF-0815-MAP, relates_to=mascots/M-0019, relates_to=reference/FREF-0921-BPL, relates_to=reference/FREF-0922-CVS]
+relations: [relates_to=mascots/M-0092, relates_to=lorelog/LLG-0939-CORPORATE-MANENE, relates_to=reference/FREF-0815-MAP, relates_to=mascots/M-0019, relates_to=reference/FREF-0921-BPL, relates_to=reference/FREF-0922-CVS, relates_to=limericks/LIM-FREF-0923-MANENE-PROTOCOL]
 ---
 
 # Exhumation Protocol
@@ -67,3 +67,7 @@ The Exhumation Verification Form — a variant of Form 51-E for managed-absence 
 - Exhumed records often show vector migration; sightings are logged in [[reference/FREF-0922-CVS|Capture Vector Sightings]].
 - Reanimated records enter the breeding pool; crosses are logged in [[reference/FREF-0921-BPL|Breeding Program Log]].
 - The first executed cycle is documented in [[lorelog/LLG-0939-CORPORATE-MANENE|LLG-0939]].
+
+## Related
+
+- [[limericks/LIM-FREF-0923-MANENE-PROTOCOL|Not Lately]] — a companion limerick

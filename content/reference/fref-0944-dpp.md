@@ -4,7 +4,7 @@ id: reference/FREF-0944-DPP
 parent: reference
 status: published
 tags: ["reference", "trust-surface", "managed-absence", "archivally-asserted", "dry-powder", "allocation-failure", "value-creation-patch", "open-loop"]
-relations: [relates_to=reference/FREF-0815-MAP, relates_to=aphorisms/APH-FREF-0944-DPP]
+relations: [relates_to=reference/FREF-0815-MAP, relates_to=aphorisms/APH-FREF-0944-DPP, relates_to=haikus/HAI-FREF-0944-DPP, relates_to=limericks/LIM-FREF-0944-DPP]
 ---
 
 # Trust Record 808 — Dry Powder Partition
@@ -96,3 +96,5 @@ The record was misfiled under Fire Safety at intake, on the strength of its titl
 
 - [[reference/FREF-0815-MAP|Managed Absence Spine]], classification authority
 - [[aphorisms/APH-FREF-0944-DPP|Aphorisms: Trust Record 808]]
+- [[haikus/HAI-FREF-0944-DPP|Haiku: Two Rejection Letters]]
+- [[limericks/LIM-FREF-0944-DPP|Capacity Charge]] — a companion limerick

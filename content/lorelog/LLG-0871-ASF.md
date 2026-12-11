@@ -4,6 +4,7 @@ id: lorelog/LLG-0871-ASF
 parent: lorelog
 status: published
 tags: ["lorelog", "empathegy", "formatting", "annex", "aftercare", "appendix", "aesthetic-capture", "compliance-softening", "secondary-records"]
+relations: [relates_to=haikus/HAI-LLG-0871-ASF]
 ---
 
 # Appendix Smoothing Format
@@ -56,6 +57,10 @@ The Appendix Smoothing Format was ratified as the new standard for all future ha
 ## Archive Position
 
 LLG-0871-ASF is preserved as a testament to the weaponization of elegance. It proves that an institution's ultimate defense against its own failures is not secrecy, but good graphic design.
+
+## Related
+
+- [[haikus/HAI-LLG-0871-ASF|Lavender Stock]] — a companion haiku
 
 ## Related Aphorisms
 

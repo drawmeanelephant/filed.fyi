@@ -4,7 +4,7 @@ id: reference/FREF-0948-UFS
 parent: reference
 status: published
 tags: ["reference", "feast-observance", "foundation-gap", "parish-administration", "local-gratitude", "ceremonial-continuity", "provenance"]
-relations: [relates_to=reference/FREF-0190-SLHR, relates_to=reference/FREF-0210-CBHN, relates_to=aphorisms/APH-FREF-0948-UFS]
+relations: [relates_to=reference/FREF-0190-SLHR, relates_to=reference/FREF-0210-CBHN, relates_to=aphorisms/APH-FREF-0948-UFS, relates_to=limericks/LIM-FREF-0948-UFS]
 ---
 
 # Unattested Feast Observance Circular
@@ -93,3 +93,4 @@ Both arrive in October.
 - [[reference/FREF-0190-SLHR|Secondary Legitimacy and Refuge Handling Notes]], circulation without clean origin
 - [[reference/FREF-0210-CBHN|Civic Benevolence Handling Notes]], memorial presence and attribution
 - [[aphorisms/APH-FREF-0948-UFS|Aphorisms: Unattested Feast Observance]]
+- [[limericks/LIM-FREF-0948-UFS|The West Roof]] — a companion limerick

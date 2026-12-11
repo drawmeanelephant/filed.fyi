@@ -4,7 +4,7 @@ id: reference/FREF-0951-UCR
 parent: reference
 status: published
 tags: ["reference", "unsigned-custody", "lost-property", "memorial-object", "ownership", "receipt", "unattached-object"]
-relations: [relates_to=lorelog/LLG-0947-BELLWOOD-PLAQUE, relates_to=mascots/M-0944, relates_to=aphorisms/APH-FREF-0951-UCR]
+relations: [relates_to=lorelog/LLG-0947-BELLWOOD-PLAQUE, relates_to=mascots/M-0944, relates_to=aphorisms/APH-FREF-0951-UCR, relates_to=limericks/LIM-FREF-0951-UCR]
 ---
 
 # Form 5-UCR — Unsigned Custody Receipt
@@ -73,3 +73,4 @@ Copy the blank fields forward until custody is accepted.
 - [[lorelog/LLG-0947-BELLWOOD-PLAQUE|Receipt for the Bellwood Bench Plaque]]
 - [[mascots/M-0944|Visitor in Lost Property]]
 - [[aphorisms/APH-FREF-0951-UCR|Aphorisms: Unsigned Custody Receipt]]
+- [[limericks/LIM-FREF-0951-UCR|All Blanks Present]] — a companion limerick

@@ -4,7 +4,7 @@ id: reference/FREF-0938-HCR
 parent: reference
 status: published
 tags: ["reference", "housekeeping", "compliance-scoring", "rubric", "audit-procedure"]
-relations: [relates_to=mascots/M-0255, relates_to=mascots/M-0243, relates_to=mascots/M-0231, relates_to=lorelog/LLG-0387-SURV-NOP, relates_to=lorelog/LLG-0352-DOGE-RUBRIC]
+relations: [relates_to=mascots/M-0255, relates_to=mascots/M-0243, relates_to=mascots/M-0231, relates_to=lorelog/LLG-0387-SURV-NOP, relates_to=lorelog/LLG-0352-DOGE-RUBRIC, relates_to=limericks/LIM-FREF-0938-HCR]
 ---
 
 # Housekeeping Compliance Rubric
@@ -62,3 +62,4 @@ A score certifies the desk's condition at inspection. It does not certify that w
 - `mascots/M-0231` — certification at reporting altitude
 - `lorelog/LLG-0387-SURV-NOP` — governing precedent on observed versus documentable practice
 - `lorelog/LLG-0352-DOGE-RUBRIC` — sister instrument, emotional-evidence jurisdiction
+- [[limericks/LIM-FREF-0938-HCR|Limerick: The Desk at Twenty-Four]]

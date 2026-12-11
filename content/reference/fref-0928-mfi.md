@@ -4,7 +4,7 @@ id: reference/FREF-0928-MFI
 parent: reference
 status: published
 tags: ["reference", "forms-registry", "managed-absence", "index", "rot-protocol"]
-relations: [relates_to=reference/FREF-0020-MAPS, relates_to=reference/FREF-0815-MAP, relates_to=lorelog/LLG-0320-FRK]
+relations: [relates_to=reference/FREF-0020-MAPS, relates_to=reference/FREF-0815-MAP, relates_to=lorelog/LLG-0320-FRK, relates_to=limericks/LIM-FREF-0928-MFI]
 ---
 
 # Managed-Absence Forms Index
@@ -53,3 +53,4 @@ A form's row states where the form sleeps, not who is responsible for it. The in
 - `reference/FREF-0020-MAPS` — state taxonomy
 - `reference/FREF-0815-MAP` — governing spine
 - `lorelog/LLG-0320-FRK` — keyspace incident of record
+- [[limericks/LIM-FREF-0928-MFI|The Returned Pen]] — a companion limerick

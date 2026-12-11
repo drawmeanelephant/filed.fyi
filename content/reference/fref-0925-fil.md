@@ -4,7 +4,7 @@ id: reference/FREF-0925-FIL
 parent: reference
 status: published
 tags: ["reference", "forms-registry", "intake-log", "managed-absence", "rot-protocol"]
-relations: [relates_to=reference/FREF-0020-MAPS, relates_to=lorelog/LLG-0218-FSD, relates_to=mascots/M-0073]
+relations: [relates_to=reference/FREF-0020-MAPS, relates_to=lorelog/LLG-0218-FSD, relates_to=mascots/M-0073, relates_to=limericks/LIM-FREF-0925-FIL]
 ---
 
 # Forms Intake Log
@@ -69,3 +69,4 @@ Allow ~{1%intake cycle} for the stamp to dry. Leave the row in place if the obje
 - `reference/FREF-0020-MAPS` — managed-absence taxonomy governing post-intake states
 - `lorelog/LLG-0218-FSD` — amendment-echo incident of record
 - `mascots/M-0073` — purge authority of record
+- [[limericks/LIM-FREF-0925-FIL|Limerick: An Unsigned Purge]]

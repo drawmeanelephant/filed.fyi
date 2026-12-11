@@ -18,3 +18,7 @@ late sun on the lawn
 Brass cool through paper  
 the first envelope won’t close  
 yellow form unsigned  
+
+The sun finds the plinth  
+an envelope folds around  
+the brass and its name  

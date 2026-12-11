@@ -4,7 +4,7 @@ id: reference/FREF-0943-FRI
 parent: reference
 status: published
 tags: ["reference", "foundling-intake", "form-19-f", "orphan-records", "housekeeping"]
-relations: [relates_to=mascots/M-0257, relates_to=mascots/M-0237, relates_to=mascots/M-0223, relates_to=lorelog/LLG-0329-OIR, relates_to=lorelog/LLG-0325-ORT, relates_to=haikus/HAI-FREF-0943-FRI]
+relations: [relates_to=mascots/M-0257, relates_to=mascots/M-0237, relates_to=mascots/M-0223, relates_to=lorelog/LLG-0329-OIR, relates_to=lorelog/LLG-0325-ORT, relates_to=haikus/HAI-FREF-0943-FRI, relates_to=limericks/LIM-FREF-0943-FRI]
 ---
 
 # Foundling Record Intake
@@ -76,3 +76,4 @@ Choose a permitted disposition and place the record with a collection that can c
 - `lorelog/LLG-0329-OIR` — orphan reinterpretation doctrine
 - `lorelog/LLG-0325-ORT` — retention threshold governing unclaimed foundlings
 - [[haikus/HAI-FREF-0943-FRI|Haiku: Foundlings on a Clean Cloth]]
+- [[limericks/LIM-FREF-0943-FRI|Both Birthdays]] — a companion limerick

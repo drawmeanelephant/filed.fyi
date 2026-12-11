@@ -18,3 +18,7 @@ two names side by side
 His car at the kerb  
 the waiter lifts the coffee  
 the plates still half full  
+
+Coffee comes early  
+the driver waits by the kerb  
+cheese on the table  

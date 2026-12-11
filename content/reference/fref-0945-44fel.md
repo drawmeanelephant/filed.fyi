@@ -4,7 +4,7 @@ id: reference/FREF-0945-44FEL
 parent: reference
 status: published
 tags: ["reference", "corporate-fellowship", "forms", "managed-absence", "social-club", "recognition-instrument", "elapsed-time"]
-relations: [relates_to=reference/FREF-0815-MAP, relates_to=lorelog/LLG-0940-CORPORATE-FELLOWSHIP, relates_to=aphorisms/APH-FREF-0945-44FEL]
+relations: [relates_to=reference/FREF-0815-MAP, relates_to=lorelog/LLG-0940-CORPORATE-FELLOWSHIP, relates_to=aphorisms/APH-FREF-0945-44FEL, relates_to=limericks/LIM-FREF-0945-44FEL]
 ---
 
 # Form 44-FEL — Application for Recognition of Fellowship
@@ -100,3 +100,4 @@ The form was misfiled under Catering at intake, on the strength of the recurring
 - [[reference/FREF-0815-MAP|Managed Absence Spine]], classification authority
 - [[lorelog/LLG-0940-CORPORATE-FELLOWSHIP|Corporate Fellowship Charter]], model output
 - [[aphorisms/APH-FREF-0945-44FEL|Aphorisms: Form 44-FEL]]
+- [[limericks/LIM-FREF-0945-44FEL|The Only Room Available]] — a companion limerick

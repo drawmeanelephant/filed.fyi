@@ -4,7 +4,7 @@ id: reference/FREF-0950-SCD
 parent: reference
 status: published
 tags: ["reference", "conservation", "controlled-display", "loan-readiness", "condition-report", "textile-custody", "access"]
-relations: [relates_to=lorelog/LLG-0946-SANATORIUM-QUILT, relates_to=aphorisms/APH-FREF-0950-SCD]
+relations: [relates_to=lorelog/LLG-0946-SANATORIUM-QUILT, relates_to=aphorisms/APH-FREF-0950-SCD, relates_to=limericks/LIM-FREF-0950-SCD]
 ---
 
 # Stable-for-Controlled-Display Loan Circular
@@ -72,3 +72,4 @@ Do not let the success of the middle sentence erase the first or excuse the thir
 
 - [[lorelog/LLG-0946-SANATORIUM-QUILT|Conservation Success and the Loan of Object 71-Q]]
 - [[aphorisms/APH-FREF-0950-SCD|Aphorisms: Stable-for-Controlled-Display]]
+- [[limericks/LIM-FREF-0950-SCD|At Rest on This Table]] — a companion limerick

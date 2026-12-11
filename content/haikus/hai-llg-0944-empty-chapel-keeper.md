@@ -26,3 +26,7 @@ rain at the threshold
 The urn cools at noon  
 one cup dries beside the sink  
 the rain has moved on  
+
+A line left empty  
+the tea urn empties at noon  
+rain dries on the step  

@@ -4,7 +4,7 @@ id: reference/FREF-0949-CDR
 parent: reference
 status: published
 tags: ["reference", "controlled-deficiency", "maintenance-assurance", "corrective-action", "waterworks", "insurance-survey", "preventive-maintenance"]
-relations: [relates_to=lorelog/LLG-0945-GANTRY-DEFICIENCY, relates_to=aphorisms/APH-FREF-0949-CDR]
+relations: [relates_to=lorelog/LLG-0945-GANTRY-DEFICIENCY, relates_to=aphorisms/APH-FREF-0949-CDR, relates_to=limericks/LIM-FREF-0949-CDR]
 ---
 
 # Form CD-4 — Controlled Deficiency Return
@@ -80,3 +80,4 @@ File the operating history beside the corrective-action history. Do not merge th
 
 - [[lorelog/LLG-0945-GANTRY-DEFICIENCY|Controlled Deficiency at Gantry Lane Pumping Station]]
 - [[aphorisms/APH-FREF-0949-CDR|Aphorisms: Controlled Deficiency Return]]
+- [[limericks/LIM-FREF-0949-CDR|Next Year’s Wear and Tear]] — a companion limerick

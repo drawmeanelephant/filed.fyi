@@ -4,7 +4,7 @@ id: reference/FREF-0980-FCOM
 parent: reference
 status: published
 tags: ["reference", "financing", "committee", "authority", "governance", "operating-income"]
-relations: [relates_to=reference/FREF-0960-XFE, relates_to=reference/FREF-0560-ADJC, relates_to=lorelog/LLG-0980-LUNCH]
+relations: [relates_to=reference/FREF-0960-XFE, relates_to=reference/FREF-0560-ADJC, relates_to=lorelog/LLG-0980-LUNCH, relates_to=aphorisms/APH-FREF-0980-FCOM]
 ---
 
 # Financing Committee Delegated Authority
@@ -67,3 +67,4 @@ The vote in favor of proceeding was unanimous.
 - [[reference/FREF-0960-XFE|Series XFE Financing]]
 - [[lorelog/LLG-0980-LUNCH|Good at Lunch]]
 - [[reference/FREF-0560-ADJC|Adjacent Correctness]]
+- [[aphorisms/APH-FREF-0980-FCOM|On the Landing]] — a companion aphorism

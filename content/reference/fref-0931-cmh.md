@@ -4,7 +4,7 @@ id: reference/FREF-0931-CMH
 parent: reference
 status: published
 tags: ["reference", "capture-vector", "comparative-matrix", "religious-administration", "rot-protocol"]
-relations: [relates_to=reference/FREF-0920-RAB, relates_to=mascots/M-0091, relates_to=lorelog/LLG-0938-CAPTURE-VECTOR]
+relations: [relates_to=reference/FREF-0920-RAB, relates_to=mascots/M-0091, relates_to=lorelog/LLG-0938-CAPTURE-VECTOR, relates_to=limericks/LIM-FREF-0931-CMH]
 ---
 
 # Capture-Mode Handling Matrix
@@ -45,3 +45,4 @@ The matrix is condensed by design. A cell records the routing posture observed a
 - [[mascots/M-0091|Bureaucratic Capture Vector]] — the signature that migrates
 - `lorelog/LLG-0938-CAPTURE-VECTOR` — migration incident of record
 - `reference/FREF-0927-COI` — officer-level index
+- [[limericks/LIM-FREF-0931-CMH|No Handling on File]] — a companion limerick
