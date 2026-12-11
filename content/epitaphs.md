@@ -9,4 +9,4 @@ tags: ["epitaphs"]
 
 Collected verse from the Filed world: epitaphs.
 
-Count: 2 records.
+Count: 8 records.

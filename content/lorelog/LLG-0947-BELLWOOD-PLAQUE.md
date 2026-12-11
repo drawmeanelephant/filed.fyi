@@ -108,3 +108,26 @@ The sun continues to fall.
 ### The Larger Envelope
 
 The larger envelope could hold the plaque and all the notes. It could not acquire an office of record.
+
+## Related Virelais
+
+### The Western Plinth {#virelai-llg-0947-bellwood-plaque}
+
+The plinth receives the afternoon light;  
+The plaque is wrapped and out of sight.
+
+The yellow slip comes back unsigned;  
+No office takes what it can find;  
+The shelf can keep the brass all night;  
+No office has a name to write.
+
+The plinth receives the afternoon light;  
+The plaque is wrapped and out of sight.
+
+## Related Epitaphs
+
+### For the Bellwood Bench {#epitaph-llg-0947-bellwood-plaque}
+
+For the Bellwood bench.  
+The plinth stays on the western lawn.  
+Its plaque rests on a shelf, without a signature.
