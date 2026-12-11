@@ -4,7 +4,7 @@ id: reference/FREF-0952-CAC
 parent: reference
 status: published
 tags: ["reference", "forms", "rate-relief", "acknowledgment", "leisure-access", "gratitude", "leverage"]
-relations: [relates_to=lorelog/LLG-0948-ACKNOWLEDGMENT-CARD, relates_to=reference/FREF-0630-CWLV, relates_to=reference/FREF-0670-GTCAP, relates_to=reference/FREF-0510-AKDB, relates_to=aphorisms/APH-FREF-0952-CAC]
+relations: [relates_to=lorelog/LLG-0948-ACKNOWLEDGMENT-CARD, relates_to=reference/FREF-0630-CWLV, relates_to=reference/FREF-0670-GTCAP, relates_to=reference/FREF-0510-AKDB, relates_to=aphorisms/APH-FREF-0952-CAC, relates_to=limericks/LIM-FREF-0952-CAC]
 ---
 
 # Form 22-C — Civic Acknowledgment Card
@@ -74,3 +74,4 @@ A proposal to survey redeemers was not approved in 2024. Redemption had already 
 - [[reference/FREF-0670-GTCAP|Gratitude Capture]], appreciation and unresolved burden
 - [[reference/FREF-0510-AKDB|Acknowledgment Deletion Bias]], summary retention
 - [[aphorisms/APH-FREF-0952-CAC|Aphorisms: Form 22-C]]
+- [[limericks/LIM-FREF-0952-CAC|Off-Peak Relief]] — a companion limerick

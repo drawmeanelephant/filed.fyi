@@ -4,6 +4,7 @@ id: lorelog/LLG-0890-EPS
 parent: lorelog
 status: published
 tags: ["lorelog", "minutes", "absolution", "minute-compression", "exoneration"]
+relations: [relates_to=haikus/HAI-LLG-0890-EPS]
 ---
 
 # Exoneration by Procedural Summary
@@ -34,6 +35,10 @@ However, because the summary had already been voted on and "approved as read" by
 ## Archive Position
 
 LLG-0890-EPS marks the formal recognition of [[limericks/LIM-0139|Minute Absolution]] within the archive. The system is reminded that **the person who holds the pencil holds the truth**, and brevity is the most effective form of pardon.
+
+## Related
+
+- [[haikus/HAI-LLG-0890-EPS|Haiku: Approved as Read]]
 
 ## Related Aphorisms
 

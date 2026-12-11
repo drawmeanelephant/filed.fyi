@@ -4,6 +4,7 @@ id: lorelog/LLG-0430-HBR
 parent: lorelog
 status: published
 tags: ["lorelog", "historical-burden", "continuity-language", "renamed-persistence", "realism", "distributed-nonresolution", "mascot", "sidecar", "contradiction", "assurance-language", "exception-load-bearing", "compliance-skin", "inherited-basis"]
+relations: [relates_to=haikus/HAI-LLG-0430-HBR]
 ---
 
 # Historical Burden Refiled as Realism
@@ -25,6 +26,10 @@ This file remains active because the reclassification improved social calm while
 - Summary: We called the old damage realism and everyone stood straighter.
 - Trauma: Endurance gained prestige before release gained evidence.
 - Quirks: Burden became most permanent when it learned to sound wise.
+
+## Related
+
+- [[haikus/HAI-LLG-0430-HBR|The Last Hole]] — a companion haiku
 
 ## Related Aphorisms
 

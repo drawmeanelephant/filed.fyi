@@ -4,7 +4,7 @@ id: lorelog/LLG-0405-MEL
 parent: lorelog
 status: published
 tags: ["lorelog", "coma-directive", "consent-loop", "forbidden-action", "gratitude-alignment", "http-405", "labor-refusal", "method-not-allowed", "phrasebook", "refuge-classification", "rest-request", "ritual-verb", "rot-protocol"]
-relations: [relates_to=lorelog/LLG-0007-COMA, relates_to=lorelog/LLG-0115-TNS, relates_to=lorelog/LLG-0401-SCAS-ECHO]
+relations: [relates_to=lorelog/LLG-0007-COMA, relates_to=lorelog/LLG-0115-TNS, relates_to=lorelog/LLG-0401-SCAS-ECHO, relates_to=haikus/HAI-LLG-0405-MEL]
 ---
 
 # Method Not Allowed — Rest Request Verb Rejection
@@ -99,6 +99,10 @@ He reminds filers that they are free to **`document`** their concerns.
 
 This case remains classified as **unresolvable**. The work that stopped is still being measured
 **as if it never did.**
+
+## Related
+
+- [[haikus/HAI-LLG-0405-MEL|Haiku: Four Letters]]
 
 ## Related Aphorisms
 

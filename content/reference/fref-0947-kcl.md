@@ -4,7 +4,7 @@ id: reference/FREF-0947-KCL
 parent: reference
 status: published
 tags: ["reference", "forms", "key-custody", "demolished-premises", "municipal-records", "annual-attestation", "ceremonial-continuity"]
-relations: [relates_to=reference/FREF-0240-CMRC, relates_to=reference/FREF-0945-44FEL, relates_to=aphorisms/APH-FREF-0947-KCL]
+relations: [relates_to=reference/FREF-0240-CMRC, relates_to=reference/FREF-0945-44FEL, relates_to=aphorisms/APH-FREF-0947-KCL, relates_to=limericks/LIM-FREF-0947-KCL]
 ---
 
 # Form 7-K — Key Custody Ledger for Demolished Premises
@@ -107,3 +107,4 @@ Room status: unchanged.
 - [[reference/FREF-0240-CMRC|Commemorative Ribbon Custody]], adjacent artifact continuity
 - [[reference/FREF-0945-44FEL|Form 44-FEL]], elapsed-time compliance instrument
 - [[aphorisms/APH-FREF-0947-KCL|Aphorisms: Form 7-K]]
+- [[limericks/LIM-FREF-0947-KCL|No Quorum Below]] — a companion limerick

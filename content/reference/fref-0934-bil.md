@@ -4,7 +4,7 @@ id: reference/FREF-0934-BIL
 parent: reference
 status: published
 tags: ["reference", "bequest-intake", "development-office", "conditional-gifts", "append-only"]
-relations: [relates_to=mascots/M-0310, relates_to=mascots/M-0298, relates_to=mascots/M-0202, relates_to=mascots/M-0236, relates_to=mascots/M-0019, relates_to=reference/FREF-0942-FPS, relates_to=aphorisms/APH-FREF-0934-BIL]
+relations: [relates_to=mascots/M-0310, relates_to=mascots/M-0298, relates_to=mascots/M-0202, relates_to=mascots/M-0236, relates_to=mascots/M-0019, relates_to=reference/FREF-0942-FPS, relates_to=aphorisms/APH-FREF-0934-BIL, relates_to=limericks/LIM-FREF-0934-BIL]
 ---
 
 # Bequest Intake Ledger
@@ -51,3 +51,4 @@ The ledger records the arrival of generosity, not its fulfillment. A row marked 
 - `mascots/M-0019` — certifying officer
 - `reference/FREF-0942-FPS` — assessment schedule for contested intent
 - [[aphorisms/APH-FREF-0934-BIL|Aphorisms: Conditions on the Gift]]
+- [[limericks/LIM-FREF-0934-BIL|Keep Warm]] — a companion limerick

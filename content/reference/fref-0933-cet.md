@@ -4,7 +4,7 @@ id: reference/FREF-0933-CET
 parent: reference
 status: published
 tags: ["reference", "verification-office", "countersignature", "metric-effect", "religious-administration"]
-relations: [relates_to=mascots/M-0019, relates_to=mascots/M-0077, relates_to=reference/FREF-0823-TSRT]
+relations: [relates_to=mascots/M-0019, relates_to=mascots/M-0077, relates_to=reference/FREF-0823-TSRT, relates_to=aphorisms/APH-FREF-0933-CET]
 ---
 
 # Countersignature Effect Table
@@ -35,3 +35,4 @@ The table does not claim the stamp is worthless. It records what the stamp weigh
 - [[mascots/M-0019|Kindy McExistentialcrisis]] — measuring officer
 - [[mascots/M-0077|CE-5 Countersign Aggregate]] — grid-level countersignature mass
 - `reference/FREF-0823-TSRT` — why the surface keeps working
+- [[aphorisms/APH-FREF-0933-CET|The Other Side of the Blotter]] — companion aphorisms

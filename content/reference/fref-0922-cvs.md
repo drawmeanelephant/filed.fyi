@@ -4,7 +4,7 @@ id: reference/FREF-0922-CVS
 parent: reference
 status: published
 tags: ["reference", "capture-vector", "migration-log", "rot-protocol"]
-relations: [relates_to=mascots/M-0091, relates_to=lorelog/LLG-0938-CAPTURE-VECTOR, relates_to=reference/FREF-0920-RAB]
+relations: [relates_to=mascots/M-0091, relates_to=lorelog/LLG-0938-CAPTURE-VECTOR, relates_to=reference/FREF-0920-RAB, relates_to=aphorisms/APH-FREF-0922-CVS]
 ---
 
 # Capture Vector Sightings
@@ -53,3 +53,4 @@ relations: [relates_to=mascots/M-0091, relates_to=lorelog/LLG-0938-CAPTURE-VECTO
 - `mascots/M-0091` — the vector of record
 - `lorelog/LLG-0938-CAPTURE-VECTOR` — migration summary of record
 - `reference/FREF-0920-RAB` — capture taxonomy consulted
+- [[aphorisms/APH-FREF-0922-CVS|Seal Status: Missing]] — a companion aphorism

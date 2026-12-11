@@ -4,7 +4,7 @@ id: reference/FREF-0940-AWM
 parent: reference
 status: published
 tags: ["reference", "filing-amnesty", "metric-effect", "housekeeping", "compliance-scoring"]
-relations: [relates_to=mascots/M-0255, relates_to=mascots/M-0263, relates_to=mascots/M-0412, relates_to=lorelog/LLG-0451-JIGGLER-EMPATHEGY-BRIDGE, relates_to=aphorisms/APH-FREF-0940-AWM]
+relations: [relates_to=mascots/M-0255, relates_to=mascots/M-0263, relates_to=mascots/M-0412, relates_to=lorelog/LLG-0451-JIGGLER-EMPATHEGY-BRIDGE, relates_to=aphorisms/APH-FREF-0940-AWM, relates_to=limericks/LIM-FREF-0940-AWM]
 ---
 
 # Filing Amnesty Metrics
@@ -47,3 +47,4 @@ The table records what changed when consequence was briefly suspended. It does n
 - `mascots/M-0412` — post-meaning corrections
 - `lorelog/LLG-0451-JIGGLER-EMPATHEGY-BRIDGE` — doctrinal kin: adaptation to whatever is measured
 - [[aphorisms/APH-FREF-0940-AWM|Aphorisms: What Amnesty Counted]]
+- [[limericks/LIM-FREF-0940-AWM|An Encouraging Quantity]] — a companion limerick

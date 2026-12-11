@@ -4,7 +4,7 @@ id: reference/FREF-0953-GEX2R
 parent: reference
 status: published
 tags: ["reference", "forms", "doge", "gex-2r-m", "provenance", "residue", "resubmission", "local-evidence"]
-relations: [relates_to=lorelog/LLG-0355-GEX-2R, relates_to=lorelog/LLG-0949-RESIDUE-CERTIFIED, relates_to=lorelog/LLG-0350-DOGE-CHARTER, relates_to=lorelog/LLG-0352-DOGE-RUBRIC, relates_to=lorelog/LLG-0360-RAGE-CHARTER, relates_to=aphorisms/APH-FREF-0953-GEX2R]
+relations: [relates_to=lorelog/LLG-0355-GEX-2R, relates_to=lorelog/LLG-0949-RESIDUE-CERTIFIED, relates_to=lorelog/LLG-0350-DOGE-CHARTER, relates_to=lorelog/LLG-0352-DOGE-RUBRIC, relates_to=lorelog/LLG-0360-RAGE-CHARTER, relates_to=aphorisms/APH-FREF-0953-GEX2R, relates_to=limericks/LIM-FREF-0953-GEX2R]
 ---
 
 # Addendum GEX-2R-M — Local Residue Schedule
@@ -73,3 +73,4 @@ The full addendum and annotation remain at Window 3. Cross-directive citations o
 - [[lorelog/LLG-0352-DOGE-RUBRIC|DOGE Scoring Rubric]], score bands
 - [[lorelog/LLG-0360-RAGE-CHARTER|RAGE Charter]], platform-routed anger
 - [[aphorisms/APH-FREF-0953-GEX2R|Aphorisms: Addendum GEX-2R-M]]
+- [[limericks/LIM-FREF-0953-GEX2R|Evidence of the Rent]] — a companion limerick

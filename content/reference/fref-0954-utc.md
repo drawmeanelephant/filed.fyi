@@ -4,7 +4,7 @@ id: reference/FREF-0954-UTC
 parent: reference
 status: published
 tags: ["reference", "forms", "village-fete", "continuous-tea", "appliance-verification", "service-continuity", "kettle-backup"]
-relations: [relates_to=lorelog/LLG-0950-URN, relates_to=lorelog/LLG-0007-COMA, relates_to=lorelog/LLG-0819-K, relates_to=reference/FREF-0230-CMAL, relates_to=aphorisms/APH-FREF-0954-UTC]
+relations: [relates_to=lorelog/LLG-0950-URN, relates_to=lorelog/LLG-0007-COMA, relates_to=lorelog/LLG-0819-K, relates_to=reference/FREF-0230-CMAL, relates_to=aphorisms/APH-FREF-0954-UTC, relates_to=limericks/LIM-FREF-0954-UTC]
 ---
 
 # Form UTC-1 — Continuous Tea Appliance and Service Return
@@ -73,3 +73,4 @@ The return does not ask whether the appliance and the service are the same event
 - [[lorelog/LLG-0819-K|Null-State Resonance]], positive feedback from broken verification
 - [[reference/FREF-0230-CMAL|Chamber Meal Assent]], reception and disposition
 - [[aphorisms/APH-FREF-0954-UTC|Aphorisms: Form UTC-1]]
+- [[limericks/LIM-FREF-0954-UTC|Panel A Is Green]] — a companion limerick

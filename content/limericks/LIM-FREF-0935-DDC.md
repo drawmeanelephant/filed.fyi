@@ -14,3 +14,9 @@ Of the exit, its wick clean and white.
 The wax was intact.  
 We noted that fact.  
 We’ve never been asked for a light.  
+
+The clerk keeps a candle in view  
+For departures approved to pass through.  
+When asked for a flame,  
+She entered her name,  
+And filed the request with the queue.  

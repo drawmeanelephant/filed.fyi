@@ -4,7 +4,7 @@ id: reference/FREF-0946-SEAL
 parent: reference
 status: published
 tags: ["reference", "forms", "seal-custody", "verification", "certification", "custodial-register", "professional-association"]
-relations: [relates_to=mascots/M-0271, relates_to=reference/FREF-0240-CMRC, relates_to=aphorisms/APH-FREF-0946-SEAL]
+relations: [relates_to=mascots/M-0271, relates_to=reference/FREF-0240-CMRC, relates_to=aphorisms/APH-FREF-0946-SEAL, relates_to=limericks/LIM-FREF-0946-SEAL]
 ---
 
 # Form 17-B — Custodial Seal Verification Register
@@ -106,3 +106,4 @@ No document has been compared with the matrix of record.
 - [[mascots/M-0271|Alibi Seal]], adjacent seal function
 - [[reference/FREF-0240-CMRC|Commemorative Ribbon Custody]], shared-certainty custody
 - [[aphorisms/APH-FREF-0946-SEAL|Aphorisms: Form 17-B]]
+- [[limericks/LIM-FREF-0946-SEAL|Field Eight Was Printed]] — a companion limerick

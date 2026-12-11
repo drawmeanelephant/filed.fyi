@@ -4,6 +4,7 @@ id: lorelog/LLG-0864-WRC
 parent: lorelog
 status: published
 tags: ["lorelog", "witness-custody", "custody-gap", "routing-gap", "non-action-layer", "testimony-handling", "leverage-gap", "listening-board"]
+relations: [relates_to=haikus/HAI-LLG-0864-WRC]
 ---
 
 # Witness Routing Ceiling Event
@@ -165,6 +166,10 @@ than an open routing question.
 
 The record is excellent. The ceiling is structural.
 The archive keeps both facts.
+
+## Related
+
+- [[haikus/HAI-LLG-0864-WRC|Haiku: The Third Copy]]
 
 ## Related Aphorisms
 

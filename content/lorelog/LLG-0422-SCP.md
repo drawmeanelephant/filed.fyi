@@ -4,6 +4,7 @@ id: lorelog/LLG-0422-SCP
 parent: lorelog
 status: published
 tags: ["lorelog", "support-structure", "exception-load-bearing", "inherited-basis", "obsolete-dependency", "continuity", "mascot", "nonresolution", "governance", "workaround", "compatibility", "doctrine", "successor-drift"]
+relations: [relates_to=haikus/HAI-LLG-0422-SCP]
 ---
 
 # Support Structure for Prior Failure Established
@@ -25,6 +26,10 @@ Reviewers declined closure on the grounds that too many ordinary operations now 
 - Summary: We built a helpdesk around something we said was leaving.
 - Trauma: Temporary burden learned where the filing cabinets were.
 - Quirks: Every attempt to retire the exception now begins by protecting its support staff.
+
+## Related
+
+- [[haikus/HAI-LLG-0422-SCP|At the Bolt]] — a companion haiku
 
 ## Related Aphorisms
 

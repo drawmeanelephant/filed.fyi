@@ -4,7 +4,7 @@ id: reference/FREF-0929-EFR
 parent: reference
 status: published
 tags: ["reference", "religious-administration", "exhumation-protocol", "scoring-rubric", "managed-absence"]
-relations: [relates_to=reference/FREF-0923-MANENE-PROTOCOL, relates_to=mascots/M-0092, relates_to=lorelog/LLG-0939-CORPORATE-MANENE]
+relations: [relates_to=reference/FREF-0923-MANENE-PROTOCOL, relates_to=mascots/M-0092, relates_to=lorelog/LLG-0939-CORPORATE-MANENE, relates_to=haikus/HAI-FREF-0929-EFR, relates_to=limericks/LIM-FREF-0929-EFR]
 ---
 
 # Exhumation Fitness Rubric — Re-Dressing Assessment v1.1
@@ -68,3 +68,5 @@ is not the same service as retaining a record.
 - [[mascots/M-0092|Corporate Ma'nene']] — scoring officer
 - [[lorelog/LLG-0939-CORPORATE-MANENE|LLG-0939]] — first scored cycle
 - `reference/FREF-0921-BPL` — reanimation pool of record
+- [[haikus/HAI-FREF-0929-EFR|Seventy Will Do]] — a companion haiku
+- [[limericks/LIM-FREF-0929-EFR|Twenty-Nine]] — a companion limerick

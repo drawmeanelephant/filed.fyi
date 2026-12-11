@@ -4,7 +4,7 @@ id: reference/FREF-0942-FPS
 parent: reference
 status: published
 tags: ["reference", "fee-schedule", "penalty-schedule", "bursars-window", "housekeeping"]
-relations: [relates_to=mascots/M-0298, relates_to=mascots/M-0292, relates_to=mascots/M-0224, relates_to=lorelog/LLG-0381-OPTOUT, relates_to=reference/FREF-0934-BIL]
+relations: [relates_to=mascots/M-0298, relates_to=mascots/M-0292, relates_to=mascots/M-0224, relates_to=lorelog/LLG-0381-OPTOUT, relates_to=reference/FREF-0934-BIL, relates_to=limericks/LIM-FREF-0942-FPS]
 ---
 
 # Fee and Penalty Schedule
@@ -66,3 +66,4 @@ Record the decision when available. Retain the waiver fee even if the waiver is 
 - `mascots/M-0224` — tender of record; not a currency, a presence
 - `lorelog/LLG-0381-OPTOUT` — governing incident for NON-CANCELLATION
 - `reference/FREF-0934-BIL` — offsetting revenue instrument
+- [[limericks/LIM-FREF-0942-FPS|Limerick: The Waiver in Blue]]
