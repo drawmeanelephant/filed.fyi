@@ -72,3 +72,28 @@ The registry records which marks are recognized, not which were earned. A status
 ### The Second Mark
 
 A mark struck in error remains certified. The error receives a mark of its own.
+
+## Related Virelais
+
+### A Later Slip {#virelai-fref-0939-csr}
+
+Leave the pending mark in place.  
+Let nothing rest against its face.
+
+I lifted out the later slip.  
+The earlier one came in its grip.  
+The top sheet tore to paper lace.  
+I filed both dates in the same case.
+
+Leave the pending mark in place.  
+Let nothing rest against its face.
+
+## Related Limericks
+
+### Impression of a Thumb {#impression-of-a-thumb}
+
+The wax took my thumb for a seal.  
+I wrote that the seal was not real.  
+The slip and the strike  
+Were both filed alike.  
+My thumb has survived the appeal.  

@@ -102,3 +102,18 @@ At noon empty what remains. Enter offered, received or spilled in the #hospitali
 ### The Hospitality Column
 
 A cup of tea can be received without making a congregation.
+
+## Related Virelais
+
+### No Service Announced {#virelai-llg-0944-empty-chapel-keeper}
+
+No service was announced today.  
+No one was asked to go away.
+
+The card was signed; the tea was shared.  
+No service had to be declared.  
+The service count stood still that day.  
+The tea was filed another way.
+
+No service was announced today.  
+No one was asked to go away.

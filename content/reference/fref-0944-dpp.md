@@ -98,3 +98,11 @@ The record was misfiled under Fire Safety at intake, on the strength of its titl
 - [[aphorisms/APH-FREF-0944-DPP|Aphorisms: Trust Record 808]]
 - [[haikus/HAI-FREF-0944-DPP|Haiku: Two Rejection Letters]]
 - [[limericks/LIM-FREF-0944-DPP|Capacity Charge]] — a companion limerick
+
+## Related Epitaphs
+
+### For the Public Manual {#epitaph-fref-0944-dpp}
+
+The manual was public here.  
+The user count remained at 61,000.  
+For the manual, please leave a number.

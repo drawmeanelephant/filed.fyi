@@ -98,3 +98,26 @@ The annotation remains at Window 3. The short title is cited.
 - [[limericks/LIM-LLG-0949-RESIDUE-CERTIFIED|Limerick: The Bellwether Lido Filing]]
 - [[haikus/HAI-LLG-0949-RESIDUE-CERTIFIED|Haiku: The Bellwether Lido Filing]]
 - [[aphorisms/APH-FREF-0953-GEX2R|Aphorisms: Addendum GEX-2R-M]]
+
+## Related Virelais
+
+### The Certificate’s Face {#virelai-llg-0949-residue-certified}
+
+The certificate displayed its name;  
+The note stayed separate from the claim.
+
+Seventy-one had signed the sheet;  
+The hut was hired to let them meet;  
+The note was sent; the title came  
+To stand for more than it could claim.
+
+The certificate displayed its name;  
+The note stayed separate from the claim.
+
+## Related Epitaphs
+
+### For the Merrow Lido {#epitaph-llg-0949-residue-certified}
+
+For the Merrow lido.  
+It closed in 1988.  
+The committee opposed a proposal that did not exist.

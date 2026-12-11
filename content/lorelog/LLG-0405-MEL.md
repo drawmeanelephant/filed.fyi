@@ -181,3 +181,11 @@ With signatures ordered and short.
 The server was bare,  
 No data was there,  
 A standard procedural resort.
+
+## Related Epitaphs
+
+### For the Verb Stop {#epitaph-llg-0405-mel}
+
+STOP. Method unavailable.  
+The calendars were cleared.  
+No interruption was recorded.

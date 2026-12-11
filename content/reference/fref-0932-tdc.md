@@ -44,3 +44,13 @@ The controlled vocabulary stamped on matters in the [[reference/FREF-0924-TDL|Tr
 ### Field Six
 
 The matter left without a code. The clerk added a field for the next departure.
+
+## Related Limericks
+
+### How Did the Matter Leave? {#how-did-the-matter-leave}
+
+A case walked straight out through the door.  
+We found its blank slip on the floor.  
+Field Six is now there  
+To describe how and where.  
+The door is as wide as before.  

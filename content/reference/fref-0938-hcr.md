@@ -79,3 +79,11 @@ With a stain no one ventured to rate.
 The inspector bent low,  
 Said, “It’s damp down below,”  
 And scored it a sixty-nine straight.  
+
+## Related Epitaphs
+
+### For the Warmth Dimension {#epitaph-fref-0938-hcr}
+
+Warmth, removed in version 1.4.  
+It tracked surrender perfectly.  
+The guide may still point at the desks.

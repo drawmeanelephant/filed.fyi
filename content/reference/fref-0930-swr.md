@@ -75,3 +75,13 @@ the [[reference/FREF-0926-TSI|Trust Surface Inspection Log]].
 ### Calibration Afternoon
 
 The rubric declined to grade its own countersignature. The decline was filed as seventy.
+
+## Related Limericks
+
+### In the Out-Tray {#in-the-out-tray}
+
+I asked what my own mark would weigh.  
+The rubric had nothing to say.  
+Seventy went  
+Where the answer was meant.  
+The afternoon went in the tray.  

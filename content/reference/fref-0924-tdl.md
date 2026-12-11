@@ -50,3 +50,13 @@ The disposition names the procedural state of the matter at close of handling, n
 - `reference/FREF-0932-TDC` — disposition codes used in this log
 - `lorelog/LLG-0937-TITLE-DOUBLE-LEDGER` — originating matter, TRB-0006
 - [[aphorisms/APH-FREF-0924-TDL|Aphorisms: The Clerk’s Own Hand]]
+
+## Related Limericks
+
+### The Competent Body {#the-competent-body}
+
+I sealed the referral with spit.  
+The competent body saw fit  
+To accept. It was me.  
+The next hearing will be  
+On whether I had leave to submit.  

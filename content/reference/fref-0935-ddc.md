@@ -54,3 +54,11 @@ The codes describe custody, not fate. A record's code states where the desk beli
 ### The Release Inspection
 
 The release candle is inspected every year. It has never been needed at the door.
+
+## Related Epitaphs
+
+### For a Record Reissued Blank {#epitaph-fref-0935-ddc}
+
+Pulped and issued again.  
+The complaint will not show through.  
+The next complaint may be written on this sheet.

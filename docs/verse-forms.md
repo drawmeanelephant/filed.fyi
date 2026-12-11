@@ -1,9 +1,9 @@
-# Virelais and epitaphs: pilot conventions
+# Virelais and epitaphs: authoring conventions
 
 Virelais and epitaphs are optional companions to a record, not a required
-full-suite slot. The pilot consists of one subject-specific work and one
-explicit placeholder in each collection. Do not expand placeholders across the
-archive until the pilot and the intended host population have been reviewed.
+full-suite slot. The initial pilot had one subject-specific work and one
+explicit placeholder in each collection. Both placeholders have since been
+replaced in place. Choose hosts for what the form adds, not to fill out a grid.
 
 ## Writing
 
@@ -19,8 +19,8 @@ must visibly say that it awaits a subject-specific inscription. Write each
 prose paragraph on one source line: the publication proof currently treats
 each source line as a separate rendered witness. Use hard breaks for verse.
 
-The two placeholder source records use the `placeholder` tag and are visibly
-provisional in their titles. Find them with:
+If a placeholder is needed for a bounded pilot, tag it `placeholder` and make
+its title visibly provisional. Check for outstanding placeholders with:
 
 ```sh
 rg -l '^tags:.*"placeholder"' content/epitaphs content/virelais
@@ -28,8 +28,9 @@ rg -l '^tags:.*"placeholder"' content/epitaphs content/virelais
 
 When replacing one, revise its existing source record and matching host copy
 together; remove the `placeholder` tag and provisional title, retain its ID,
-and keep its declared host relation and explicit host-heading anchor. Check the resulting public fragment and
-index link. Do not create a second identity for the same placeholder.
+and keep its declared host relation and explicit host-heading anchor. Check the
+resulting public fragment and index link. Do not create a second identity for
+the same placeholder.
 
 ## Identity and publication
 

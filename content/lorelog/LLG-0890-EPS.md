@@ -145,3 +145,11 @@ But calendars dictate our fate.
 The vote was approved,  
 The issue removed,  
 The record is sealed in its state.
+
+## Related Epitaphs
+
+### For the Subject of the Sentence {#epitaph-llg-0890-eps}
+
+Here lies the subject of the sentence.  
+The verb was changed to ‘noted.’  
+The minutes were approved as read.

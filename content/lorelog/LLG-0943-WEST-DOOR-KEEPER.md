@@ -91,3 +91,18 @@ Leave the padlock open for ~{9%hours}. At 17:00 lock it and report the stanchion
 - [[reference/FREF-0896-EMEM|Emission Memory]], procedural shape surviving loss of cause
 - [[limericks/LIM-LLG-0943-WEST-DOOR|Limerick: Keeper of the West Door]]
 - [[aphorisms/APH-LLG-0943-WEST-DOOR-KEEPER|Aphorisms: The Witness Line]]
+
+## Related Virelais
+
+### The Witness Signs at Eight {#virelai-llg-0943-west-door-keeper}
+
+The key is turned at eight each day.  
+The hinge is oiled the proper way.
+
+My aunt has shown me where to stand.  
+The witness line will take my hand.  
+I do not draw the keeper’s pay.  
+I sign what she has taught me to say.
+
+The key is turned at eight each day.  
+The hinge is oiled the proper way.

@@ -99,3 +99,28 @@ This is a stricter form of [[reference/FREF-0840-RWRR|Replacement Without Releas
 - [[reference/FREF-0980-FCOM|Financing Committee Delegated Authority]]
 - [[reference/FREF-0820-IELS|Institutional Explanation Layer]]
 - [[reference/FREF-0840-RWRR|Replacement Without Release]]
+
+## Related Virelais
+
+### One Final Entry {#virelai-fref-0960-xfe}
+
+One final entry, then we’re through.  
+The old book must approve the new.
+
+The test book balances to the cent.  
+The signed subscriptions have been sent.  
+I ruled a column in pencil too.  
+The book won’t take what the pencil drew.
+
+One final entry, then we’re through.  
+The old book must approve the new.
+
+## Related Limericks
+
+### Beyond the Last Column {#beyond-the-last-column}
+
+The next round was ready to go.  
+The old book must tell the new so.  
+I wrote past the edge  
+To initial the pledge.  
+My initials are on the desk, though.  

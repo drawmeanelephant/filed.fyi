@@ -74,3 +74,13 @@ The vote in favor of proceeding was unanimous.
 ### Papers Out of Order
 
 The committee could consider a good lunch. The restaurant’s income was outside its remit.
+
+## Related Limericks
+
+### Admitted for Lunch {#admitted-for-lunch}
+
+The figures were sent up the stair.  
+They fell out of scope at the chair.  
+I carried a plate.  
+No need to debate.  
+The lunch had a right to be there.  
