@@ -22,3 +22,7 @@ she pours the tea down the drain
 Two cups on the cloth  
 the lamp cools beside the book  
 rain at the threshold  
+
+The urn cools at noon  
+one cup dries beside the sink  
+the rain has moved on  
