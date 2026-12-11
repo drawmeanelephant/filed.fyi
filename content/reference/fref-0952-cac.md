@@ -75,3 +75,26 @@ A proposal to survey redeemers was not approved in 2024. Redemption had already 
 - [[reference/FREF-0510-AKDB|Acknowledgment Deletion Bias]], summary retention
 - [[aphorisms/APH-FREF-0952-CAC|Aphorisms: Form 22-C]]
 - [[limericks/LIM-FREF-0952-CAC|Off-Peak Relief]] — a companion limerick
+
+## Related Virelais
+
+### The Off-Peak Card {#virelai-fref-0952-cac}
+
+The card was free; the rate still due;  
+One towel and a warm room, too.
+
+No name was asked of those who came;  
+The rate decision stayed the same;  
+A dated stamp allowed them through;  
+No credit to the rate accrued.
+
+The card was free; the rate still due;  
+One towel and a warm room, too.
+
+## Related Epitaphs
+
+### For an Off-Peak Session {#epitaph-fref-0952-cac}
+
+For an off-peak session.  
+The towel was included.  
+The rate account was unchanged.

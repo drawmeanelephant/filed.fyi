@@ -105,3 +105,26 @@ Pell has ordered a fourth kettle for 2027 and listed it as overflow capacity.
 - [[limericks/LIM-LLG-0950-URN|Limerick: Continuous Tea]]
 - [[haikus/HAI-LLG-0950-URN|Haiku: Continuous Tea at St. Swithin's]]
 - [[aphorisms/APH-FREF-0954-UTC|Aphorisms: Continuous Tea Appliance and Service Return]]
+
+## Related Virelais
+
+### Eleven Boils {#virelai-llg-0950-urn}
+
+The water boiled; the lamp stayed green;  
+The element was left unseen.
+
+Eleven boils, the kettles hot;  
+The urn’s own element was not;  
+On UTC the source was seen;  
+The annual report stayed clean.
+
+The water boiled; the lamp stayed green;  
+The element was left unseen.
+
+## Related Epitaphs
+
+### For the Urn Element {#epitaph-llg-0950-urn}
+
+For the urn element.  
+The lamp answered when pressed.  
+The kettles kept the service.

@@ -81,3 +81,26 @@ File the operating history beside the corrective-action history. Do not merge th
 - [[lorelog/LLG-0945-GANTRY-DEFICIENCY|Controlled Deficiency at Gantry Lane Pumping Station]]
 - [[aphorisms/APH-FREF-0949-CDR|Aphorisms: Controlled Deficiency Return]]
 - [[limericks/LIM-FREF-0949-CDR|Next Year’s Wear and Tear]] — a companion limerick
+
+## Related Virelais
+
+### The Surveyor’s Label {#virelai-fref-0949-cdr}
+
+The label wore; the pump held true;  
+The survey found a task to do.
+
+The label changed with measured care;  
+The surveyor was standing there;  
+Which marks to leave, which tasks to do:  
+The next hand has a margin, too.
+
+The label wore; the pump held true;  
+The survey found a task to do.
+
+## Related Epitaphs
+
+### For the Unindexed Field {#epitaph-fref-0949-cdr}
+
+For the residual-defect field.  
+A defect may be entered there.  
+The index makes no entry.
