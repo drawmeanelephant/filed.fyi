@@ -29,8 +29,8 @@ import re
 import sys
 from pathlib import Path
 
-# Ids of the three appended verse sections.
-VERSE_IDS = ("related-aphorisms", "related-haikus", "related-limericks")
+# IDs of the appended verse sections.
+VERSE_IDS = ("related-aphorisms", "related-haikus", "related-limericks", "related-epitaphs", "related-virelais")
 VERSE_IDS_ALTERNATION = "|".join(VERSE_IDS)
 
 # A flat rendered verse heading is the pre-staging shape.

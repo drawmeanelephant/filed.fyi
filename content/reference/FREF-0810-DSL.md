@@ -281,3 +281,26 @@ The traffic is fully released.
 The human was banned,  
 Exactly as planned,  
 The records have safely increased.
+
+## Related Epitaphs
+
+### For a Discontinued Service {#epitaph-fref-0810-dsl}
+
+Here rests the service.  
+The address remained on the form.  
+The work it once received did not.
+
+## Related Virelais
+
+### Verse Held in Place {#virelai-fref-0810-dsl}
+
+This verse is held in place for now;  
+A better one is owed somehow.
+
+The clerk has noted, with due care,  
+The proper lines are not yet there;  
+Another hand may yet allow  
+A fitter verse to take its bow.
+
+This verse is held in place for now;  
+A better one is owed somehow.

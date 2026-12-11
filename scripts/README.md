@@ -99,7 +99,7 @@ This directory contains the Python, Shell, and automation scripts used to build,
 * **Usage**: `python3 scripts/cooklang_stage.py <staged-content-dir> --boris-bin <boris>`
 
 ### 📜 `verse_stage.py`
-* **Purpose**: **Pre-render** presentation staging. Rewrites a *staged copy* of the Markdown content tree so Boris itself renders the **Related residue** panel — the appended verse sections (`## Related Aphorisms / Haikus / Limericks`) become one labelled panel (`<h2 id="verse-residue">`, id-free `<h3>` labels, `<h4>` poem titles) with all original heading ids preserved, empty/`Stub:`-only sections dropped, and long collections collapsed behind a native `<details>` element. Run automatically by `filed-build.sh` before the Boris compile.
+* **Purpose**: **Pre-render** presentation staging. Rewrites a *staged copy* of the Markdown content tree so Boris itself renders the **Related residue** panel — appended Related Aphorisms, Epitaphs, Haikus, Limericks, and Virelais sections become one labelled panel with original heading ids preserved, empty/`Stub:`-only sections dropped, and long collections collapsed behind a native `<details>` element. Run automatically by `filed-build.sh` before the Boris compile.
 * **Usage**: `python3 scripts/verse_stage.py <staged-content-dir>`
 
 ### 📜 `verse_residue.py`

@@ -8,11 +8,11 @@ and hides the useful subject text in navigation.
 
 Policy:
 
-  * aphorism, haiku, and limerick record titles must not begin with their
+  * verse record titles must not begin with their
     singular or plural collection label followed by a colon;
   * those titles must not end with their plural collection label;
   * first H1s must not begin with the same colonated collection label; and
-  * haiku/limerick H1s, which exactly mirror their titles, must not end with
+  * non-aphorism H1s must not end with
     their plural collection label either.
 
 The aphorism collection's long-standing ``… Aphorisms`` H1 convention is
@@ -34,6 +34,8 @@ VERSE_COLLECTIONS = {
     "aphorisms": ("aphorism", "aphorisms"),
     "haikus": ("haiku", "haikus"),
     "limericks": ("limerick", "limericks"),
+    "epitaphs": ("epitaph", "epitaphs"),
+    "virelais": ("virelai", "virelais"),
 }
 
 TITLE_RE = re.compile(r"^title:[ \t]*([^\n]+?)[ \t]*$", re.M)
@@ -87,7 +89,7 @@ def inspect_file(path: Path, root: Path) -> list[str]:
         findings.append(
             f"{relative}: first H1 begins with redundant collection label '{h1_leading}:'"
         )
-    if collection in {"haikus", "limericks"}:
+    if collection != "aphorisms":
         h1_trailing = trailing_plural_label(h1, plural)
         if h1_trailing:
             findings.append(

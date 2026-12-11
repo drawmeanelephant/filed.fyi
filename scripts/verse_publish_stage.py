@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """verse_publish_stage.py — retire standalone verse routes before Boris renders.
 
-Filed keeps aphorism, haiku, and limerick Markdown records in ``content/`` as
+Filed keeps verse Markdown records in ``content/`` as
 canonical graph/source records.  Public HTML is compiled from a staged copy.
 This script rewrites that staged copy before Boris runs:
 
@@ -18,7 +18,7 @@ This script rewrites that staged copy before Boris runs:
     public owner records, dropping only impossible self-edges or duplicates;
   * removes the standalone verse Markdown files from the staged input only;
   * writes the explicit verse-ID-to-destination map used by the post-render
-    gate, plus Cloudflare Pages ``_redirects`` compatibility rules; and
+    gate, plus Cloudflare Pages ``_redirects`` for legacy collections; and
   * optionally removes stale legacy verse HTML directories from a prior output
     tree before Boris rewrites that tree.
 
@@ -46,11 +46,15 @@ from dataclasses import dataclass
 from pathlib import Path
 
 HOST_COLLECTIONS = {"mascots", "lorelog", "reference", "posts"}
-VERSE_COLLECTIONS = {"aphorisms", "haikus", "limericks"}
+LEGACY_VERSE_COLLECTIONS = {"aphorisms", "haikus", "limericks"}
+NEW_VERSE_COLLECTIONS = {"epitaphs", "virelais"}
+VERSE_COLLECTIONS = LEGACY_VERSE_COLLECTIONS | NEW_VERSE_COLLECTIONS
 VERSE_COLLECTION_TITLES = {
     "aphorisms": "Aphorism",
     "haikus": "Haiku",
     "limericks": "Limerick",
+    "epitaphs": "Epitaph",
+    "virelais": "Virelai",
 }
 VERSE_CONTAINER_LABELS = {
     "Aphorisms",
@@ -61,6 +65,8 @@ VERSE_CONTAINER_LABELS = {
     "Related Aphorisms",
     "Related Haikus",
     "Related Limericks",
+    "Related Epitaphs",
+    "Related Virelais",
 }
 VERSE_INTERNAL_LABELS = {
     "9",
@@ -774,6 +780,14 @@ def choose_owner(
     verse: VerseRecord, hits: list[tuple[HostRecord, str, str | None, int]]
 ) -> tuple[HostRecord, str, str | None, int, str] | None:
     """Choose one explicit owner, or return None for trunk fallback."""
+    # New forms have no legacy copies: a host must be explicitly identified.
+    # This prevents identical placeholders from acquiring another record's host.
+    if verse.collection in NEW_VERSE_COLLECTIONS:
+        declared = [hit for hit in hits if hit[0].record_id in verse.relations]
+        if len(declared) == 1:
+            host, label, explicit, position = declared[0]
+            return host, label, explicit, position, "declared-relation"
+        return None
     if len(hits) == 1:
         host, label, explicit, position = hits[0]
         return host, label, explicit, position, "only-copy"
@@ -1051,9 +1065,11 @@ def build_redirects(records: list[VerseRecord], destinations: dict[str, Destinat
         "# are not dropped by a subsequent Pages .html canonicalization hop.",
     ]
     for record in sorted(records, key=lambda item: item.record_id):
+        if record.collection not in LEGACY_VERSE_COLLECTIONS:
+            continue
         destination = destinations[record.record_id]
         lines.append(f"/{record.record_id} /{destination.redirect_fragment} 301")
-    for collection in sorted(VERSE_COLLECTIONS):
+    for collection in sorted(LEGACY_VERSE_COLLECTIONS):
         lines.append(f"/{collection}/:verse_id/ /{collection}/:verse_id 301")
         lines.append(f"/{collection}/:verse_id.html /{collection}/:verse_id 301")
     return "\n".join(lines) + "\n"
@@ -1214,8 +1230,9 @@ def stage_verse_publication(
                 "id": verse.record_id,
                 "collection": verse.collection,
                 "title": verse.title,
-                "legacy_path": f"{verse.record_id}.html",
-                "legacy_canonical_path": verse.record_id,
+                **({"legacy_path": f"{verse.record_id}.html",
+                    "legacy_canonical_path": verse.record_id}
+                   if verse.collection in LEGACY_VERSE_COLLECTIONS else {}),
                 "public_path": destinations[verse.record_id].public_path,
                 "fragment": destinations[verse.record_id].fragment,
                 "destination": destinations[verse.record_id].public_fragment,

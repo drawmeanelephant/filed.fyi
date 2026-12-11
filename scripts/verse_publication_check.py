@@ -4,7 +4,7 @@
 This validator is read-only.  It checks the certified HTML tree against the
 explicit pre-render map written by ``scripts/verse_publish_stage.py``:
 
-  * no standalone aphorism/haiku/limerick article HTML survives;
+  * no standalone verse article HTML survives;
   * search and sitemap contain no standalone verse documents or URLs;
   * every mapped destination file exists, contains exactly one target fragment,
     and exposes the mapped verse heading in the rendered search index;
@@ -34,7 +34,8 @@ import sys
 from html.parser import HTMLParser
 from pathlib import Path
 
-VERSE_COLLECTIONS = ("aphorisms", "haikus", "limericks")
+LEGACY_VERSE_COLLECTIONS = ("aphorisms", "haikus", "limericks")
+VERSE_COLLECTIONS = LEGACY_VERSE_COLLECTIONS + ("epitaphs", "virelais")
 MAX_STATIC_REDIRECTS = 2000
 
 _TYPOGRAPHY = str.maketrans(
@@ -322,7 +323,7 @@ def check_publication(html_dir: Path, map_path: Path) -> list[str]:
             if is_dynamic_redirect(source)
         }
 
-    for collection in VERSE_COLLECTIONS:
+    for collection in LEGACY_VERSE_COLLECTIONS:
         source = f"/{collection}/:verse_id/"
         if dynamic_redirect_rules.get(source) != (f"/{collection}/:verse_id", "301"):
             findings.append(f"missing trailing-slash normalizer redirect for {collection}")
@@ -433,16 +434,17 @@ def check_publication(html_dir: Path, map_path: Path) -> list[str]:
                 findings.append(f"mapped search section has empty indexed text for {label}")
 
         required_sitemap_paths.add(public_path)
-        expected_redirect = f"/{extensionless_fragment(destination)}"
-        legacy_source = f"/{record_id}"
-        actual_redirect = static_redirect_rules.get(legacy_source)
-        if actual_redirect is None:
-            findings.append(f"missing legacy redirect for {record_id}")
-        elif actual_redirect[0] != expected_redirect or actual_redirect[1] != "301":
-            findings.append(
-                f"legacy redirect for {record_id} is {actual_redirect}, "
-                f"expected ({expected_redirect!r}, '301')"
-            )
+        if collection in LEGACY_VERSE_COLLECTIONS:
+            expected_redirect = f"/{extensionless_fragment(destination)}"
+            legacy_source = f"/{record_id}"
+            actual_redirect = static_redirect_rules.get(legacy_source)
+            if actual_redirect is None:
+                findings.append(f"missing legacy redirect for {record_id}")
+            elif actual_redirect[0] != expected_redirect or actual_redirect[1] != "301":
+                findings.append(
+                    f"legacy redirect for {record_id} is {actual_redirect}, "
+                    f"expected ({expected_redirect!r}, '301')"
+                )
 
         trunk = trunk_html.get(collection, "")
         href = f'href="/{destination}"'
@@ -487,15 +489,16 @@ def check_publication(html_dir: Path, map_path: Path) -> list[str]:
                 )
 
     expected_dynamic_sources = {
-        f"/{collection}/:verse_id/" for collection in VERSE_COLLECTIONS
+        f"/{collection}/:verse_id/" for collection in LEGACY_VERSE_COLLECTIONS
     } | {
-        f"/{collection}/:verse_id.html" for collection in VERSE_COLLECTIONS
+        f"/{collection}/:verse_id.html" for collection in LEGACY_VERSE_COLLECTIONS
     }
     unexpected_verse_redirects = [
         source
         for source, _, _ in redirect_rules
         if source.startswith(tuple(f"/{collection}/" for collection in VERSE_COLLECTIONS))
-        and source not in {f"/{entry.get('id')}" for entry in verses}
+        and source not in {f"/{entry.get('id')}" for entry in verses
+                           if entry.get("collection") in LEGACY_VERSE_COLLECTIONS}
         and source not in expected_dynamic_sources
     ]
     if unexpected_verse_redirects:

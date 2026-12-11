@@ -47,6 +47,8 @@ def write(path, text):
 
 def fixture_root(tmp):
     root = Path(tmp) / "content"
+    for collection in ("epitaphs", "virelais"):
+        write(root / f"{collection}.md", f"# {collection.title()}\n\nCount: 0 records.\n")
     write(root / "haikus.md", """---
 title: "Haikus"
 id: haikus
@@ -329,6 +331,8 @@ def test_inline_owner_and_fallback():
 
 
 def write_ownership_fixture(root):
+    for collection in ("epitaphs", "virelais"):
+        write(root / f"{collection}.md", f"# {collection.title()}\n")
     write(root / "haikus.md", """---
 title: "Haikus"
 id: haikus
@@ -485,7 +489,7 @@ def test_trunk_navigation_uses_title_order():
     tmp = tempfile.mkdtemp(prefix="verse-navigation-order-test-")
     try:
         root = Path(tmp) / "content"
-        for collection in ("aphorisms", "haikus", "limericks"):
+        for collection in ("aphorisms", "haikus", "limericks", "epitaphs", "virelais"):
             write(root / f"{collection}.md", f"""---
 title: "{collection.title()}"
 id: {collection}

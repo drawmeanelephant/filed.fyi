@@ -8,11 +8,12 @@ paragraph instead of separate verse lines.
 
 Scope (the two places verse lives):
 
-  * collection record bodies under content/limericks/ and content/haikus/
+  * collection record bodies under content/limericks/, content/haikus/, and
+    content/virelais/
     (everything after frontmatter is verse);
-  * "## Related Haikus" / "## Related Limericks" residue regions in any
+  * "## Related Haikus" / "## Related Limericks" / "## Related Virelais" regions in any
     record (the region runs to the next Related heading or EOF, mirroring
-    verse_stage.py's contract). Aphorisms are prose and are never touched.
+    verse_stage.py's contract). Aphorisms and epitaphs may be prose and are not touched.
 
 A stanza is a run of two or more consecutive non-blank, non-heading,
 non-raw-HTML lines (Markdown list items count; the ~30 residue verses
@@ -39,11 +40,11 @@ import sys
 from pathlib import Path
 
 VERSE_HEAD_RE = re.compile(
-    r"^##[ \t]+Related (?:Aphorisms|Haikus|Limericks)(?:\s*\{#[A-Za-z0-9][A-Za-z0-9_-]*\})?\s*$"
+    r"^##[ \t]+Related (?:Aphorisms|Haikus|Limericks|Epitaphs|Virelais)(?:\s*\{#[A-Za-z0-9][A-Za-z0-9_-]*\})?\s*$"
 )
 HEADING_RE = re.compile(r"^#{1,6}[ \t]")
 FENCE_RE = re.compile(r"^\s*```")
-COLLECTION_DIRS = ("limericks", "haikus")
+COLLECTION_DIRS = ("limericks", "haikus", "virelais")
 
 
 def _is_verse_head(line: str) -> bool:
@@ -84,7 +85,7 @@ def _regions(lines: list[str]) -> list[tuple[int, int]]:
     spans: list[tuple[int, int]] = []
     i = 0
     while i < len(lines):
-        if _is_verse_head(lines[i]) and "Aphorisms" not in lines[i]:
+        if _is_verse_head(lines[i]) and not any(label in lines[i] for label in ("Aphorisms", "Epitaphs")):
             start = i + 1
             j = len(lines)
             for k in range(start, len(lines)):
