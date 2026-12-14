@@ -107,3 +107,18 @@ Standpipe full.
 - [[reference/FREF-0949-CDR|Form CD-4 — Controlled Deficiency Return]]
 - [[limericks/LIM-LLG-0945-GANTRY-DEFICIENCY|Limerick: Controlled Deficiency]]
 - [[aphorisms/APH-LLG-0945-GANTRY-DEFICIENCY|Aphorisms: The Price of Renewal]]
+
+## Related Virelais
+
+### Where to Stop {#virelai-llg-0945-gantry-deficiency}
+
+The bolt is where it was before.  
+The paint is what they came here for.
+
+I give him ‘risk controlled’ to read.  
+Down here is what you’ll really need.  
+If it moves early, stop. No more.  
+I’ll be here by the pump-room door.
+
+The bolt is where it was before.  
+The paint is what they came here for.

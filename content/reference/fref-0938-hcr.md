@@ -87,3 +87,18 @@ And scored it a sixty-nine straight.
 Warmth, removed in version 1.4.  
 It tracked surrender perfectly.  
 The guide may still point at the desks.
+
+## Related Virelais
+
+### The Tour Route {#virelai-fref-0938-hcr}
+
+The desk is fit to show today.  
+The officer can lead the way.
+
+I cleared the papers off the top.  
+I’d read the rule that said to stop.  
+The clerk came back to earn her pay.  
+I pointed where I’d put her day.
+
+The desk is fit to show today.  
+The officer can lead the way.

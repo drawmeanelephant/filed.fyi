@@ -174,3 +174,18 @@ Contributing meals from the chair.
 If the database yields  
 Such robust data fields,  
 Then the ghost is providing the fare.
+
+## Related Virelais
+
+### A Fold in the Dish Card {#virelai-llg-0390-kcl}
+
+Fold back the card and set it here.  
+Make sure her name is good and clear.
+
+I brought the dish in her old tin.  
+I wrote my name. It folded in.  
+Above the tap I still could hear  
+Them thank her for another year.
+
+Fold back the card and set it here.  
+Make sure her name is good and clear.

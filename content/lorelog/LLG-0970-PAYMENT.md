@@ -84,3 +84,18 @@ The customer is not in the system.
 - [[lorelog/LLG-0980-LUNCH|Good at Lunch]], the waiter's training and the use of table 11
 - [[limericks/LIM-LLG-0970-PAYMENT|Limerick: Unprecedented Customer Payment]]
 - [[aphorisms/APH-LLG-0970-PAYMENT|Aphorisms: What the Till Admitted]]
+
+## Related Virelais
+
+### There’s Soup {#virelai-llg-0970-payment}
+
+Come in. There’s room. I’ll show the way.  
+The soup’s on now. You eat, then pay.
+
+The money made it to the bank.  
+The little box for type stayed blank.  
+I wrote my question mark that day,  
+Then wiped the place where his spoon lay.
+
+Come in. There’s room. I’ll show the way.  
+The soup’s on now. You eat, then pay.

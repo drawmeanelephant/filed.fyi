@@ -177,3 +177,18 @@ That shapes behavior without planner
   Or formal adoption  
   Is a policy option  
 Of the oldest and most stable manner.
+
+## Related Virelais
+
+### Along the Hem {#virelai-llg-0393-rbr}
+
+Give the old banner pride of place.  
+Be seen to serve. Defer with grace.
+
+Old raffle slips around the roll.  
+We carried it upstairs, still whole.  
+No vote that any clerk could trace.  
+We let the hem decide the case.
+
+Give the old banner pride of place.  
+Be seen to serve. Defer with grace.

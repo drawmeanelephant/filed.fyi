@@ -165,3 +165,18 @@ Before the donations came in.
 The form requires cash,  
 But we're making a dash,  
 To deposit this excellent spin.
+
+## Related Virelais
+
+### The Emcee’s Copy {#virelai-llg-0397-sbf}
+
+Two scholarships. The town came through.  
+That's what we've written down for you.
+
+We said it with the griddle on.  
+The cash fell short when they had gone.  
+A few gave more to make it true.  
+We kept the first announcement too.
+
+Two scholarships. The town came through.  
+That's what we've written down for you.

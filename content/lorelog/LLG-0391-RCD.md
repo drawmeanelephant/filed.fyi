@@ -174,3 +174,18 @@ All were accurate inside
   Their own albuming.  
   The question: who's coming  
 Forward when the same fabric's applied?
+
+## Related Virelais
+
+### Album Caption {#virelai-llg-0391-rcd}
+
+The original is shown below.  
+The ribbon was cut, as the photographs show.
+
+Across the shopfront, past the sign,  
+Across the bench: a single line.  
+The cloth is sealed. The captions go  
+On opening things the cloth won't know.
+
+The original is shown below.  
+The ribbon was cut, as the photographs show.

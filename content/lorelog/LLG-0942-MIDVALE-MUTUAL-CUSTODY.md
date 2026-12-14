@@ -103,3 +103,18 @@ Set @wheat ledger{1} aside in the #intake drawer{}. Do not add to the collection
 - [[mascots/M-0305|Peatworthy Abstention Clerk]], membership arithmetic sustained as remembrance
 - [[limericks/LIM-LLG-0942-MIDVALE|Limerick: Midvale Historical Society]]
 - [[aphorisms/APH-LLG-0942-MIDVALE-MUTUAL-CUSTODY|Aphorisms: Two Hands in the Midvale Ledger]]
+
+## Related Virelais
+
+### Same Room Next Year {#virelai-llg-0942-midvale-mutual-custody}
+
+The motion carries. Time to go.  
+Same room next year. The books say so.
+
+The wheat book’s in the intake drawer.  
+Still ‘recent,’ as it was before.  
+The lunch is over. We still owe  
+The one who served it years ago.
+
+The motion carries. Time to go.  
+Same room next year. The books say so.

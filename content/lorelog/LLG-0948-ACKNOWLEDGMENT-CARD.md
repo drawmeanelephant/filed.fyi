@@ -98,3 +98,18 @@ The Council accepted the Leisure Access Officer's request for 2,000 additional c
 - [[limericks/LIM-LLG-0948-ACKNOWLEDGMENT-CARD|Limerick: The Winter Acknowledgments]]
 - [[haikus/HAI-LLG-0948-ACKNOWLEDGMENT-CARD|Haiku: The Winter Acknowledgments]]
 - [[aphorisms/APH-FREF-0952-CAC|Aphorisms: Civic Acknowledgment Card]]
+
+## Related Virelais
+
+### The Line They Kept {#virelai-llg-0948-acknowledgment-card}
+
+The changing room was warm that day.  
+Please thank the one who let me stay.
+
+I didn’t swim. I sent a note.  
+They kept one sentence that I wrote.  
+They kept the warmth to put on display.  
+At home I’ve got the rate to pay.
+
+The changing room was warm that day.  
+Please thank the one who let me stay.
