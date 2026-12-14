@@ -100,3 +100,18 @@ Book 3,118 closed 30 September 2023. The closure reason field is blank.
 - [[limericks/LIM-LLG-0951-CORAM-BOOK|Limerick: The Coram Contribution Book]]
 - [[haikus/HAI-LLG-0951-CORAM-BOOK|Haiku: The Coram Contribution Book]]
 - [[aphorisms/APH-LLG-0951-CORAM-BOOK|Aphorisms: The Coram Contribution Book]]
+
+## Related Virelais
+
+### On the Credit Side {#virelai-llg-0951-coram-book}
+
+The book stays open in respect.  
+Please enter what you still collect.
+
+She paid a week after he died.  
+His name went on the credit side.  
+One pound twenty-five. Correct.  
+No word on what she could collect.
+
+The book stays open in respect.  
+Please enter what you still collect.

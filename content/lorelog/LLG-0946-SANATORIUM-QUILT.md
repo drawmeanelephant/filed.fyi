@@ -102,3 +102,18 @@ The next grant application includes funding for a second custom tray, “due to 
 - [[reference/FREF-0950-SCD|Stable-for-Controlled-Display Loan Circular]]
 - [[limericks/LIM-LLG-0946-SANATORIUM-QUILT|Limerick: Sanatorium Quilt]]
 - [[aphorisms/APH-LLG-0946-SANATORIUM-QUILT|Aphorisms: The Shape of the Loan]]
+
+## Related Virelais
+
+### The Lamp as Set {#virelai-llg-0946-sanatorium-quilt}
+
+The quilt is ready for display.  
+The lamp is set to point this way.
+
+The fold came home with one more line.  
+It doesn't show where these lamps shine.  
+The file has still got room to say  
+What proper light can tuck away.
+
+The quilt is ready for display.  
+The lamp is set to point this way.

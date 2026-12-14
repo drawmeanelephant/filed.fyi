@@ -70,3 +70,18 @@ Keep the notice available at #Window 4{} for its intended recipient. Collection 
 ### The Return Journey
 
 The courier brought the notice back. The sending office had already completed delivery.
+
+## Related Virelais
+
+### The Log’s Own Address {#virelai-fref-0941-unl}
+
+The log may add but not erase.  
+Deliveries don't require a face.
+
+It got a notice of its own.  
+Retire, it said. Address well known.  
+They filed it here, in its own place.  
+It needed one more line of space.
+
+The log may add but not erase.  
+Deliveries don't require a face.
