@@ -19,7 +19,7 @@ relations: [relates_to=reference/FREF-0957-WCT, relates_to=mascots/M-0206]
 
 Diesel opened a [[reference/FREF-0957-WCT|Well Custody Trace Sheet]] for the south unit after a neighbor called the office. The caller wanted to know whom to contact about a well near her fence. The clerk found an operator's name on an older sheet and gave her the number. It belonged to a business that had closed.
 
-The first letter came back with a forwarding mark. Diesel attached the envelope to the trace sheet facing outward and unfolded the creased map beneath it. The name was entered for the years supported by the old record; the following interval was left open. The county lease index supplied another name and a later date, but not the date between them.
+The first letter came back with a forwarding mark. Diesel attached the envelope to the trace sheet facing outward and unfolded the creased map beneath it. The name was entered for the years supported by the old record; the following interval was left open. The county lease index supplied another name and a later entry date, but not the date responsibility changed.
 
 The neighbor called again. She said she did not need the whole history before someone returned her call. Diesel gave her the office number and wrote the time she preferred to be reached on the contact note. He did not write her name in the operator field.
 
@@ -60,8 +60,6 @@ The address was copied correctly. The letter came back.
 
 ### Custody Trace
 
-## Haikus
-
 The old map is creased  
 each name has a second name  
 no one signs for rain  
@@ -72,9 +70,9 @@ no one signs for rain
 
 The ledger recorded a name;  
 A later one entered the frame.  
-The letter came back  
-With a mark on the flap:  
-The gap in between stayed the same.  
+The letter came back;  
+He thumbed through the stack;  
+The well stayed right there all the same.  
 
 ## Related Epitaphs
 

@@ -13,7 +13,7 @@ relations: [relates_to=lorelog/LLG-0953-FUEL-RECONCILIATION, relates_to=aphorism
 
 **Misfiled under:** Deliveries, Counter Copies.
 
-Form FIR compares the amount measured in a tank with the amount carried in the book. The person taking the reading enters the depth and uses the tank's chart to find the corresponding volume. Deliveries and withdrawals are entered separately. The chart stays with the form until the comparison has been checked.
+Form FIR compares the amount measured in a tank with the amount carried in the book. The person taking the reading enters the depth to the nearest eighth of an inch and uses the tank's chart to find the corresponding volume. Deliveries and withdrawals are entered separately. The chart stays with the form until the comparison has been checked.
 
 The form has two signature spaces. The first belongs to the person who makes the comparison. The second belongs to the person receiving it at the next shift. A signature acknowledges receipt; it does not settle a difference.
 
@@ -22,8 +22,8 @@ The form has two signature spaces. The first belongs to the person who makes the
 | Field | Entry |
 |---|---|
 | Tank and product | Tank identifier and grade held |
-| Stick reading | Time and measured depth |
-| Chart | Tank chart used and resulting volume |
+| Stick reading | Time and measured depth to the nearest eighth of an inch |
+| Chart | Tank chart identifier and resulting volume |
 | Book balance | Previous balance, deliveries, withdrawals, and calculated balance |
 | Difference | Book volume less measured volume, including direction |
 | Observation | Damaged ticket, uncertain reading, unusual condition, or other detail |
@@ -36,7 +36,7 @@ The difference may be entered even when it is smaller than a reporting threshold
 
 The form is kept with the delivery tickets and any later readings. A corrected entry does not erase the earlier one; the correction carries the time and the initials of the person who made it. The night clerk may return a form without signing if the open items are not attached.
 
-At the county lot, the space for a witness was added after a delivery slip was found folded under a pie box. The slip was legible when unfolded. The quantity had been written across the fold.
+A witness initials the reading they observed, not an earlier delivery or a calculation made in their absence.
 
 ## Related
 

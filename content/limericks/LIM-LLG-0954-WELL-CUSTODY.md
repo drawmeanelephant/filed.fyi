@@ -11,6 +11,6 @@ relations: [relates_to=lorelog/LLG-0954-WELL-CUSTODY]
 
 The ledger recorded a name;  
 A later one entered the frame.  
-The letter came back  
-With a mark on the flap:  
-The gap in between stayed the same.  
+The letter came back;  
+He thumbed through the stack;  
+The well stayed right there all the same.  

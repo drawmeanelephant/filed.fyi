@@ -17,19 +17,19 @@ relations: [relates_to=reference/FREF-0956-FIR, relates_to=mascots/M-0204, relat
 
 ## Incident Record
 
-The county lot's book balance and Tank B's stick reading did not agree at the end of the shift. Pump took the reading twice. The second mark sat over the first. Rain reached the open book while he entered both times on [[reference/FREF-0956-FIR|Form FIR]]. He left the cause blank.
+The county lot's book balance and Tank B's stick reading did not agree at the end of the shift. Pump wiped the stick between readings. Both wet marks fell at the same eighth-inch line. Rain reached the open book while he entered both times on [[reference/FREF-0956-FIR|Form FIR]]. He left the cause blank.
 
 The delivery ticket had spent the afternoon folded under a pie box in the driver's cab. Pump brought it in two pieces from the counter and pressed his hoof stamp across the tear. The driver asked whether she should wait. He gave her the pie and kept the slip.
 
 Diesel followed the ticket back through the loading and receiving entries. The loading entry was signed; the receiving line was not. The clerk on the next shift had not been present for the delivery. Diesel left her name off that line and attached a note asking the receiving shift to check its own copy.
 
-Texaco brought the tank chart in a biscuit tin. A receipt had been folded inside it, with *come back safe* written on the reverse. She gave Pump the chart and kept the receipt. When the night clerk arrived, Texaco held the lamp while the clerk checked the mark on the stick.
+Texaco brought the tank chart in a biscuit tin. A receipt had been folded inside it, with *come back safe* written on the reverse. She gave Pump the chart and kept the receipt. When the night clerk arrived, Texaco held the lamp while the clerk took a fresh reading. The clerk initialed the reading she had seen.
 
 ## Handoff
 
 | Item | Entered by | Status |
 |---|---|---|
-| Stick reading | Pump, witnessed by night clerk | Repeated; both entries retained |
+| Stick readings | Pump; later reading by night clerk | Both of Pump's entries retained; clerk's reading initialed |
 | Delivery ticket | Pump | Two pieces, stamped across tear |
 | Receiving signature | Diesel | Not located; inquiry left for receiving shift |
 | Difference | Pump | Open; cause not entered |
@@ -61,8 +61,6 @@ The night clerk signed for the form. She had not been there for the delivery.
 
 ### Fuel Inventory
 
-## Haikus
-
 Cool on the dipstick  
 rain enters the open book  
 ink waits for the light  
@@ -71,11 +69,11 @@ ink waits for the light
 
 ### The Delivery Receipt
 
-A driver came in with a load,  
+A driver brought in a load,  
 Her ticket had torn on the road.  
-Pump stamped at the tear  
-And recorded it there;  
-The gap in the book still showed.  
+Pump stamped at the tear,  
+Kept both pieces with care;  
+The pie left. The gap still showed.  
 
 ## Related Epitaphs
 

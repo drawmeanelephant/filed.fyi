@@ -9,8 +9,8 @@ relations: [relates_to=lorelog/LLG-0953-FUEL-RECONCILIATION]
 
 # The Delivery Receipt
 
-A driver came in with a load,  
+A driver brought in a load,  
 Her ticket had torn on the road.  
-Pump stamped at the tear  
-And recorded it there;  
-The gap in the book still showed.  
+Pump stamped at the tear,  
+Kept both pieces with care;  
+The pie left. The gap still showed.  

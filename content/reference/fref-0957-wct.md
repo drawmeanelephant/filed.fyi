@@ -15,14 +15,14 @@ relations: [relates_to=lorelog/LLG-0954-WELL-CUSTODY, relates_to=aphorisms/APH-F
 
 Form WCT follows the recorded responsibility for a well across changes of operator. It keeps an old name, the dates for which it appears, the source of the entry, and the steps taken to reach someone who can answer for the next interval. A returned letter is retained with its envelope.
 
-The sheet does not establish ownership or certify a well's condition. A blank interval remains blank until it can be supported. The person completing the sheet records who was contacted and what remains to be checked; the trace does not transfer a responsibility by writing a name.
+The sheet does not establish ownership or certify a well's condition. A document's date is entered separately from any dates it gives for an operator's responsibility. A blank interval remains blank until it can be supported. The person completing the sheet records who was contacted and what remains to be checked; the trace does not transfer a responsibility by writing a name.
 
 ## Fields
 
 | Field | Entry |
 |---|---|
 | Well | Identifier and location as recorded on the source |
-| Recorded operator | Name and dates, with the document consulted |
+| Recorded operator | Name and stated responsibility dates, with the document and its date |
 | Next entry | Subsequent operator or an explicitly unfilled interval |
 | Inquiry | Address or number used, date sent, and response |
 | Independent check | Other record or person consulted, and what it confirms |
