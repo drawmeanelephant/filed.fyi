@@ -9,4 +9,4 @@ tags: ["haikus"]
 
 Collected verse from the Filed world: haikus.
 
-Count: 583 records.
+Count: 585 records.
