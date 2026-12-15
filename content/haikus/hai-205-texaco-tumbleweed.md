@@ -26,3 +26,7 @@ Drifting through the time
 No cars pull in now  
 But the specter pumps the gas  
 Memories run rich
+
+One folded receipt  
+the lamp warms the paper edge  
+she keeps the last word  

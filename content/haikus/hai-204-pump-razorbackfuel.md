@@ -26,3 +26,7 @@ Camaraderie
 Pumping local pride  
 The archives smell like the road  
 Keep the engines warm
+
+A hoof on the slip  
+the pie cools beside the book  
+morning trucks pull in  

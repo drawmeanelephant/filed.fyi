@@ -26,3 +26,7 @@ DK pumps it all
 Heritage of earth  
 Sourcing from the deep below  
 Diesel runs the core
+
+A letter comes back  
+the well stays where it was marked  
+he dials the next name  
