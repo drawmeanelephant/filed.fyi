@@ -94,3 +94,18 @@ Both arrive in October.
 - [[reference/FREF-0210-CBHN|Civic Benevolence Handling Notes]], memorial presence and attribution
 - [[aphorisms/APH-FREF-0948-UFS|Aphorisms: Unattested Feast Observance]]
 - [[limericks/LIM-FREF-0948-UFS|The West Roof]] — a companion limerick
+
+## Related Virelais
+
+### One Handle Each {#virelai-fref-0948-ufs}
+
+Set down the flowers by the door.  
+We won’t be asked who they are for.
+
+Her finger traced the roof fund name.  
+‘Is that the one for whom we came?’  
+The vase was heavier than before.  
+I took an end. We crossed the floor.
+
+Set down the flowers by the door.  
+We won’t be asked who they are for.

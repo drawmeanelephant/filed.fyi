@@ -163,3 +163,18 @@ And the warning alarm was then rung.
 The phrasing implied,  
 That the origin lied,  
 And the desk was immediately flung.
+
+## Related Virelais
+
+### Household Stores {#virelai-llg-0358-doge-w3}
+
+Keep what you felt. That part is yours.  
+We only mark the entrance doors.
+
+You brought a scarf that smelled of rain.  
+We found the feed, but not your lane.  
+The scarf dripped through the letter drawers.  
+I fetched a bowl from Household Stores.
+
+Keep what you felt. That part is yours.  
+We only mark the entrance doors.

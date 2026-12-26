@@ -73,3 +73,18 @@ Two clerks found the fit rather tight.
 “We can both squeeze in here,”  
 Said the one at the rear,  
 But the shutter stayed closed for the night.  
+
+## Related Virelais
+
+### The Glove Will Know {#virelai-fref-0937-swm}
+
+Hold out your hand. The glove will know.  
+It’s yours if it won’t let you go.
+
+I sewed that thumb in red for you.  
+Your hand was small. The red showed through.  
+The clerk said, ‘Try it.’ Even so,  
+You’d had nine years in which to grow.
+
+Hold out your hand. The glove will know.  
+It’s yours if it won’t let you go.

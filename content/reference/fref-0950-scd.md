@@ -73,3 +73,18 @@ Do not let the success of the middle sentence erase the first or excuse the thir
 - [[lorelog/LLG-0946-SANATORIUM-QUILT|Conservation Success and the Loan of Object 71-Q]]
 - [[aphorisms/APH-FREF-0950-SCD|Aphorisms: Stable-for-Controlled-Display]]
 - [[limericks/LIM-FREF-0950-SCD|At Rest on This Table]] — a companion limerick
+
+## Related Virelais
+
+### Witnessed, Too {#virelai-fref-0950-scd}
+
+The crate is shut. The tape is blue.  
+I’ll sign for what I take from you.
+
+The sheet beneath described a tear.  
+I could not see the cloth in there.  
+I signed for one, as carriers do.  
+They filed the tear as witnessed, too.
+
+The crate is shut. The tape is blue.  
+I’ll sign for what I take from you.

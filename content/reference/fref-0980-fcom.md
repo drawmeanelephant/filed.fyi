@@ -84,3 +84,18 @@ They fell out of scope at the chair.
 I carried a plate.  
 No need to debate.  
 The lunch had a right to be there.  
+
+## Related Virelais
+
+### Face Down {#virelai-fref-0980-fcom}
+
+Don’t turn the paper. Leave it flat.  
+We’ve got a proper place for that.
+
+The chair had read it late last night.  
+He found the profit, black on white.  
+I poured. He used it as a mat.  
+I minuted where the members sat.
+
+Don’t turn the paper. Leave it flat.  
+We’ve got a proper place for that.

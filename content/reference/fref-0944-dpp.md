@@ -106,3 +106,18 @@ The record was misfiled under Fire Safety at intake, on the strength of its titl
 The manual was public here.  
 The user count remained at 61,000.  
 For the manual, please leave a number.
+
+## Related Virelais
+
+### On Top {#virelai-fref-0944-dpp}
+
+The next sheet tells you where to sign.  
+We’ve marked the place below Clause Nine.
+
+I brought the papers to the shop.  
+My landlord laid his form on top.  
+I signed across the dotted line.  
+He took the keys. The pen was mine.
+
+The next sheet tells you where to sign.  
+We’ve marked the place below Clause Nine.

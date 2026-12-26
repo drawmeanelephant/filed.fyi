@@ -364,3 +364,18 @@ Of records we cannot translate.
 The clerks are confused,  
 The files are reused,  
 We blindly accept it as fate.
+
+## Related Virelais
+
+### Both Tags {#virelai-fref-0570-apcr}
+
+The new tag gets the longer thread.  
+Tie both on where they can be read.
+
+We found the name beneath the paint.  
+For years we’d borne ‘The Unknown Saint.’  
+His name goes on the card in red.  
+The gold UNKNOWN still rides ahead.
+
+The new tag gets the longer thread.  
+Tie both on where they can be read.

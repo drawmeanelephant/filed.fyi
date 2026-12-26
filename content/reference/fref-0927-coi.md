@@ -67,3 +67,18 @@ His line in the index still read
 ‘Mark on file.’ To erase  
 One line in that place,  
 We must get him out of his bed.  
+
+## Related Virelais
+
+### One Officer {#virelai-fref-0927-coi}
+
+Keep the impression, crisp and blue.  
+A change of hand is nothing new.
+
+The spring was stiff; he braced his knee.  
+‘Put down your tea and lean with me.’  
+We pushed until the mark came through.  
+One officer came out of two.
+
+Keep the impression, crisp and blue.  
+A change of hand is nothing new.

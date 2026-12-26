@@ -101,3 +101,18 @@ The form was misfiled under Catering at intake, on the strength of the recurring
 - [[lorelog/LLG-0940-CORPORATE-FELLOWSHIP|Corporate Fellowship Charter]], model output
 - [[aphorisms/APH-FREF-0945-44FEL|Aphorisms: Form 44-FEL]]
 - [[limericks/LIM-FREF-0945-44FEL|The Only Room Available]] — a companion limerick
+
+## Related Virelais
+
+### The Gilt Chairs {#virelai-fref-0945-44fel}
+
+The last one out can sign for all.  
+Please stack the chairs against the wall.
+
+“A place to sit,” I wrote in red.  
+The charter gives a crest instead.  
+The crest has chairs, two gilt and tall.  
+I eat beneath it in the hall.
+
+The last one out can sign for all.  
+Please stack the chairs against the wall.
