@@ -54,3 +54,18 @@ We found its blank slip on the floor.
 Field Six is now there  
 To describe how and where.  
 The door is as wide as before.  
+
+## Related Virelais
+
+### A Cup for the Arbiter {#virelai-fref-0932-tdc}
+
+Both pages valid, side by side.  
+The book is open. Let it bide.
+
+The clerk brought tea at half past three.  
+The arbiter had no hand free.  
+She held his cup. The seal had dried.  
+He drank. The book remained spread wide.
+
+Both pages valid, side by side.  
+The book is open. Let it bide.

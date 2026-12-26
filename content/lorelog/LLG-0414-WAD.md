@@ -96,3 +96,18 @@ A temporary filing display.
 But the clerks took it in,  
 As the place to begin,  
 And the workaround drifted to stay.
+
+## Related Virelais
+
+### The Extra Box {#virelai-llg-0414-wad}
+
+Put in a nought before the street.  
+Without a nought it’s incomplete.
+
+The note said ‘Only till repair’.  
+We peeled it off with utmost care.  
+For once the columns line up neat:  
+A box marked ‘Nought’ before the street.
+
+Put in a nought before the street.  
+Without a nought it’s incomplete.

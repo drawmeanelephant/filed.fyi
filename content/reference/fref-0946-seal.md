@@ -123,3 +123,18 @@ Till the clerk came to give it a feel.
 With no sample in sight,  
 They initialled it right,  
 And declared the impression was real.  
+
+## Related Virelais
+
+### The Little Tooth {#virelai-fref-0946-seal}
+
+Hold up the paper to the light.  
+The letters rise. The edge is right.
+
+I took the one your mother framed.  
+Both seals said what they’d always claimed.  
+One had a tooth, a fleck of white.  
+I put the old one out of sight.
+
+Hold up the paper to the light.  
+The letters rise. The edge is right.

@@ -74,3 +74,18 @@ The return does not ask whether the appliance and the service are the same event
 - [[reference/FREF-0230-CMAL|Chamber Meal Assent]], reception and disposition
 - [[aphorisms/APH-FREF-0954-UTC|Aphorisms: Form UTC-1]]
 - [[limericks/LIM-FREF-0954-UTC|Panel A Is Green]] — a companion limerick
+
+## Related Virelais
+
+### At Three {#virelai-fref-0954-utc}
+
+Hold down the button. Let it go.  
+There, that’s the bit you need to know.
+
+The lad who takes my place at three  
+Has watched the kettles make the tea.  
+He writes ‘Not tested’ in the row.  
+The word ‘Responsive’ goes below.
+
+Hold down the button. Let it go.  
+There, that’s the bit you need to know.
